@@ -2,3 +2,7 @@ node_modules/
 dist/
 .node/
 .node.zip
+
+.env
+.env.*
+!.env.example
