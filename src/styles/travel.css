@@ -832,23 +832,6 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
   .travel main .section-links li > a:hover svg { translate: 2px 0; }
 }
 
-/* A scroll-position cue, with no easing when reduced motion is enabled. */
-.page-scroll-meter {
-  position: fixed;
-  inset: 0 0 auto;
-  z-index: 1000;
-  height: 3px;
-  pointer-events: none;
-}
-.page-scroll-meter::before {
-  content: "";
-  display: block;
-  height: 100%;
-  background: linear-gradient(90deg, var(--orange-dark, #b64804), var(--orange, #f5931b));
-  transform-origin: left center;
-  transform: scaleX(var(--scroll, 0));
-}
-
 /* Social links and direct WhatsApp chat, with no third-party scripts. */
 .travel .footer-social-label { margin-top: 16px; font-size: .83rem; font-weight: 750; }
 .travel .footer-social { margin-top: 7px; gap: 8px; }
@@ -862,10 +845,9 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
   z-index: 3;
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  min-width: 52px;
-  min-height: 52px;
-  padding: 0 15px;
+  width: 52px;
+  height: 52px;
+  padding: 0;
   justify-content: center;
   border: 1px solid #ffffff49;
   border-radius: 999px;
@@ -879,8 +861,6 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
 .travel .whatsapp-launcher svg { flex: 0 0 auto; }
 .travel:has(.site-menu-toggle[aria-expanded="true"]) .whatsapp-launcher { visibility: hidden; }
 @media (max-width: 640px) {
-  .travel .whatsapp-launcher { padding: 0; width: 52px; height: 52px; }
-  .travel .whatsapp-launcher span { display: none; }
   .travel-footer { padding-bottom: max(72px, calc(60px + env(safe-area-inset-bottom, 0px))); }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {

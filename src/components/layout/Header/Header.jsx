@@ -20,6 +20,6 @@ export default function Header({ home, scrolled, whatsapp, maps, asset, pathname
           <SiteNavigation Icon={Icon} pathname={pathname} />
           <a className="btn nav-cta" href={planMyTourHref()}>Plan My Tour <Icon name="diagonal" size={13} /></a>
         </div></div>
-        <div className="scroll-progress" />
+        <div className="scroll-progress" aria-hidden="true" />
       </header>
 }

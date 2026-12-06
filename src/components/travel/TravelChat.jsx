@@ -17,6 +17,5 @@ export default function TravelChat({ whatsapp }) {
   const href = whatsapp + '?text=' + encodeURIComponent('Hi Pro Besten Tours! I would like help planning a trip.')
   return <a className="whatsapp-launcher" href={href} aria-label="Chat with Pro Besten Tours on WhatsApp">
     <WhatsAppMark size={27} />
-    <span>Chat on WhatsApp</span>
   </a>
 }

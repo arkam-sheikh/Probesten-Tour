@@ -47,7 +47,7 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
 
   useEffect(() => {
     const root = document.documentElement
-    const meter = page.current.querySelector('.page-scroll-meter')
+    const meter = page.current.querySelector('.site-header .scroll-progress')
     let frame = 0
     let wasScrolled
     function update() {
@@ -86,7 +86,6 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
 
   return (
     <div className={home ? 'travel travel-home' : 'travel'} id="top" ref={page}>
-      <div className="page-scroll-meter" aria-hidden="true" />
       <a className="skip" href="#main">Skip to content</a>
       <Header {...{ home, scrolled, whatsapp, maps, asset, pathname, openQuote }} />
 
