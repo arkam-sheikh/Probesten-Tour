@@ -29,12 +29,13 @@ async function output(route, html) {
 try {
   const { default: Travel } = await server.ssrLoadModule('/src/app/Travel.jsx')
   for (const [route, trail] of routes) {
-    if (route === '/uk-ppc/') continue
     const metadata = route === '/about-us/' ? about.metadata : null
     const url = metadata?.canonical || origin + route
     const name = trail.map(item => item.label).reverse().join(' | ') || 'Tailor-made holidays from India'
     const title = metadata?.title || name + ' | ProBesten Tours'
-    const markup = renderToString(React.createElement(Travel, { url: route }))
+    const rendered = renderToString(React.createElement(Travel, { url: route }))
+    const ukStylesheet = '<link rel="stylesheet" href="/uk-ppc/campaign-integrated.css" data-precedence="uk-tour"/>'
+    const markup = route === '/uk-ppc/' ? rendered.replace(ukStylesheet, '') : rendered
     const firstParagraph = markup.split('<h1')[1]?.match(/<p[^>]*>([^<]+)<\/p>/)?.[1]
     const editorial = editorialRoutes.find(item => item.href === route)
     const description = metadata?.description || editorial?.description || ((trail.length ? trail.at(-1).label + ' · ' : '') + (firstParagraph || ('Explore ' + name + ' with ProBesten Tours in New Delhi.')))
@@ -52,7 +53,7 @@ try {
     const socialDescription = metadata ? escape(metadata.socialDescription) : safeDescription
     const directives = metadata ? '<meta name="robots" content="'+escape(metadata.robots)+'"><meta property="og:locale" content="'+escape(metadata.socialLocale)+'">' : ''
     const head = directives+'<link rel="canonical" href="'+url+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="website"><meta property="og:title" content="'+escape(metadata?.socialTitle || title)+'"><meta property="og:description" content="'+socialDescription+'"><meta property="og:image" content="'+image+'"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>'
-    const html = shell.replace(/<title>.*?<\/title>/, '<title>'+escape(title)+'</title>').replace(/(<meta name="description" content=")[^"]*/, '$1'+safeDescription).replace('</head>',head+'</head>').replace('<div id="root"></div>',()=>'<div id="root">'+markup+'</div>')
+    const html = shell.replace(/<title>.*?<\/title>/, '<title>'+escape(title)+'</title>').replace(/(<meta name="description" content=")[^"]*/, '$1'+safeDescription).replace('</head>',head+(route === '/uk-ppc/' ? ukStylesheet : '')+'</head>').replace('<div id="root"></div>',()=>'<div id="root">'+markup+'</div>')
     await output(route,html)
   }
   for(const [alias,canonical] of Object.entries({...navAliases,'/travel/':'/'})) {
