@@ -1,0 +1,61 @@
+{
+    "Almaty":  {
+                   "src":  "/images/destinations/almaty/banner-4k.jpg",
+                   "source":  "https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg",
+                   "artist":  "Dauren Nabijan",
+                   "license":  "CC0",
+                   "licenseUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                   "preview":  "/images/destinations/almaty/hd.jpg"
+               },
+    "Seoul":  {
+                  "src":  "/images/destinations/seoul/banner-4k.jpg",
+                  "source":  "https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg",
+                  "artist":  "Eunmi Park",
+                  "license":  "CC BY-SA 4.0",
+                  "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                  "preview":  "/images/destinations/seoul/hd.jpg"
+              },
+    "Interlaken":  {
+                       "src":  "/images/destinations/interlaken/banner-4k.jpg",
+                       "source":  "https://commons.wikimedia.org/wiki/File:Goldswil-Viadukt_Panorama_mit_Interlaken_im_Hintergrund_2.jpg",
+                       "artist":  "Rectilinium",
+                       "license":  "CC0",
+                       "licenseUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                       "preview":  "/images/destinations/interlaken/hd.jpg"
+                   },
+    "Florence":  {
+                     "src":  "/images/destinations/florence/banner-4k.jpg",
+                     "source":  "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg",
+                     "artist":  "Giorgio Galeotti",
+                     "license":  "CC BY 4.0",
+                     "licenseUrl":  "https://creativecommons.org/licenses/by/4.0",
+                     "preview":  "/images/destinations/florence/hd.jpg"
+                 },
+    "Bangkok":  {
+                    "src":  "/images/destinations/bangkok/landmark-4k.jpg",
+                    "alt":  "Wat Arun",
+                    "source":  "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+                    "artist":  "Mastertongapollo",
+                    "license":  "CC BY-SA 4.0",
+                    "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                    "preview":  "/images/destinations/bangkok/landmark-preview.jpg"
+                },
+    "Japan":  {
+                  "src":  "/images/destinations/japan/landmark-4k.jpg",
+                  "alt":  "Mount Fuji",
+                  "source":  "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+                  "artist":  "Suicasmo",
+                  "license":  "CC BY-SA 4.0",
+                  "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                  "preview":  "/images/destinations/japan/landmark-preview.jpg"
+              },
+    "South Africa":  {
+                         "src":  "/images/destinations/south-africa/landmark-4k.jpg",
+                         "alt":  "Cape of Good Hope",
+                         "source":  "https://commons.wikimedia.org/wiki/File:Rt_dobre_nade,_najjugozapadnija_to%C4%8Dka_afri%C4%8Dkog_kontinenta.jpg",
+                         "artist":  "August Dominus",
+                         "license":  "CC0",
+                         "licenseUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                         "preview":  "/images/destinations/south-africa/landmark-preview.jpg"
+                     }
+}

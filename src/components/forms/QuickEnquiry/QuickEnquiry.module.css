@@ -1,0 +1,8 @@
+.form { --overlap: clamp(44px, 7vw, 100px); position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: end; background: white; border: 1px solid var(--line); border-radius: 22px; padding: clamp(18px, 2.2vw, 32px); box-shadow: 0 24px 64px #14273524; }
+.form > div, .form > button { grid-column: 1 / -1; }
+.form h2 { font-size: clamp(19px, 2vw, 28px); line-height: 1.25; }
+.form p { color: var(--muted); margin-top: 5px; }
+.form label { display: grid; gap: 5px; font-weight: 700; min-width: 0; }
+.form :is(input, select) { border: 1px solid var(--line-strong); border-radius: 9px; padding: 10px; min-height: 44px; font: inherit; color: var(--ink); width: 100%; min-width: 0; background: white; }
+.form > button { min-height: 48px; }
+@media (max-width: 380px) { .form { gap: 10px; } .form label { font-size: 13px; } }

@@ -1,9 +1,17 @@
-﻿import React from 'react'
+import React from 'react'
 import { createRoot } from 'react-dom/client'
-import Travel from './Travel'
+import { loadPublicPage } from './routes/publicRoutes'
 
-if (location.pathname.replace(/\/$/, '') === '/workspace') {
-  import('./Workspace')
-} else {
+async function mount() {
+  const path = location.pathname.replace(/\/$/, '')
+  if (path === '/workspace') {
+    await import('./pages/workspace/Workspace')
+    return
+  }
+  const [{ default: Travel }] = await Promise.all([
+    import('./app/Travel'),
+    loadPublicPage(location.pathname),
+  ])
   createRoot(document.getElementById('root')).render(<Travel />)
 }
+mount()

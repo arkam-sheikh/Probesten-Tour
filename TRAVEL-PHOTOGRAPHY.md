@@ -79,3 +79,13 @@
 - Bali, Niklas Weiss: https://unsplash.com/photos/rice-terraces-in-tegelalang-bali--2WlTWZLnRc
 - Andaman, Abhijit Chirde: https://unsplash.com/photos/a-view-of-the-ocean-from-the-beach-xCqvwD0QxMQ
 - Dubai, Gabriel Chen: https://unsplash.com/photos/dubais-skyline-features-the-iconic-burj-khalifa-vQY6LPimFks
+
+See [destination photographs](docs/DESTINATION-PHOTOGRAPHY.md) for the downloaded Wikimedia banners, authors and individual licences.
+
+## About Us photograph
+
+- `public/images/about/lodi-gardens.jpg` uses [Bada Gumbad Lodi Garden Delhi](https://commons.wikimedia.org/wiki/File:Bada_Gumbad_Lodi_Garden_Delhi.jpg) by Indranigart, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The page crops the display.
+
+## Contact Us photograph
+
+- `public/images/contact/india-gate.jpg` uses [IndiaGate, delhi](https://commons.wikimedia.org/wiki/File:IndiaGate,_delhi.jpg) by HussainNellikkal, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The local rendition is resized to 1280 by 720 pixels and the page crops the display.

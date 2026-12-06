@@ -1,0 +1,2998 @@
+{
+  "Thailand": {
+    "src": "/images/destinations/thailand/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thailand_banner_2.jpg",
+    "artist": "Mozhar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Singapore": {
+    "src": "/images/destinations/singapore/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120704_(banner).jpg",
+    "artist": "Khairul Nizam.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "France": {
+    "src": "/images/destinations/france/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte-Enimie-Gorges_du_Tarn_France_banner.jpg",
+    "artist": "Sainte-Enimie-Gorges_du_Tarn-Frankreich.jpg: Tobi 87 derivative work: Jjtkk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Kenya": {
+    "src": "/images/destinations/kenya/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Giraffes_in_Maasai_Mara,_Kenya.jpg",
+    "artist": "Nina R from Africa",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Japan": {
+    "src": "/images/destinations/japan/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_lanterns_banner.jpg",
+    "artist": "JurriaanH",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Bali": {
+    "src": "/images/destinations/bali/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bali_banner_Rice_terraces.jpg",
+    "artist": "1_bali_jatiluwih_rice_terrace_panorama.jpg: chensiyuan derivative work: Jjtkk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Dubai": {
+    "src": "/images/destinations/dubai/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_banner_2.jpg",
+    "artist": "Dubai's_skyline_at_dawn.jpg: Jan Michael Pfeiffer derivative work: JamesA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Hungary": {
+    "src": "/images/destinations/hungary/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Budaors_banner.jpg",
+    "artist": "Budaors_hegy1.jpg: grin derivative work: Jjtkk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Slovakia": {
+    "src": "/images/destinations/slovakia/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spis_Castle_banner.jpg",
+    "artist": "Spis_Castle_01.JPG: József Süveg derivative work: Danapit",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "Portugal": {
+    "src": "/images/destinations/portugal/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Capela_Das_Almas_Oporto_Banner.jpg",
+    "artist": "Tsy1980",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Norway": {
+    "src": "/images/destinations/norway/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Raftsundet_(Lofoten)_banner_Panorama.jpg",
+    "artist": "Ximonic, Simo Räsänen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Denmark": {
+    "src": "/images/destinations/denmark/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitsoe_Nor_Aeroe_Denmark_banner.jpg",
+    "artist": "Erik Christensen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Iceland": {
+    "src": "/images/destinations/iceland/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Iceland_Banner.jpg",
+    "artist": "Hansueli Krapf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Ireland": {
+    "src": "/images/destinations/ireland/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cruaighpadraigh_banner.jpg",
+    "artist": "Cruaighpadraigh.jpg: https://www.flickr.com/people/donnamarijne/ derivative work: Jjtkk",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "San Francisco": {
+    "src": "/images/destinations/san-francisco/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_and_San_Francisco_banner.jpg",
+    "artist": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Vancouver": {
+    "src": "/images/destinations/vancouver/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vancouver_banner_Downtown_at_dusk.jpg",
+    "artist": "Mfield, Matthew Field, http://www.photography.mattfield.com",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Rishikesh": {
+    "src": "/images/destinations/rishikesh/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rishikesh_page_banner.jpg",
+    "artist": "Man",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Jim Corbett National Park": {
+    "src": "/images/destinations/jim-corbett-national-park/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Corbett_National_Park.jpg",
+    "artist": "Sujay25",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Gulmarg": {
+    "src": "/images/destinations/gulmarg/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancient_Temple,_Gulmarg.jpg",
+    "artist": "Anurag Kumar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Pahalgam": {
+    "src": "/images/destinations/pahalgam/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pahalgam_banner.jpg",
+    "artist": "Harsha Narasimhamurthy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Jaisalmer": {
+    "src": "/images/destinations/jaisalmer/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Jaisalmer.jpg",
+    "artist": "Chrysostomus",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Jaipur": {
+    "src": "/images/destinations/jaipur/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaipur_banner.jpg",
+    "artist": "Amer_Fort_dusk_panorama.jpg: This Image was created by User:PlaneMad. If you are using the image under the creative commons share alike license please credit the photo CC-by-sa PlaneMad/Wikimedia and include a link to this page. No explicit permission is needed from me, but id appreciate an email if my work has been of help to you. If you dont want to release your work under a creative commons license, please mail me at arun.planemad@gmail.com or catch me at my Website to negotiate a custom license as per your needs. derivative work: Lkcl it",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Ranthambore National Park": {
+    "src": "/images/destinations/ranthambore-national-park/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ranthambore_National_Park.JPG",
+    "artist": "THerrington",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Ayodhya": {
+    "src": "/images/destinations/ayodhya/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayodhya_banner.jpg",
+    "artist": "Sujay25",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Hong Kong": {
+    "src": "/images/destinations/hong-kong/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Banner.jpg",
+    "artist": "Hong Kong Skyline Panorama - Dec 2008.jpg: Diliff derivative work: ויקיג'אנקי",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Indonesia": {
+    "src": "/images/destinations/indonesia/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bali_banner_Sunset.jpg",
+    "artist": "Dohduhdah",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Maldives": {
+    "src": "/images/destinations/maldives/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maldives_banner_Small_island_shoreline_with_beach.jpg",
+    "artist": "Steevie",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Netherlands": {
+    "src": "/images/destinations/netherlands/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leiden-NL-Banner-2.jpg",
+    "artist": "Traveler100",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Brazil": {
+    "src": "/images/destinations/brazil/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:February-banner-02.jpg",
+    "artist": "GRES Acadêmicos do Salgueiro Carnaval 2010 080 (5192038529).jpg Team at Carnaval.com Studios from The Inner Mission San Francisco derivative work: ויקיג'אנקי",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Kerala": {
+    "src": "/images/destinations/kerala/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kerala_banner.jpg",
+    "artist": "Kerala_backwater_scene.jpg: https://www.flickr.com/photos/thursdaynext/ derivative work: Inkey",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Abu Dhabi": {
+    "src": "/images/destinations/abu-dhabi/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_pg_banner.jpg",
+    "artist": "User:Wadiia",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Austria": {
+    "src": "/images/destinations/austria/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Austria-banner1.jpg",
+    "artist": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Uttarakhand": {
+    "src": "/images/destinations/uttarakhand/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Uttarakhand_banner.jpg",
+    "artist": "Lohaghat,_Uttarakhand,_India_Himalayan_Range_November_2013.jpg: Himanshu Punetha derivative work: Inkey",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Malaysia": {
+    "src": "/images/destinations/malaysia/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cameron_Highlands_Tea_Plantation_banner.jpg",
+    "artist": "http://bjornfree.com/galleries.html Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "England": {
+    "src": "/images/destinations/england/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:England_banner.jpg",
+    "artist": "Simon Harrod",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Greece": {
+    "src": "/images/destinations/greece/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kompsatos_river_bridge,_Thrace.jpg",
+    "artist": "20100923_Kompsatos_Bridge_Polyanthos_Rhodope_Thrace_Greece_Panorama.jpg: User:Ggia derivative work: Jjtkk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Italy": {
+    "src": "/images/destinations/italy/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Italy_banner_3_Florence.jpg",
+    "artist": "Francisco Antunes",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Scandinavia": {
+    "src": "/images/destinations/scandinavia/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Scandinavia_banner.jpg",
+    "artist": "Ximonic (Simo Räsänen)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Spain": {
+    "src": "/images/destinations/spain/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cardej%C3%B3n_banner1.jpg",
+    "artist": "Iglesia_de_Nuestra_Señora_de_La_Blanca,_Cardejón,_España,_2012-09-01,_DD_02.JPG: Poco a poco derivative work: Jjtkk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Belgium": {
+    "src": "/images/destinations/belgium/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Belgium_Banner.jpg",
+    "artist": "Gf uip",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Azerbaijan": {
+    "src": "/images/destinations/azerbaijan/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Azerbajiani_landscape_banner.jpg",
+    "artist": "Azerbajiani_landscape_-_Another_version.jpg: *Original: Matthew Hadley (nickname diff_sky) derivative work: Ximonic (talk), Simo Räsänen derivative work: Inkey",
+    "license": "CC BY 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/1.0"
+  },
+  "Mauritius": {
+    "src": "/images/destinations/mauritius/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mauritius_banner_Sunset.jpg",
+    "artist": "Damiano Luchetti",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Las Vegas": {
+    "src": "/images/destinations/las-vegas/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_banner.jpg",
+    "artist": "Las Vegas Strip panorama.jpg: Matthew Field, http://www.photography.mattfield.com derivative work: ויקיג'אנקי",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "Orlando": {
+    "src": "/images/destinations/orlando/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Orlando_-Eye-_Ferris_Wheel_03_banner02.jpg",
+    "artist": "User:ADellaGuardia",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Los Angeles": {
+    "src": "/images/destinations/los-angeles/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Losangeles_skyline_banner.jpg",
+    "artist": "Matthew Field",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "South Korea": {
+    "src": "/images/destinations/south-korea/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Korea_Banner_2.jpg",
+    "artist": "https://www.flickr.com/photos/traveloriented/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Ladakh": {
+    "src": "/images/destinations/ladakh/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ladakh_banner.jpg",
+    "artist": "McKay Savage Derivative work by Globe-trotter",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Himachal Pradesh": {
+    "src": "/images/destinations/himachal-pradesh/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himachal_Pradesh_banner.jpg",
+    "artist": "Key_Monastery.jpg: TheWanderer7562] derivative work: Inkey",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Rajasthan": {
+    "src": "/images/destinations/rajasthan/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rajasthan_page_banner.jpg",
+    "artist": "user:Flicka",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Manali": {
+    "src": "/images/destinations/manali/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Manali_banner.jpg",
+    "artist": "Flickr user: Darren Bown United Kindgom https://www.flickr.com/photos/molesworth2",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Varanasi": {
+    "src": "/images/destinations/varanasi/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Varanasi_banner.jpg",
+    "artist": "Kedar_Ghat_on_the_Ganges,_Varanasi.jpg: J Duval derivative work: Inkey",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Vrindavan": {
+    "src": "/images/destinations/vrindavan/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vrindavan_banner.jpg",
+    "artist": "Aleksandr Zykov from Russia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Dwarka": {
+    "src": "/images/destinations/dwarka/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Dwarka_Gujarat.jpg",
+    "artist": "Deveshc92",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Tokyo": {
+    "src": "/images/destinations/tokyo/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_night_banner.JPG",
+    "artist": "The_night_view_of_Rainbow_Bridge_illuminated_iridescently.JPG: 名無し野電車区 derivative work: Inkey",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Seoul": {
+    "src": "/images/destinations/seoul/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg",
+    "artist": "Eunmi Park",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Almaty": {
+    "src": "/images/destinations/almaty/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg",
+    "artist": "Dauren Nabijan",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Baku": {
+    "src": "/images/destinations/baku/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baku_recent_panorama.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kathmandu": {
+    "src": "/images/destinations/kathmandu/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kathmandu-Boudhanath_banner.jpg",
+    "artist": "P37275-Kathmandu-Boudhanath.jpg: Xiquinho derivative work: Inkey",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu-Boudhanath_banner.jpg"
+  },
+  "Mathura": {
+    "src": "/images/destinations/mathura/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mathura_banner.jpg",
+    "artist": "Umang108",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Oman": {
+    "src": "/images/destinations/oman/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Ayn_(Oman)_banner_Beehive_Tombs.jpg",
+    "artist": "Beehive_Tombs,_Qubur_Juhhal_at_Al_Ayn,_Oman.jpg: Alfred Weidinger from Vienna, Austria derivative work: Jjtkk",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Russia": {
+    "src": "/images/destinations/russia/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Izborsk_banner.jpg",
+    "artist": "Izborsk_landscapes.jpg: Strokin.ru derivative work: Jjtkk",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Leh": {
+    "src": "/images/destinations/leh/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lehpanorama.jpg",
+    "artist": "No machine-readable author provided. Deeptrivia assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "Delhi": {
+    "src": "/images/destinations/delhi/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Fort_-_Delhi_wikivoyage_banner.jpg",
+    "artist": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Mumbai": {
+    "src": "/images/destinations/mumbai/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mumbai_banner_Taj_Mahal_Palace_Hotel.jpg",
+    "artist": "Taj_Mahal_Palace_Towers,_Mumbai_India.JPG: Anunandusg derivative work: Globe-trotter",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Bangalore": {
+    "src": "/images/destinations/bangalore/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bengaluru_banner_Vidhana_Soudha.jpg",
+    "artist": "Bikashrd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Ahmedabad": {
+    "src": "/images/destinations/ahmedabad/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahmedabad_banner_for_Wikivoyage.jpg",
+    "artist": "Ahmedabad panoramic view.jpg: Hardik jadeja derivative work: ויקיג'אנקי",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ahmedabad_banner_for_Wikivoyage.jpg"
+  },
+  "Chennai": {
+    "src": "/images/destinations/chennai/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chennai_banner_Ripon_building.jpg",
+    "artist": "L.vivian.richard",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Hyderabad": {
+    "src": "/images/destinations/hyderabad/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyderabad_Wikivoyage_banner.jpg",
+    "artist": "CHARMINAR, Hyderabad.jpg: Nagalakshmikavuri derivative work: ויקיג'אנקי",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Kolkata": {
+    "src": "/images/destinations/kolkata/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BBDBag_Pano-2.jpg",
+    "artist": "Sujay25",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kochi": {
+    "src": "/images/destinations/kochi/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kochi_banner.jpg",
+    "artist": "Augustus Binu https://en.wikipedia.org/wiki/User:Mydreamsparrow",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Osaka": {
+    "src": "/images/destinations/osaka/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Banner.jpg",
+    "artist": "Osaka skyline at night from Umeda Sky Building.jpg: Kaiza96 derivative work: ויקיג'אנקי",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Mount Fuji": {
+    "src": "/images/destinations/mount-fuji/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt._Fuji_banner.jpg",
+    "artist": "Midori",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Nara": {
+    "src": "/images/destinations/nara/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nara_WV_banner.jpg",
+    "artist": "Henry",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Hiroshima": {
+    "src": "/images/destinations/hiroshima/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG",
+    "artist": "Oilstreet",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "Hakone": {
+    "src": "/images/destinations/hakone/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Remote_view_of_Mount_Fuji_Wikivoyage_banner.jpg",
+    "artist": "P. Hughes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Yokohama": {
+    "src": "/images/destinations/yokohama/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Minato_Mirai_Yokohama_banner.jpg",
+    "artist": "User:Kakidai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kanazawa": {
+    "src": "/images/destinations/kanazawa/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:131109_Kenrokuen_Kanazawa_Ishikawa_pref_Japan01s3_(cropped).jpg",
+    "artist": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "Kyoto": {
+    "src": "/images/destinations/kyoto/banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+    "artist": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sonamarg": {
+    "src": "/images/destinations/sonamarg/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sonmarg_rishav7336.jpg",
+    "artist": "Wikiditot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Miami": {
+    "src": "/images/destinations/miami/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Miami,_Florida,_Skyline_4.jpg",
+    "artist": "Wilfredor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Niagara Falls": {
+    "src": "/images/destinations/niagara-falls/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
+    "artist": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Toronto": {
+    "src": "/images/destinations/toronto/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg",
+    "artist": "Dillan Payne",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Washington, D.C.": {
+    "src": "/images/destinations/washington-d-c/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:12-07-13-washington-by-RalfR-08.jpg",
+    "artist": "Ralf Roletschek (talk) - Infos über Fahrräder auf fahrradmonteur.de Wikis in der Ausbildung",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "New York City": {
+    "src": "/images/destinations/new-york-city/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+    "artist": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Canadian Rockies": {
+    "src": "/images/destinations/canadian-rockies/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+    "artist": "Gorgo",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg"
+  },
+  "Interlaken": {
+    "src": "/images/destinations/interlaken/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Goldswil-Viadukt_Panorama_mit_Interlaken_im_Hintergrund_2.jpg",
+    "artist": "Rectilinium",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Amritsar": {
+    "src": "/images/destinations/amritsar/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Temple_Amritsar_Gurudwara_(cropped).jpg",
+    "artist": "Shubhashish",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Bangkok": {
+    "src": "/images/destinations/bangkok/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg",
+    "artist": "Ninara from Helsinki, Finland",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Spiti Valley": {
+    "src": "/images/destinations/spiti-valley/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg",
+    "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Rome": {
+    "src": "/images/destinations/rome/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "artist": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Florence": {
+    "src": "/images/destinations/florence/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg",
+    "artist": "Giorgio Galeotti",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Venice": {
+    "src": "/images/destinations/venice/hd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg",
+    "artist": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Chiang Mai": {
+    "src": "/images/destinations/chiang-mai/attraction.jpg",
+    "alt": "Wat Chedi Luang in the old city of Chiang Mai",
+    "source": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_Buddhist_Temple,_Chiang_Mai,_Thailand.jpg",
+    "artist": "KianRa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Krabi province": {
+    "src": "/images/destinations/krabi/attraction.jpg",
+    "alt": "Limestone cliffs at Railay Beach in Krabi",
+    "source": "https://commons.wikimedia.org/wiki/File:Railay,_Krabi,_Thailand.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Hanoi": {
+    "src": "/images/destinations/hanoi/attraction.jpg",
+    "alt": "A street in Hanoi Old Quarter",
+    "source": "https://commons.wikimedia.org/wiki/File:Vietnam_hanoi_old_quarter.jpg",
+    "artist": "Maryam Laura Moazedi, www.moazedi.org",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Hoi An": {
+    "src": "/images/destinations/hoi-an/attraction.jpg",
+    "alt": "Lanterns at night in Hoi An",
+    "source": "https://commons.wikimedia.org/wiki/File:Hoi_An_lanterns_at_night.jpg",
+    "artist": "www.viajar24h.com",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Mekong Delta": {
+    "src": "/images/destinations/mekong-delta/attraction.jpg",
+    "alt": "Boats at Cai Rang Floating Market in the Mekong Delta",
+    "source": "https://commons.wikimedia.org/wiki/File:RTW2009-1773MekongDelta.jpg",
+    "artist": "Benjamin Vander Steen",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Singapore River": {
+    "src": "/images/destinations/singapore-river/attraction.jpg",
+    "alt": "Shophouses at Boat Quay on the Singapore River",
+    "source": "https://commons.wikimedia.org/wiki/File:Shophouses_on_Boat_Quay,_Singapore_(2023)-L1003691.jpg",
+    "artist": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sentosa": {
+    "src": "/images/destinations/sentosa/attraction.jpg",
+    "alt": "Palawan Beach on Sentosa island in Singapore",
+    "source": "https://commons.wikimedia.org/wiki/File:Palawan_Beach,_Sentosa_(184328).jpg",
+    "artist": "Moheen Reeyad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sanur": {
+    "src": "/images/destinations/sanur/attraction.jpg",
+    "alt": "Sanur Beach in Bali",
+    "source": "https://commons.wikimedia.org/wiki/File:Sanur_beach.jpg",
+    "artist": "LiriCipta",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Uluwatu": {
+    "src": "/images/destinations/uluwatu/attraction.jpg",
+    "alt": "Cliffs at Uluwatu Temple in Bali",
+    "source": "https://commons.wikimedia.org/wiki/File:Cliff_at_Uluwatu_temple,_Bali.jpg",
+    "artist": "Emma THERY",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Al Fahidi Historical Neighbourhood": {
+    "src": "/images/destinations/al-fahidi/attraction.jpg",
+    "alt": "Traditional buildings in Al Fahidi, Dubai",
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Fahidi_Historic_Neighbourhood_-_Dubai.jpg",
+    "artist": "Sarkar.abhik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Burj Khalifa": {
+    "src": "/images/destinations/burj-khalifa/attraction.jpg",
+    "alt": "Burj Khalifa in Downtown Dubai",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Dubai.Burj_Khalifa.jpg",
+    "artist": "Andrew Moore from Johannesburg, South Africa",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Dubai Marina": {
+    "src": "/images/destinations/dubai-marina/attraction.jpg",
+    "alt": "Dubai Marina waterfront",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_Marina(1).jpg",
+    "artist": "Håkan Dahlström from Malmö, Sweden",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Star Ferry": {
+    "src": "/images/destinations/star-ferry/attraction.jpg",
+    "alt": "Star Ferry crossing Victoria Harbour in Hong Kong",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-12-27_A_Star_Ferry_crosses_Victoria_Harbour_1.jpg",
+    "artist": "Alexkom000",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Victoria Peak": {
+    "src": "/images/destinations/victoria-peak/attraction.jpg",
+    "alt": "Hong Kong skyline from Victoria Peak",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_viewed_from_Victoria_Peak.jpg",
+    "artist": "Haydn Hsin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Lantau Island": {
+    "src": "/images/destinations/lantau-island/attraction.jpg",
+    "alt": "Tai O fishing village on Lantau Island",
+    "source": "https://commons.wikimedia.org/wiki/File:Stilt_houses_Tai_O.jpg",
+    "artist": "User: (WT-shared) Maklinchi at  wts wikivoyage",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Stilt_houses_Tai_O.jpg"
+  },
+  "Yogyakarta": {
+    "src": "/images/destinations/yogyakarta/attraction.jpg",
+    "alt": "Batik making in Yogyakarta",
+    "source": "https://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Taman-Sari-Batik-manufacturing-01.jpg",
+    "artist": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Borobudur": {
+    "src": "/images/destinations/borobudur/attraction.jpg",
+    "alt": "Stupas on the upper terraces of Borobudur Temple",
+    "source": "https://commons.wikimedia.org/wiki/File:Borobudur_stupas_on_upper_terrace.jpg",
+    "artist": "Gunawan Kartapranata",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kuala Lumpur": {
+    "src": "/images/destinations/kuala-lumpur/attraction.jpg",
+    "alt": "Petaling Street market in Kuala Lumpur",
+    "source": "https://commons.wikimedia.org/wiki/File:Petaling_Street,_a_Chinatown_area_in_the_city_of_Kuala_Lumpur_(1).jpg",
+    "artist": "Sam Hidayat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "George Town": {
+    "src": "/images/destinations/george-town/attraction.jpg",
+    "alt": "Heritage shophouses in George Town, Penang",
+    "source": "https://commons.wikimedia.org/wiki/File:Market_Street_in_George_Town,_Penang_2025.jpg",
+    "artist": "HundenvonPenang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Langkawi": {
+    "src": "/images/destinations/langkawi/attraction.jpg",
+    "alt": "Mangroves in Kilim Geoforest Park on Langkawi",
+    "source": "https://commons.wikimedia.org/wiki/File:Langkawi_Mangrove_Forest.jpg",
+    "artist": "Leonardo0511",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Choose a reef or lagoon island": {
+    "src": "/images/destinations/maldives/lagoon.jpg",
+    "alt": "Aerial view of a lagoon island in the Maldives",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_shot,_Maldives.jpg",
+    "artist": "Dr. Ondřej Havelka (cestovatel)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Set aside a morning for snorkelling": {
+    "src": "/images/destinations/maldives/snorkelling.jpg",
+    "alt": "A view from a snorkelling reef in the Maldives",
+    "source": "https://commons.wikimedia.org/wiki/File:Snorkel_Selfie_in_Omadhoo_in_Maldives..JPG",
+    "artist": "Rudolph.A.furtado",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Finish with an unhurried beach stay": {
+    "src": "/images/destinations/maldives/beach.jpg",
+    "alt": "Sandy beach in the Maldives",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_in_the_Maldives.jpg",
+    "artist": "Priyaflorenceshah",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "London museums": {
+    "src": "/images/destinations/london/attraction.jpg",
+    "alt": "Great Court inside the British Museum in London",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Court,_British_Museum_2024-12-20.jpg",
+    "artist": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Bath": {
+    "src": "/images/destinations/bath/attraction.jpg",
+    "alt": "Georgian houses at the Royal Crescent in Bath",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Royal_Crescent,_Bath,_UK.jpg",
+    "artist": "Finnns",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Cotswold": {
+    "src": "/images/destinations/cotswolds/attraction.jpg",
+    "alt": "Stone cottages in Castle Combe in the Cotswolds",
+    "source": "https://commons.wikimedia.org/wiki/File:Street_in_Castle_Combe_Village.jpg",
+    "artist": "David Wipf",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Loire Valley": {
+    "src": "/images/destinations/loire-valley/attraction.jpg",
+    "alt": "Chateau de Chambord in the Loire Valley",
+    "source": "https://commons.wikimedia.org/wiki/File:Chateau_de_Chambord_Reflected.jpg",
+    "artist": "Eric Kilby",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Lyon": {
+    "src": "/images/destinations/lyon/attraction.jpg",
+    "alt": "Historic streets in Lyon old town",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_St_Jean,_Lyon.JPG",
+    "artist": "Gonedelyon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Pune": {
+    "src": "/images/destinations/pune/catalogue.jpg",
+    "alt": "Pune",
+    "source": "https://commons.wikimedia.org/wiki/File:Pune_West_skyline_-_March_2017.jpg",
+    "artist": "Ujjawal.Gayakwad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Naxos coastal villages": {
+    "src": "/images/destinations/naxos/catalogue.jpg",
+    "alt": "Naxos",
+    "source": "https://commons.wikimedia.org/wiki/File:Naxos_%CE%9D%CE%AC%CE%BE%CE%BF%CF%82_2020-08-20_02_Chora_Grotta_and_Vintzi_beaches.jpg",
+    "artist": "Manfred Werner (Tsui)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Athens archaeological walks": {
+    "src": "/images/destinations/acropolis-of-athens/catalogue.jpg",
+    "alt": "Acropolis of Athens",
+    "source": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+    "artist": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Madrid art galleries": {
+    "src": "/images/destinations/museo-del-prado/catalogue.jpg",
+    "alt": "Museo del Prado",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg",
+    "artist": "Emilio J. Rodríguez Posada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Barcelona modernist architecture": {
+    "src": "/images/destinations/casa-batllo/catalogue.jpg",
+    "alt": "Casa Batllo",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+    "artist": "ChristianSchd",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Copenhagen harbour": {
+    "src": "/images/destinations/nyhavn/catalogue.jpg",
+    "alt": "Nyhavn",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg",
+    "artist": "European Commission",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Oslo waterfront": {
+    "src": "/images/destinations/oslo-opera-house/catalogue.jpg",
+    "alt": "Oslo Opera House",
+    "source": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg",
+    "artist": "Pierre Blaché",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Scenic rail to the Valais": {
+    "src": "/images/destinations/glacier-express/catalogue.jpg",
+    "alt": "Glacier Express",
+    "source": "https://commons.wikimedia.org/wiki/File:CH_Landwasser_2.jpg",
+    "artist": "Daniel Schwen",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "Seville courtyards": {
+    "src": "/images/destinations/alcazar-of-seville/catalogue.jpg",
+    "alt": "Alcazar of Seville",
+    "source": "https://commons.wikimedia.org/wiki/File:Sevilla-2-2_(48040287512)-edit.jpg",
+    "artist": "Ajay Suresh from New York, NY, USA. Edited by MenkinAlRire",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Cappadocia valley walks": {
+    "src": "/images/destinations/cappadocia/catalogue.jpg",
+    "alt": "Cappadocia",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg",
+    "artist": "Arian Zwegers from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Ephesus archaeological site": {
+    "src": "/images/destinations/ephesus/catalogue.jpg",
+    "alt": "Ephesus",
+    "source": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+    "artist": "Benh LIEU SONG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Haarlem market square": {
+    "src": "/images/destinations/grote-markt-haarlem/catalogue.jpg",
+    "alt": "Grote Markt, Haarlem",
+    "source": "https://commons.wikimedia.org/wiki/File:HaarlemGroteMarkt1.JPG",
+    "artist": "Fryslan0109 at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:HaarlemGroteMarkt1.JPG"
+  },
+  "Brussels Grand Place": {
+    "src": "/images/destinations/grand-place/catalogue.jpg",
+    "alt": "Grand-Place",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand-Place,_Brussels_-_panorama,_June_2018.jpg",
+    "artist": "Celuici",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Bruges medieval centre": {
+    "src": "/images/destinations/bruges/catalogue.jpg",
+    "alt": "Bruges",
+    "source": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+    "artist": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Berlin Museum Island": {
+    "src": "/images/destinations/museum-island/catalogue.jpg",
+    "alt": "Museum Island",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_Museumsinsel_Fernsehturm.jpg",
+    "artist": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Ghent canal quays": {
+    "src": "/images/destinations/graslei/catalogue.jpg",
+    "alt": "Graslei",
+    "source": "https://commons.wikimedia.org/wiki/File:Graslei_gent_avondlicht.jpg",
+    "artist": "Michiel Hendryckx",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Vienna coffee houses": {
+    "src": "/images/destinations/cafe-central/catalogue.jpg",
+    "alt": "Cafe Central",
+    "source": "https://commons.wikimedia.org/wiki/File:Palais_Ferstel.jpg",
+    "artist": "User:Florian Prischl",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Palais_Ferstel.jpg"
+  },
+  "Munich old town": {
+    "src": "/images/destinations/marienplatz/catalogue.jpg",
+    "alt": "Marienplatz",
+    "source": "https://commons.wikimedia.org/wiki/File:Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg",
+    "artist": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Munich": {
+    "src": "/images/destinations/marienplatz/catalogue.jpg",
+    "alt": "Marienplatz",
+    "source": "https://commons.wikimedia.org/wiki/File:Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg",
+    "artist": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Kutná Hora old town": {
+    "src": "/images/destinations/kutna-hora/catalogue.jpg",
+    "alt": "Kutna Hora",
+    "source": "https://commons.wikimedia.org/wiki/File:Kutn%C3%A1_Hora_(003).jpg",
+    "artist": "al.trcka",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Prague castle district": {
+    "src": "/images/destinations/prague-castle/catalogue.jpg",
+    "alt": "Prague Castle",
+    "source": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_Praha,_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Salzburg musical heritage": {
+    "src": "/images/destinations/salzburg/catalogue.jpg",
+    "alt": "Salzburg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salzburg_(48489551981).jpg",
+    "artist": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Buda Castle Hill": {
+    "src": "/images/destinations/buda-castle/catalogue.jpg",
+    "alt": "Buda Castle",
+    "source": "https://commons.wikimedia.org/wiki/File:Budav%C3%A1ri_Palota,_ABCDEF_%C3%A9p%C3%BClet.jpg",
+    "artist": "Varius",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Salzkammergut lakes": {
+    "src": "/images/destinations/hallstatt/catalogue.jpg",
+    "alt": "Hallstatt",
+    "source": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG",
+    "artist": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Pest market halls": {
+    "src": "/images/destinations/great-market-hall-budapest/catalogue.jpg",
+    "alt": "Great Market Hall, Budapest",
+    "source": "https://commons.wikimedia.org/wiki/File:VasarcsarnokFotoThalerTamas.JPG",
+    "artist": "Thaler Tamas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Český Krumlov riverside": {
+    "src": "/images/destinations/cesky-krumlov/catalogue.jpg",
+    "alt": "Cesky Krumlov",
+    "source": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Stadtzentrum_von_Krumau_(2026).jpg",
+    "artist": "DominikCK1999",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Bratislava old town": {
+    "src": "/images/destinations/old-town-bratislava/catalogue.jpg",
+    "alt": "Old Town, Bratislava",
+    "source": "https://commons.wikimedia.org/wiki/File:Hlavn%C3%A9_n%C3%A1mestie-The_napoleonic_soldier,_Old_Town_Hall_and_Roland_Fountain-Bratislava.JPG",
+    "artist": "https://www.flickr.com/photos/jlascar/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Helsinki design district": {
+    "src": "/images/destinations/design-museum-helsinki/catalogue.jpg",
+    "alt": "Design Museum, Helsinki",
+    "source": "https://commons.wikimedia.org/wiki/File:Designmuseo_2019.jpg",
+    "artist": "Vadelmavene",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Douro Valley terraces": {
+    "src": "/images/destinations/douro-doc/catalogue.jpg",
+    "alt": "Douro DOC",
+    "source": "https://commons.wikimedia.org/wiki/File:Alto_Douro_Vinhateiro_visto_de_um_comboio.jpg",
+    "artist": "Fimartinho",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Bergen harbour": {
+    "src": "/images/destinations/bryggen/catalogue.jpg",
+    "alt": "Bryggen",
+    "source": "https://commons.wikimedia.org/wiki/File:Bryggen,_Bergen,_Noruega,_2019-09-08,_DD_115-117_PAN.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Stockholm old town": {
+    "src": "/images/destinations/gamla-stan/catalogue.jpg",
+    "alt": "Gamla stan",
+    "source": "https://commons.wikimedia.org/wiki/File:Gamla_stan_September_2014_01.jpg",
+    "artist": "Arild Vågen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Roskilde Viking ships": {
+    "src": "/images/destinations/viking-ship-museum-roskilde/catalogue.jpg",
+    "alt": "Viking Ship Museum (Roskilde)",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_delle_navi_vichinghe_di_Roskilde.JPG",
+    "artist": "Jose Antonio",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Museo_delle_navi_vichinghe_di_Roskilde.JPG"
+  },
+  "Copenhagen cycle routes": {
+    "src": "/images/destinations/cycling-in-copenhagen/catalogue.jpg",
+    "alt": "Cycling in Copenhagen",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyclists_at_red_2.jpg",
+    "artist": "heb@Wikimedia Commons (mail)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Malmö waterfront": {
+    "src": "/images/destinations/turning-torso/catalogue.jpg",
+    "alt": "Turning Torso",
+    "source": "https://commons.wikimedia.org/wiki/File:Turning_Torso2.jpg",
+    "artist": "Amjad Sheikh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Reykjavík harbour": {
+    "src": "/images/destinations/reykjavik/catalogue.jpg",
+    "alt": "Reykjavik",
+    "source": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk,_view_from_Hallgr%C3%ADmskirkja_(2).jpg",
+    "artist": "Olga Ernst",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "South Coast waterfalls": {
+    "src": "/images/destinations/skogafoss/catalogue.jpg",
+    "alt": "Skogafoss",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-05-24_35_Sk%C3%B3gafoss.jpg",
+    "artist": "Hansueli Krapf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Flåm railway": {
+    "src": "/images/destinations/flam-line/catalogue.jpg",
+    "alt": "Flam Line",
+    "source": "https://commons.wikimedia.org/wiki/File:Fl%C3%A5msbana.jpg",
+    "artist": "Karen",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Edinburgh closes": {
+    "src": "/images/destinations/royal-mile/catalogue.jpg",
+    "alt": "Royal Mile",
+    "source": "https://commons.wikimedia.org/wiki/File:High_Street,_Edinburgh.JPG",
+    "artist": "Kim Traynor",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Isle of Skye coast": {
+    "src": "/images/destinations/neist-point/catalogue.jpg",
+    "alt": "Neist Point",
+    "source": "https://commons.wikimedia.org/wiki/File:Neist_Point,_Skye_-_tinklestoe.jpg",
+    "artist": "David and Lynn",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Dublin literary walks": {
+    "src": "/images/destinations/trinity-college-dublin/catalogue.jpg",
+    "alt": "Trinity College Dublin",
+    "source": "https://commons.wikimedia.org/wiki/File:The_entrance_of_the_historic_Trinity_College_(Unsplash).jpg",
+    "artist": "Stephen Bergin steve_",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Clare Atlantic coastline": {
+    "src": "/images/destinations/cliffs-of-moher/catalogue.jpg",
+    "alt": "Cliffs of Moher",
+    "source": "https://commons.wikimedia.org/wiki/File:Cliffs-Of-Moher-OBriens-From-South.JPG",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Sheki silk heritage": {
+    "src": "/images/destinations/shaki-azerbaijan/catalogue.jpg",
+    "alt": "Shaki, Azerbaijan",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%9E%C9%99ki_%C5%9F%C9%99h%C9%99ri_%C3%BCmumi_g%C3%B6r%C3%BCn%C3%BC%C5%9F._%C3%A7ayk%C9%99nar%C4%B1.jpg",
+    "artist": "Sefer azeri",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Nairobi wildlife conservation visits": {
+    "src": "/images/destinations/giraffe-centre/catalogue.jpg",
+    "alt": "Giraffe Centre",
+    "source": "https://commons.wikimedia.org/wiki/File:Giraffe_Centre_August_2025_04.jpg",
+    "artist": "Samwalton9",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Kazbegi mountain scenery": {
+    "src": "/images/destinations/stepantsminda/catalogue.jpg",
+    "alt": "Stepantsminda",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Stepantsminda_09.23.jpg",
+    "artist": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Gobustan rock carvings": {
+    "src": "/images/destinations/gobustan-national-park/catalogue.jpg",
+    "alt": "Gobustan National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Qobustan_giri%C5%9F_qayas%C4%B1_2026_(1).jpg",
+    "artist": "Rəcəb Yaxşı",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Lake Naivasha shores": {
+    "src": "/images/destinations/lake-naivasha/catalogue.jpg",
+    "alt": "Lake Naivasha",
+    "source": "https://commons.wikimedia.org/wiki/File:Naivasha_lake.jpg",
+    "artist": "undeklinable from España",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Chamarel highlands": {
+    "src": "/images/destinations/seven-coloured-earths/catalogue.jpg",
+    "alt": "Seven Coloured Earths",
+    "source": "https://commons.wikimedia.org/wiki/File:Seven_Coloured_Earths_Geopark_in_Chamarel,_Mauritius_(53697998768).jpg",
+    "artist": "\"dronepicr\"",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Mahé coastal roads": {
+    "src": "/images/destinations/mahe-seychelles/catalogue.jpg",
+    "alt": "Mahe, Seychelles",
+    "source": "https://commons.wikimedia.org/wiki/File:Seychelles_003.JPG",
+    "artist": "Hansueli Krapf (User:Simisa)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "Le Morne lagoon": {
+    "src": "/images/destinations/le-morne-brabant/catalogue.jpg",
+    "alt": "Le Morne Brabant",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "artist": "\"dronepicr\"",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Cape Town peninsula": {
+    "src": "/images/destinations/cape-point/catalogue.jpg",
+    "alt": "Cape Point",
+    "source": "https://commons.wikimedia.org/wiki/File:Goodhope2.jpg",
+    "artist": "Ernmuhl at lb.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "La Digue by bicycle": {
+    "src": "/images/destinations/la-digue/catalogue.jpg",
+    "alt": "La Digue",
+    "source": "https://commons.wikimedia.org/wiki/File:Luftbild_Insel_La_Digue_Seychellen.DNG_(39617026111).jpg",
+    "artist": "dronepicr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Kruger wildlife drives": {
+    "src": "/images/destinations/kruger-national-park/catalogue.jpg",
+    "alt": "Kruger National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Kruger_Zebra.JPG",
+    "artist": "Nithin bolar k",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Serengeti plains": {
+    "src": "/images/destinations/serengeti-national-park/catalogue.jpg",
+    "alt": "Serengeti National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Serengeti-Landscape-2012.JPG",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Serengeti": {
+    "src": "/images/destinations/serengeti-national-park/catalogue.jpg",
+    "alt": "Serengeti National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Serengeti-Landscape-2012.JPG",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Arusha coffee country": {
+    "src": "/images/destinations/arusha/catalogue.jpg",
+    "alt": "Arusha",
+    "source": "https://commons.wikimedia.org/wiki/File:Arusha_City_view.jpg",
+    "artist": "Halidtz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Okavango Delta waterways": {
+    "src": "/images/destinations/okavango-delta/catalogue.jpg",
+    "alt": "Okavango Delta",
+    "source": "https://commons.wikimedia.org/wiki/File:Okavango_Delta,_Botswana1.jpg",
+    "artist": "Joachim Huber",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Ngorongoro highlands": {
+    "src": "/images/destinations/ngorongoro-conservation-area/catalogue.jpg",
+    "alt": "Ngorongoro Conservation Area",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngorongoro-1001-2.jpg",
+    "artist": "Grahampurse",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Ngorongoro": {
+    "src": "/images/destinations/ngorongoro-conservation-area/catalogue.jpg",
+    "alt": "Ngorongoro Conservation Area",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngorongoro-1001-2.jpg",
+    "artist": "Grahampurse",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Maun gateway": {
+    "src": "/images/destinations/maun-botswana/catalogue.jpg",
+    "alt": "Maun, Botswana",
+    "source": "https://commons.wikimedia.org/wiki/File:MaunAirview1.jpg",
+    "artist": "Susanne Mattes",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "Giza plateau": {
+    "src": "/images/destinations/giza-pyramid-complex/catalogue.jpg",
+    "alt": "Giza pyramid complex",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg",
+    "artist": "KennyOMG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Luxor temple sites": {
+    "src": "/images/destinations/luxor-temple/catalogue.jpg",
+    "alt": "Luxor Temple",
+    "source": "https://commons.wikimedia.org/wiki/File:1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._01.jpg",
+    "artist": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Marrakesh medina": {
+    "src": "/images/destinations/marrakesh/catalogue.jpg",
+    "alt": "Marrakesh",
+    "source": "https://commons.wikimedia.org/wiki/File:Marrakech,_Morocco_(5421595453)_(5).jpg",
+    "artist": "YoTuT from United States",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Chobe riverfront": {
+    "src": "/images/destinations/chobe-national-park/catalogue.jpg",
+    "alt": "Chobe National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Gnus_zebras_chobe_national_park.jpg",
+    "artist": "Gorgo",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Gnus_zebras_chobe_national_park.jpg"
+  },
+  "Swakopmund coast": {
+    "src": "/images/destinations/swakopmund/catalogue.jpg",
+    "alt": "Swakopmund",
+    "source": "https://commons.wikimedia.org/wiki/File:Mole,_Jetty_and_Lighthouse_Swakopmund,_Namibia.jpg",
+    "artist": "Olga Ernst",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Essaouira fishing harbour": {
+    "src": "/images/destinations/essaouira/catalogue.jpg",
+    "alt": "Essaouira",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Ein_bemerkenswertes_historisches_Denkmal%22._16.jpg",
+    "artist": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Queen Elizabeth National Park": {
+    "src": "/images/destinations/queen-elizabeth-national-park/catalogue.jpg",
+    "alt": "Queen Elizabeth National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Crater_lake_in_Queen_Elizabeth_National_Park.jpg",
+    "artist": "Robert Weinkove using Minolta Dynax 4 camera",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "Livingstone and Victoria Falls": {
+    "src": "/images/destinations/victoria-falls/catalogue.jpg",
+    "alt": "Victoria Falls",
+    "source": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Victoria Falls viewpoints": {
+    "src": "/images/destinations/victoria-falls/catalogue.jpg",
+    "alt": "Victoria Falls",
+    "source": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kigali cultural visits": {
+    "src": "/images/destinations/kigali-genocide-memorial/catalogue.jpg",
+    "alt": "Kigali Genocide Memorial",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%AA%D7%A8_%D7%94%D7%94%D7%A0%D7%A6%D7%97%D7%94_%D7%9C%D7%A8%D7%A6%D7%97_%D7%94%D7%A2%D7%9D_%D7%91%D7%A8%D7%95%D7%90%D7%A0%D7%93%D7%94_%D7%91%D7%A7%D7%99%D7%92%D7%90%D7%9C%D7%99_12.jpg",
+    "artist": "Hanay",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Hwange game drives": {
+    "src": "/images/destinations/hwange-national-park/catalogue.jpg",
+    "alt": "Hwange National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Down_the_water_hole.jpg",
+    "artist": "JackyR",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "Lower Zambezi waterways": {
+    "src": "/images/destinations/lower-zambezi-national-park/catalogue.jpg",
+    "alt": "Lower Zambezi National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "artist": "Joachim Huber from Switzerland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "South Luangwa walking safaris": {
+    "src": "/images/destinations/south-luangwa-national-park/catalogue.jpg",
+    "alt": "South Luangwa National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Luangwa_River_crossing.jpg",
+    "artist": "Geoff Gallice",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Great Zimbabwe stone ruins": {
+    "src": "/images/destinations/great-zimbabwe/catalogue.jpg",
+    "alt": "Great Zimbabwe",
+    "source": "https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg",
+    "artist": "Andrew Moore from Johannesburg, South Africa",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Washington National Mall": {
+    "src": "/images/destinations/national-mall/catalogue.jpg",
+    "alt": "National Mall",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Mall,_Washington,_D.C._(20100325-DSC01310).jpg",
+    "artist": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "National Mall monuments": {
+    "src": "/images/destinations/national-mall/catalogue.jpg",
+    "alt": "National Mall",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Mall,_Washington,_D.C._(20100325-DSC01310).jpg",
+    "artist": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Lower Manhattan waterfront": {
+    "src": "/images/destinations/lower-manhattan/catalogue.jpg",
+    "alt": "Lower Manhattan",
+    "source": "https://commons.wikimedia.org/wiki/File:Luchtfoto_van_Lower_Manhattan.jpg",
+    "artist": "Daniele Pieroni",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "New York harbour": {
+    "src": "/images/destinations/new-york-harbor/catalogue.jpg",
+    "alt": "New York Harbor",
+    "source": "https://commons.wikimedia.org/wiki/File:Wpdms_terra_uppernewyorkbay.jpg",
+    "artist": "Decumanus at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "The Strip architecture": {
+    "src": "/images/destinations/las-vegas-strip/catalogue.jpg",
+    "alt": "Las Vegas Strip",
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_09_2017_4897.jpg",
+    "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Brooklyn neighbourhood walks": {
+    "src": "/images/destinations/brooklyn-heights-promenade/catalogue.jpg",
+    "alt": "Brooklyn Heights Promenade",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Heights_Promenade_(55268460453).jpg",
+    "artist": "ajay_suresh",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Red Rock Canyon trails": {
+    "src": "/images/destinations/red-rock-canyon-national-conservation-area/catalogue.jpg",
+    "alt": "Red Rock Canyon National Conservation Area",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Rock_Canyon_National_Conservation_Area_view_031513.JPG",
+    "artist": "Wilson44691",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Chinatown lanes": {
+    "src": "/images/destinations/chinatown-san-francisco/catalogue.jpg",
+    "alt": "Chinatown, San Francisco",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_China_Town_MC.jpg",
+    "artist": "Christian Mehlführer, User:Chmehl",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Golden Gate viewpoints": {
+    "src": "/images/destinations/golden-gate-bridge/catalogue.jpg",
+    "alt": "Golden Gate Bridge",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "artist": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Ferry Building waterfront": {
+    "src": "/images/destinations/san-francisco-ferry-building/catalogue.jpg",
+    "alt": "San Francisco Ferry Building",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferry_Building_San_Francisco_from_Hyatt_Regency_with_R-Evolution_and_Bay_Bridge_2026_dllu.jpg",
+    "artist": "Daniel Lu (User:dllu)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Griffith Observatory": {
+    "src": "/images/destinations/griffith-observatory/catalogue.jpg",
+    "alt": "Griffith Observatory",
+    "source": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
+    "artist": "Matthew Field",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "Smithsonian museums": {
+    "src": "/images/destinations/smithsonian-institution-building/catalogue.jpg",
+    "alt": "Smithsonian Institution Building",
+    "source": "https://commons.wikimedia.org/wiki/File:Smithsonian_Institution_Building_(53831938398).jpg",
+    "artist": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Santa Monica coast": {
+    "src": "/images/destinations/santa-monica-pier/catalogue.jpg",
+    "alt": "Santa Monica Pier",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_monica_pier_entrance_evening.jpg",
+    "artist": "web4camguy",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Georgetown waterfront": {
+    "src": "/images/destinations/georgetown-waterfront-park/catalogue.jpg",
+    "alt": "Georgetown Waterfront Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Georgetown_Waterfront_Park_-_Washington,_D.C..jpg",
+    "artist": "AgnosticPreachersKid",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Little Havana food walks": {
+    "src": "/images/destinations/little-havana/catalogue.jpg",
+    "alt": "Little Havana",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_Havana_Dominos_Park.JPG",
+    "artist": "Infrogmation of New Orleans",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Biscayne Bay": {
+    "src": "/images/destinations/biscayne-bay/catalogue.jpg",
+    "alt": "Biscayne Bay",
+    "source": "https://commons.wikimedia.org/wiki/File:Miami,_Florida,_Skyline_4.jpg",
+    "artist": "Wilfredor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Seward fjords": {
+    "src": "/images/destinations/kenai-fjords-national-park/catalogue.jpg",
+    "alt": "Kenai Fjords National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenai_Fjords_coast.jpg",
+    "artist": "NPS",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kenai_Fjords_coast.jpg"
+  },
+  "Denali landscape viewing": {
+    "src": "/images/destinations/denali-national-park-and-preserve/catalogue.jpg",
+    "alt": "Denali National Park and Preserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Every_Road-_Denali_(7945497984).jpg",
+    "artist": "Denali National Park and Preserve",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Every_Road-_Denali_(7945497984).jpg"
+  },
+  "Anchorage coastal trail": {
+    "src": "/images/destinations/tony-knowles-coastal-trail/catalogue.jpg",
+    "alt": "Tony Knowles Coastal Trail",
+    "source": "https://commons.wikimedia.org/wiki/File:Tony_Knowles_Coastal_Trail.jpg",
+    "artist": "James Brooks",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Boston Freedom Trail": {
+    "src": "/images/destinations/freedom-trail/catalogue.jpg",
+    "alt": "Freedom Trail",
+    "source": "https://commons.wikimedia.org/wiki/File:USA-The_Freedom_Trail.JPG",
+    "artist": "Ingfbruno",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Table Rock viewpoints": {
+    "src": "/images/destinations/table-rock-welcome-centre/catalogue.jpg",
+    "alt": "Table Rock Welcome Centre",
+    "source": "https://commons.wikimedia.org/wiki/File:Niagara_falls_visitor_center_04.07.2012_14-48-37.jpg",
+    "artist": "Dirk Ingo Franke",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Niagara-on-the-Lake": {
+    "src": "/images/destinations/niagara-on-the-lake/catalogue.jpg",
+    "alt": "Niagara-on-the-Lake",
+    "source": "https://commons.wikimedia.org/wiki/File:Niagara_on_the_lake.jpg",
+    "artist": "Paste Let’s have a chat. / Paste at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Granville Island market": {
+    "src": "/images/destinations/granville-island/catalogue.jpg",
+    "alt": "Granville Island",
+    "source": "https://commons.wikimedia.org/wiki/File:Granville_Island_view_from_Granville_Bridge_in_2010.jpg",
+    "artist": "Joe Mabel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Stanley Park seawall": {
+    "src": "/images/destinations/vancouver-seawall/catalogue.jpg",
+    "alt": "Vancouver Seawall",
+    "source": "https://commons.wikimedia.org/wiki/File:Seawall2.jpg",
+    "artist": "No machine-readable author provided. Bobanny assumed (based on copyright claims).",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Seawall2.jpg"
+  },
+  "North Shore mountain walks": {
+    "src": "/images/destinations/north-shore-mountains/catalogue.jpg",
+    "alt": "North Shore Mountains",
+    "source": "https://commons.wikimedia.org/wiki/File:Vancouver_Skyline_and_Mountains.jpg",
+    "artist": "Kyle Pearce/ DIY Genius",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "St Lawrence Market": {
+    "src": "/images/destinations/st-lawrence-market/catalogue.jpg",
+    "alt": "St. Lawrence Market",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Lawerence_South_Market_Exterior_202112.jpg",
+    "artist": "Canmenwalker",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Banff town trails": {
+    "src": "/images/destinations/banff-alberta/catalogue.jpg",
+    "alt": "Banff, Alberta",
+    "source": "https://commons.wikimedia.org/wiki/File:Town_of_Banff_viewed_from_Sulphur_Mountain.jpg",
+    "artist": "Ethan Sahagun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Distillery District": {
+    "src": "/images/destinations/distillery-district/catalogue.jpg",
+    "alt": "Distillery District",
+    "source": "https://commons.wikimedia.org/wiki/File:Gooderham.jpg",
+    "artist": "Geo Swan stitched by Marku1988 This image was created with Hugin.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Peru Andean archaeology": {
+    "src": "/images/destinations/cusco/catalogue.jpg",
+    "alt": "Cusco",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_Calle_Suecia.jpg",
+    "artist": "tomscoffin",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Yucatán Maya sites": {
+    "src": "/images/destinations/chichen-itza/catalogue.jpg",
+    "alt": "Chichen Itza",
+    "source": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+    "artist": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Mexico City historic centre": {
+    "src": "/images/destinations/historic-center-of-mexico-city/catalogue.jpg",
+    "alt": "Historic center of Mexico City",
+    "source": "https://commons.wikimedia.org/wiki/File:Z%C3%B3calo_cdmx.jpg",
+    "artist": "DenyDenisse",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Icefields Parkway viewpoints": {
+    "src": "/images/destinations/icefields-parkway/catalogue.jpg",
+    "alt": "Icefields Parkway",
+    "source": "https://commons.wikimedia.org/wiki/File:Icefields_Parkway_from_an_elevated_viewpoint,_Jasper_National_Park,_Alberta,_Canada.jpg",
+    "artist": "Ethan Sahagun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Iguaçu Falls": {
+    "src": "/images/destinations/iguazu-falls/catalogue.jpg",
+    "alt": "Iguazu Falls",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+    "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Patagonia glacier landscapes": {
+    "src": "/images/destinations/perito-moreno-glacier/catalogue.jpg",
+    "alt": "Perito Moreno Glacier",
+    "source": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_2023.jpg",
+    "artist": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Buenos Aires neighbourhoods": {
+    "src": "/images/destinations/la-boca/catalogue.jpg",
+    "alt": "La Boca",
+    "source": "https://commons.wikimedia.org/wiki/File:Caminito_in_2026.jpg",
+    "artist": "Gonzabar77",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Lima coastal districts": {
+    "src": "/images/destinations/miraflores-district-lima/catalogue.jpg",
+    "alt": "Miraflores District, Lima",
+    "source": "https://commons.wikimedia.org/wiki/File:Miraflores_2023.jpg",
+    "artist": "Mojnsen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Cusco and Sacred Valley": {
+    "src": "/images/destinations/sacred-valley/catalogue.jpg",
+    "alt": "Sacred Valley",
+    "source": "https://commons.wikimedia.org/wiki/File:Urubamba_-_Valle_Sagrado_3.JPG",
+    "artist": "Charles Gadbois",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Machu Picchu archaeological visit": {
+    "src": "/images/destinations/machu-picchu/catalogue.jpg",
+    "alt": "Machu Picchu",
+    "source": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+    "artist": "Draceane",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sigiriya rock landscapes": {
+    "src": "/images/destinations/sigiriya/catalogue.jpg",
+    "alt": "Sigiriya",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_(141688197).jpeg",
+    "artist": "Wrobell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Galle Fort walks": {
+    "src": "/images/destinations/galle-fort/catalogue.jpg",
+    "alt": "Galle Fort",
+    "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort.jpg",
+    "artist": "Rovin Shanila",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Queenstown lakeside": {
+    "src": "/images/destinations/queenstown-new-zealand/catalogue.jpg",
+    "alt": "Queenstown, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:Queenstown_1_(8168013172).jpg",
+    "artist": "Bernard Spragg. NZ from Christchurch, New Zealand",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Rotorua geothermal landscapes": {
+    "src": "/images/destinations/waiotapu/catalogue.jpg",
+    "alt": "Waiotapu",
+    "source": "https://commons.wikimedia.org/wiki/File:ChampagnePool-Wai-O-Tapu_rotated_MC.jpg",
+    "artist": "Christian Mehlführer, User:Chmehl",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "Milford Sound excursion": {
+    "src": "/images/destinations/milford-sound/catalogue.jpg",
+    "alt": "Milford Sound",
+    "source": "https://commons.wikimedia.org/wiki/File:Milford_Sound_(New_Zealand).JPG",
+    "artist": "Maros M r a z (Maros)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "Charyn Canyon": {
+    "src": "/images/destinations/charyn-canyon/catalogue.jpg",
+    "alt": "Charyn Canyon",
+    "source": "https://commons.wikimedia.org/wiki/File:Charyn_Canyon,_Kazakhstan_03.jpg",
+    "artist": "Bgag",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Sydney harbour ferries": {
+    "src": "/images/destinations/sydney-ferries/catalogue.jpg",
+    "alt": "Sydney Ferries",
+    "source": "https://commons.wikimedia.org/wiki/File:Bungaree,_Circular_Quay,_2017_(01).jpg",
+    "artist": "Bahnfrend",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Medeu valley": {
+    "src": "/images/destinations/medeu/catalogue.jpg",
+    "alt": "Medeu",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%B4%D0%B5%D1%83,_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B,_2023_%D0%B6%D1%8B%D0%BB%D2%93%D1%8B_%D2%9B%D0%B0%D2%A3%D1%82%D0%B0%D1%80_(1).jpg",
+    "artist": "Batyrbek.kz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Queensland reef excursions": {
+    "src": "/images/destinations/great-barrier-reef/catalogue.jpg",
+    "alt": "Great Barrier Reef",
+    "source": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg",
+    "artist": "NASA/Kjell Lindgren",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg"
+  },
+  "Melbourne laneways": {
+    "src": "/images/destinations/hosier-lane/catalogue.jpg",
+    "alt": "Hosier Lane",
+    "source": "https://commons.wikimedia.org/wiki/File:Hosier_Lane_from_Flinders_Street_Melbourne.jpg",
+    "artist": "WANG.PC",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Taipa Village": {
+    "src": "/images/destinations/taipa/catalogue.jpg",
+    "alt": "Taipa",
+    "source": "https://commons.wikimedia.org/wiki/File:Taipa_tourism_(95080).jpg",
+    "artist": "Syced",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Punakha valley": {
+    "src": "/images/destinations/punakha-dzong/catalogue.jpg",
+    "alt": "Punakha Dzong",
+    "source": "https://commons.wikimedia.org/wiki/File:Punakha_Dzong,_Bhutan_02.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Paro hillside monasteries": {
+    "src": "/images/destinations/paro-taktsang/catalogue.jpg",
+    "alt": "Paro Taktsang",
+    "source": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "artist": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Pokhara lakeside": {
+    "src": "/images/destinations/phewa-lake/catalogue.jpg",
+    "alt": "Phewa Lake",
+    "source": "https://commons.wikimedia.org/wiki/File:Phewa_lake,_Pokhara.jpg",
+    "artist": "Jmhullot",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Annapurna foothills": {
+    "src": "/images/destinations/annapurna/catalogue.jpg",
+    "alt": "Annapurna",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Face_of_Annapurna_I_(Main).jpg",
+    "artist": "PrajwalMohan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Nizwa fort": {
+    "src": "/images/destinations/nizwa-fort/catalogue.jpg",
+    "alt": "Nizwa Fort",
+    "source": "https://commons.wikimedia.org/wiki/File:Nizwa_(5).jpg",
+    "artist": "Andries Oudshoorn",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Muscat old port": {
+    "src": "/images/destinations/muttrah/catalogue.jpg",
+    "alt": "Muttrah",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_coastline_of_Muttrah.jpg",
+    "artist": "Izeberg007",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Siem Reap": {
+    "src": "/images/destinations/siem-reap/catalogue.jpg",
+    "alt": "Siem Reap",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Wat_Damnak.jpg",
+    "artist": "Willuconquer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Angkor temple circuit": {
+    "src": "/images/destinations/angkor-wat/catalogue.jpg",
+    "alt": "Angkor Wat",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Samarkand": {
+    "src": "/images/destinations/registan/catalogue.jpg",
+    "alt": "Registan",
+    "source": "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg",
+    "artist": "Registan_-_Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spain derivative work: MrPanyGoff",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Jungfraujoch": {
+    "src": "/images/destinations/jungfraujoch/catalogue.jpg",
+    "alt": "Jungfraujoch",
+    "source": "https://commons.wikimedia.org/wiki/File:Sphinx_et_Jungfrau_-_img_06980.jpg",
+    "artist": "Pmau",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Shimla ridge walk": {
+    "src": "/images/destinations/the-ridge-shimla/catalogue.jpg",
+    "alt": "The Ridge, Shimla",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Ridge_Shimla_5.jpg",
+    "artist": "Virusism",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Shimla Ridge": {
+    "src": "/images/destinations/the-ridge-shimla/catalogue.jpg",
+    "alt": "The Ridge, Shimla",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Ridge_Shimla_5.jpg",
+    "artist": "Virusism",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kullu Valley villages": {
+    "src": "/images/destinations/kullu/catalogue.jpg",
+    "alt": "Kullu",
+    "source": "https://commons.wikimedia.org/wiki/File:Beas_Valley_-_Palchan_-_Kullu_2014-05-10_2275.JPG",
+    "artist": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Vienna museum district": {
+    "src": "/images/destinations/museumsquartier/catalogue.jpg",
+    "alt": "MuseumsQuartier",
+    "source": "https://commons.wikimedia.org/wiki/File:MuseumsQuartier_Wien_Sept_2020_1.jpg",
+    "artist": "Kasa Fue",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Munnar tea hills": {
+    "src": "/images/destinations/munnar/catalogue.jpg",
+    "alt": "Munnar",
+    "source": "https://commons.wikimedia.org/wiki/File:Munnar_Overview.jpg",
+    "artist": "Kondephy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sarnath Buddhist heritage": {
+    "src": "/images/destinations/dhamek-stupa/catalogue.jpg",
+    "alt": "Dhamek Stupa",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhamek_Stupa,_Sarnath.jpg",
+    "artist": "GONG JIE",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Hanuman Garhi": {
+    "src": "/images/destinations/hanuman-garhi-temple/catalogue.jpg",
+    "alt": "Hanuman Garhi Temple",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanuman_Garhi_Temple,_a_major_religious_site_in_Ayodhya_utter_pradesh.jpg",
+    "artist": "Prashant Kharote",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sarayu ghats": {
+    "src": "/images/destinations/ram-ki-paidi/catalogue.jpg",
+    "alt": "Ram Ki Paidi",
+    "source": "https://commons.wikimedia.org/wiki/File:Sarayu_River_night_view,_Ayodhya_001.jpg",
+    "artist": "रूही",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Dwarkadhish temple": {
+    "src": "/images/destinations/dwarkadhish-temple/catalogue.jpg",
+    "alt": "Dwarkadhish Temple",
+    "source": "https://commons.wikimedia.org/wiki/File:Dwarakadheesh_Temple,_2014.jpg",
+    "artist": "Vishnupranay.k",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Gothenburg archipelago": {
+    "src": "/images/destinations/gothenburg-archipelago/attraction.jpg",
+    "alt": "Coastal scenery in the Gothenburg archipelago",
+    "source": "https://commons.wikimedia.org/wiki/File:Gothenburg_Archipelago,_Sweden_(40896846863).jpg",
+    "artist": "Pom' from France, European Union",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Tbilisi old town": {
+    "src": "/images/destinations/old-tbilisi/attraction.jpg",
+    "alt": "Historic buildings in Old Tbilisi",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Old_Tbilisi.jpg",
+    "artist": "AlexandreAssatiani",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Delft pottery workshops": {
+    "src": "/images/destinations/delftware/attraction.jpg",
+    "alt": "Royal Delft pottery factory in Delft",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Delft_factory,_Delft_(2022)_01.jpg",
+    "artist": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 07:24, 16 May 2022 (UTC)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "South Beach Art Deco district": {
+    "src": "/images/destinations/miami-beach-architectural-district/attraction.jpg",
+    "alt": "Art Deco buildings on Ocean Drive, Miami Beach",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocean_Drive_in_the_Miami_Beach_Art_Deco_Historic_District.jpg",
+    "artist": "Robbschultz69",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sweden": {
+    "src": "/images/destinations/sweden/catalogue.jpg",
+    "alt": "Sweden",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_goat_on_December_21,_2009.jpg",
+    "artist": "Seppo Laine",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Turkey": {
+    "src": "/images/destinations/turkey/catalogue.jpg",
+    "alt": "Turkey",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodrum_Castle_(2017).jpg",
+    "artist": "Serhio Magpie",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Czech Republic": {
+    "src": "/images/destinations/czech-republic/catalogue.jpg",
+    "alt": "Czech Republic",
+    "source": "https://commons.wikimedia.org/wiki/File:Karlovy_Vary_downtown_2..jpg",
+    "artist": "Dudva",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Georgia": {
+    "src": "/images/destinations/georgia-country/catalogue.jpg",
+    "alt": "Georgia (country)",
+    "source": "https://commons.wikimedia.org/wiki/File:The_alpine_landscapes_of_northwestern_Georgia,_southeastern_Europe.jpg",
+    "artist": "Lodian",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Scotland": {
+    "src": "/images/destinations/scotland/catalogue.jpg",
+    "alt": "Scotland",
+    "source": "https://commons.wikimedia.org/wiki/File:Stirling_Castle_and_Sorroundings.JPG",
+    "artist": "Janfrie1988",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Stirling_Castle_and_Sorroundings.JPG"
+  },
+  "Tanzania": {
+    "src": "/images/destinations/tanzania/catalogue.jpg",
+    "alt": "Tanzania",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngorongoro_2012_05_29_2253_(7500941860).jpg",
+    "artist": "Harvey Barrison from Massapequa, NY, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Rwanda": {
+    "src": "/images/destinations/rwanda/catalogue.jpg",
+    "alt": "Rwanda",
+    "source": "https://commons.wikimedia.org/wiki/File:High_Angle_View_Of_Kigali_City_Street_on_November_29,_2018._Emmanuel_Kwizera.jpg",
+    "artist": "Emmanuelkwizera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Namibia": {
+    "src": "/images/destinations/namibia/catalogue.jpg",
+    "alt": "Namibia",
+    "source": "https://commons.wikimedia.org/wiki/File:Robbenkolonie_Sklelettk%C3%BCste_anagoria.JPG",
+    "artist": "Anagoria",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Uganda": {
+    "src": "/images/destinations/uganda/catalogue.jpg",
+    "alt": "Uganda",
+    "source": "https://commons.wikimedia.org/wiki/File:Lions_in_tree_uganda_Queen_eliznp.jpg",
+    "artist": "M. Bellis",
+    "license": "CC BY-SA 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
+  },
+  "USA": {
+    "src": "/images/destinations/united-states/catalogue.jpg",
+    "alt": "United States",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_Public_Garden_-_Boston,_MA_-_DSC01502.JPG",
+    "artist": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "USA Tour Packages": {
+    "src": "/images/destinations/united-states/catalogue.jpg",
+    "alt": "United States",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_Public_Garden_-_Boston,_MA_-_DSC01502.JPG",
+    "artist": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Canada Tour Packages": {
+    "src": "/images/destinations/canada/catalogue.jpg",
+    "alt": "Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Art_Gallery_--_2022_--_1923.jpg",
+    "artist": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Zimbabwe": {
+    "src": "/images/destinations/zimbabwe/catalogue.jpg",
+    "alt": "Zimbabwe",
+    "source": "https://commons.wikimedia.org/wiki/File:Eastgate_Centre,_Harare,_Zimbabwe.jpg",
+    "artist": "David Brazier",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "South America Tour Packages": {
+    "src": "/images/destinations/south-america/catalogue.jpg",
+    "alt": "South America",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(5).jpg",
+    "artist": "Neil Palmer/CIAT",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Argentina Tour Packages": {
+    "src": "/images/destinations/argentina/catalogue.jpg",
+    "alt": "Argentina",
+    "source": "https://commons.wikimedia.org/wiki/File:PA280461.JPG",
+    "artist": "Marcos Papais [marcos.papais@gmail.com]",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:PA280461.JPG"
+  },
+  "Antarctica Cruise Tour Packages": {
+    "src": "/images/destinations/antarctica/catalogue.jpg",
+    "alt": "Antarctica",
+    "source": "https://commons.wikimedia.org/wiki/File:Transantarctic_mountain_hg.jpg",
+    "artist": "Hannes Grobe, Alfred Wegener Institute",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "Alaska": {
+    "src": "/images/destinations/alaska/catalogue.jpg",
+    "alt": "Alaska",
+    "source": "https://commons.wikimedia.org/wiki/File:Byron_Glacier_AK.jpg",
+    "artist": "Ianaré Sévi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Nepal": {
+    "src": "/images/destinations/nepal/catalogue.jpg",
+    "alt": "Nepal",
+    "source": "https://commons.wikimedia.org/wiki/File:Kathmandu_Valley.jpg",
+    "artist": "*saipal",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Stockholm archipelago": {
+    "src": "/images/destinations/stockholm-archipelago/catalogue.jpg",
+    "alt": "Stockholm archipelago",
+    "source": "https://commons.wikimedia.org/wiki/File:SvenskaHogarnaHamn.JPG",
+    "artist": "Yqir",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:SvenskaHogarnaHamn.JPG"
+  },
+  "Rovaniemi forest trails": {
+    "src": "/images/destinations/rovaniemi/catalogue.jpg",
+    "alt": "Rovaniemi",
+    "source": "https://commons.wikimedia.org/wiki/File:Rovaniemi_pajakyla_2.jpg",
+    "artist": "Ulla",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rovaniemi_pajakyla_2.jpg"
+  },
+  "Rovaniemi": {
+    "src": "/images/destinations/rovaniemi/catalogue.jpg",
+    "alt": "Rovaniemi",
+    "source": "https://commons.wikimedia.org/wiki/File:Rovaniemi_pajakyla_2.jpg",
+    "artist": "Ulla",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rovaniemi_pajakyla_2.jpg"
+  },
+  "High Tatras walking trails": {
+    "src": "/images/destinations/high-tatras/catalogue.jpg",
+    "alt": "High Tatras",
+    "source": "https://commons.wikimedia.org/wiki/File:Gerlachovsk%C3%BD_%C5%A1t%C3%ADt_ze_Slavkovsk%C3%A9ho_%C5%A1t%C3%ADtu.JPG",
+    "artist": "Michal Klajban",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Sognefjord villages": {
+    "src": "/images/destinations/sognefjord/catalogue.jpg",
+    "alt": "Sognefjord",
+    "source": "https://commons.wikimedia.org/wiki/File:From_the_Stalheim.jpg",
+    "artist": "Kenny Louie",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Odense historic streets": {
+    "src": "/images/destinations/odense/catalogue.jpg",
+    "alt": "Odense",
+    "source": "https://commons.wikimedia.org/wiki/File:Medieval_building_in_Odense.jpg",
+    "artist": "(WT-en) Disonyxiated at English Wikivoyage",
+    "license": "CC BY-SA 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
+  },
+  "Maasai Mara game drives": {
+    "src": "/images/destinations/maasai-mara/catalogue.jpg",
+    "alt": "Maasai Mara",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainbow_at_Masaai_Mara.jpg",
+    "artist": "Siddharth Maheshwari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Masai Mara": {
+    "src": "/images/destinations/maasai-mara/catalogue.jpg",
+    "alt": "Maasai Mara",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainbow_at_Masaai_Mara.jpg",
+    "artist": "Siddharth Maheshwari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Galway music venues": {
+    "src": "/images/destinations/galway/catalogue.jpg",
+    "alt": "Galway",
+    "source": "https://commons.wikimedia.org/wiki/File:Galway_ShopSt.JPG",
+    "artist": "User:Jpatokal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sossusvlei dunes": {
+    "src": "/images/destinations/sossusvlei/catalogue.jpg",
+    "alt": "Sossusvlei",
+    "source": "https://commons.wikimedia.org/wiki/File:Sossusvlei-view-from-above.jpg",
+    "artist": "Moongateclimber",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei-view-from-above.jpg"
+  },
+  "Entebbe lakeshore": {
+    "src": "/images/destinations/entebbe/catalogue.jpg",
+    "alt": "Entebbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Entebbe_Aerial_view.jpg",
+    "artist": "Niranjanoak",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Bwindi forest": {
+    "src": "/images/destinations/bwindi-impenetrable-national-park/catalogue.jpg",
+    "alt": "Bwindi Impenetrable National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla.jpg",
+    "artist": "Flickr user: futureatlas.com https://www.flickr.com/people/87913776@N00/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Montréal old town": {
+    "src": "/images/destinations/old-montreal/catalogue.jpg",
+    "alt": "Old Montreal",
+    "source": "https://commons.wikimedia.org/wiki/File:Place_Jacques-Cartier_-_Ouest.jpg",
+    "artist": "Jeangagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Wahiba Sands camps": {
+    "src": "/images/destinations/wahiba-sands/catalogue.jpg",
+    "alt": "Wahiba Sands",
+    "source": "https://commons.wikimedia.org/wiki/File:Wahiba_Sands2.jpg",
+    "artist": "Flickr user: Andries3 https://www.flickr.com/photos/andriesoudshoorn/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Antarctic Peninsula landings subject to conditions": {
+    "src": "/images/destinations/antarctic-peninsula/catalogue.jpg",
+    "alt": "Antarctic Peninsula",
+    "source": "https://commons.wikimedia.org/wiki/File:8932-paradise-harbour-zodiac.JPG",
+    "artist": "Ryan Holliday (Wrh2)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Niseko": {
+    "src": "/images/destinations/niseko/catalogue.jpg",
+    "alt": "Niseko",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%85%AE%E3%81%88%E3%81%9F%E3%81%8E%E3%82%8B%E6%B3%A5%E3%81%AE%E6%B2%BC%EF%BC%88Mud_springs%EF%BC%89_-_panoramio.jpg",
+    "artist": "pakku",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Otaru": {
+    "src": "/images/destinations/otaru/catalogue.jpg",
+    "alt": "Otaru",
+    "source": "https://commons.wikimedia.org/wiki/File:Otaru_Hokkaido_Japan.jpg",
+    "artist": "Flickr user: Chi ing https://www.flickr.com/people/davelau/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Nikko": {
+    "src": "/images/destinations/nikko/catalogue.jpg",
+    "alt": "Nikko",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg",
+    "artist": "Jpatokal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Saariselka": {
+    "src": "/images/destinations/saariselka/catalogue.jpg",
+    "alt": "Saariselka",
+    "source": "https://commons.wikimedia.org/wiki/File:Saarisel%C3%A4n_kyl%C3%A4.jpg",
+    "artist": "Argus fin",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Saarisel%C3%A4n_kyl%C3%A4.jpg"
+  },
+  "Lofoten": {
+    "src": "/images/destinations/lofoten/catalogue.jpg",
+    "alt": "Lofoten",
+    "source": "https://commons.wikimedia.org/wiki/File:Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg",
+    "artist": "Lukas Beck",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Tromso": {
+    "src": "/images/destinations/tromso/catalogue.jpg",
+    "alt": "Tromso",
+    "source": "https://commons.wikimedia.org/wiki/File:MidnightSunInTromso.jpg",
+    "artist": "User: (WT-shared) Osopolar at wts wikivoyage",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:MidnightSunInTromso.jpg"
+  },
+  "Grindelwald": {
+    "src": "/images/destinations/grindelwald/catalogue.jpg",
+    "alt": "Grindelwald",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-07-22_Heimatmuseum,_Grindelwald.jpg",
+    "artist": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Nuremberg": {
+    "src": "/images/destinations/nuremberg/catalogue.jpg",
+    "alt": "Nuremberg",
+    "source": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Burg_im_Herbst_2013.jpg",
+    "artist": "DALIBRI",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Vienna": {
+    "src": "/images/destinations/vienna/catalogue.jpg",
+    "alt": "Vienna",
+    "source": "https://commons.wikimedia.org/wiki/File:0101-0102_-_Wien_-_Naitonalbibliothek.jpg",
+    "artist": "Andrew Bossi",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "Strasbourg": {
+    "src": "/images/destinations/strasbourg/catalogue.jpg",
+    "alt": "Strasbourg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garedestrasbourg.jpg",
+    "artist": "User: (WT-shared) Timo at wts wikivoyage aka. Timo Heuer at https://www.flickr.com/people/upim/",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Garedestrasbourg.jpg"
+  },
+  "Santa Claus Village": {
+    "src": "/images/destinations/santa-claus-village/catalogue.jpg",
+    "alt": "Santa Claus Village",
+    "source": "https://commons.wikimedia.org/wiki/File:Rovaniemi_pajakyla_2.jpg",
+    "artist": "Ulla",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rovaniemi_pajakyla_2.jpg"
+  },
+  "Quebec": {
+    "src": "/images/destinations/quebec-city/catalogue.jpg",
+    "alt": "Quebec City",
+    "source": "https://commons.wikimedia.org/wiki/File:ChateauFrontenac.jpg",
+    "artist": "Joël Truchon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "Bavaria": {
+    "src": "/images/destinations/bavaria/catalogue.jpg",
+    "alt": "Bavaria",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Bartholom%C3%A4_flip666.jpg",
+    "artist": "Philipp Schäufele - User: (WT-shared) Flip666 at wts wikivoyage",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Mussoorie ridge walks": {
+    "src": "/images/destinations/mussoorie/catalogue.jpg",
+    "alt": "Mussoorie",
+    "source": "https://commons.wikimedia.org/wiki/File:Beautiful_Mussoorie.jpg",
+    "artist": "Bibek2011",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Key Monastery": {
+    "src": "/images/destinations/key-monastery/catalogue.jpg",
+    "alt": "Key Monastery",
+    "source": "https://commons.wikimedia.org/wiki/File:Ki_Monastery.jpg",
+    "artist": "4ocima from Czech Republic",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Jodhpur blue city": {
+    "src": "/images/destinations/jodhpur/catalogue.jpg",
+    "alt": "Jodhpur",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Blue_Ramparts2.JPG",
+    "artist": "User: (WT-shared) Jpatokal at wts wikivoyage",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kufri hillside": {
+    "src": "/images/destinations/kufri-india/catalogue.jpg",
+    "alt": "Kufri, India",
+    "source": "https://commons.wikimedia.org/wiki/File:Kufri_Simla_Himachal_India_(4).jpg",
+    "artist": "Shahnoor Habib Munmun",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Ghangaria walking base": {
+    "src": "/images/destinations/ghangaria/catalogue.jpg",
+    "alt": "Ghangaria",
+    "source": "https://commons.wikimedia.org/wiki/File:Gangharia.jpg",
+    "artist": "Alokprasad",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Bandhavgarh sal forest": {
+    "src": "/images/destinations/bandhavgarh-national-park/catalogue.jpg",
+    "alt": "Bandhavgarh National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:2_Tigers_Bandhavgarh_National_Park_Madhya_Pradesh_India.jpg",
+    "artist": "NH53",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Ranthambore Fort": {
+    "src": "/images/destinations/sawai-madhopur/catalogue.jpg",
+    "alt": "Ranthambore Fort in Rajasthan",
+    "source": "https://commons.wikimedia.org/wiki/File:Ranthambhore_Fort.jpg",
+    "artist": "Manojmeena",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Rudraprayag halt": {
+    "src": "/images/destinations/rudraprayag/catalogue.jpg",
+    "alt": "Rudraprayag",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayam_063.jpg",
+    "artist": "Vijayakumarblathur",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Old city lanes": {
+    "src": "/images/destinations/varanasi/catalogue.jpg",
+    "alt": "Varanasi",
+    "source": "https://commons.wikimedia.org/wiki/File:India_-_Varanasi_sun_greet_-_0270.jpg",
+    "artist": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Udaipur lakefront": {
+    "src": "/images/destinations/udaipur/waterfront.jpg",
+    "alt": "City Palace on Lake Pichola in Udaipur",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Palace_by_lake_Pichola,_Udaipur.jpg",
+    "artist": "tommy",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Mumbai waterfront": {
+    "src": "/images/destinations/mumbai/waterfront.jpg",
+    "alt": "Gateway of India from Mumbai Harbour",
+    "source": "https://commons.wikimedia.org/wiki/File:Gateway_of_India,_Mumbai,_India.jpg",
+    "artist": "© ShadesofIndia",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Alappuzha backwaters": {
+    "src": "/images/destinations/alappuzha/attraction.jpg",
+    "alt": "Houseboat on the Alappuzha backwaters",
+    "source": "https://commons.wikimedia.org/wiki/File:House_Boat,_Alappuzha,_Kerala.jpg",
+    "artist": "Shameer Thajudeen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Amber Fort": {
+    "src": "/images/destinations/amer-fort/attraction.jpg",
+    "alt": "Amber Fort near Jaipur",
+    "source": "https://commons.wikimedia.org/wiki/File:Amer_Fort,_Jaipur.jpg",
+    "artist": "Varun1221",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Golden Circle geothermal landscapes": {
+    "src": "/images/destinations/geysir/attraction.jpg",
+    "alt": "Strokkur geyser in Iceland",
+    "source": "https://commons.wikimedia.org/wiki/File:Eruption_of_the_Strokkur.jpg",
+    "artist": "Bernd Thaller",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Kasol & Kheerganga": {
+    "src": "/images/destinations/kasol/attraction.jpg",
+    "alt": "The Parvati River at Kasol",
+    "source": "https://commons.wikimedia.org/wiki/File:Parvati_Valley_river_kasol.jpg",
+    "artist": "Alok Kumar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kasol riverside": {
+    "src": "/images/destinations/kasol/attraction.jpg",
+    "alt": "The Parvati River at Kasol",
+    "source": "https://commons.wikimedia.org/wiki/File:Parvati_Valley_river_kasol.jpg",
+    "artist": "Alok Kumar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Auli": {
+    "src": "/images/destinations/auli/attraction.jpg",
+    "alt": "Mountain slopes at Auli, Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Auli-slopes.jpg",
+    "artist": "User: (WT-shared) Karan44 at  wts wikivoyage",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Auli-slopes.jpg"
+  },
+  "Auli slopes": {
+    "src": "/images/destinations/auli/attraction.jpg",
+    "alt": "Mountain slopes at Auli, Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Auli-slopes.jpg",
+    "artist": "User: (WT-shared) Karan44 at  wts wikivoyage",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Auli-slopes.jpg"
+  },
+  "Mata Vaishno Devi Tour Packages": {
+    "src": "/images/destinations/vaishno-devi/attraction.jpg",
+    "alt": "Vaishno Devi Bhawan, Jammu and Kashmir",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaishno_Devi_Bhawan.jpg",
+    "artist": "Raulcaeser",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Bhawan pilgrimage walk": {
+    "src": "/images/destinations/vaishno-devi/attraction.jpg",
+    "alt": "Vaishno Devi Bhawan, Jammu and Kashmir",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaishno_Devi_Bhawan.jpg",
+    "artist": "Raulcaeser",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Char Dham Yatra": {
+    "src": "/images/destinations/kedarnath/attraction.jpg",
+    "alt": "Kedarnath Temple in the Himalayas",
+    "source": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_and_himalayas.jpg",
+    "artist": "Manaswrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Kedarnath pilgrimage": {
+    "src": "/images/destinations/kedarnath/attraction.jpg",
+    "alt": "Kedarnath Temple in the Himalayas",
+    "source": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_and_himalayas.jpg",
+    "artist": "Manaswrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Bir Billing": {
+    "src": "/images/destinations/bir-billing/attraction.jpg",
+    "alt": "Paragliding over Bir Billing in Himachal Pradesh",
+    "source": "https://commons.wikimedia.org/wiki/File:BIR_BILLING_PARAGLIDING.jpg",
+    "artist": "Kartik mj",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Weather-dependent tandem flight": {
+    "src": "/images/destinations/bir-billing/attraction.jpg",
+    "alt": "Paragliding over Bir Billing in Himachal Pradesh",
+    "source": "https://commons.wikimedia.org/wiki/File:BIR_BILLING_PARAGLIDING.jpg",
+    "artist": "Kartik mj",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Jyotirlinga": {
+    "src": "/images/destinations/somnath/attraction.jpg",
+    "alt": "Somnath Jyotirlinga temple in Gujarat",
+    "source": "https://commons.wikimedia.org/wiki/File:Somnath_Temple_Jyotirlinga.jpg",
+    "artist": "YAKSH75",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Select a shrine circuit": {
+    "src": "/images/destinations/somnath/attraction.jpg",
+    "alt": "Somnath Jyotirlinga temple in Gujarat",
+    "source": "https://commons.wikimedia.org/wiki/File:Somnath_Temple_Jyotirlinga.jpg",
+    "artist": "YAKSH75",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Gir National Park": {
+    "src": "/images/destinations/gir-national-park/attraction.jpg",
+    "alt": "An Asiatic lion in Gir National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Asiatic_Lion_at_Gir_National_Park,_Gujrat,_India_01.jpg",
+    "artist": "Rohit Sharma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Dharamshala & McLeodganj": {
+    "src": "/images/destinations/mcleodganj/attraction.jpg",
+    "alt": "McLeodganj in Dharamshala",
+    "source": "https://commons.wikimedia.org/wiki/File:Mcleodganj,_Dharmsala_(43188681145).jpg",
+    "artist": "Artemas Liu from Taipei, Taiwan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "McLeodganj": {
+    "src": "/images/destinations/mcleodganj/attraction.jpg",
+    "alt": "McLeodganj in Dharamshala",
+    "source": "https://commons.wikimedia.org/wiki/File:Mcleodganj,_Dharmsala_(43188681145).jpg",
+    "artist": "Artemas Liu from Taipei, Taiwan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "International Cruise Packages": {
+    "src": "/images/destinations/singapore-cruise-port/attraction.jpg",
+    "alt": "Singapore cruise terminal",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Cruise_Port.jpg",
+    "artist": "Thank You (23 Millions+) views",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Glencoe valley walks": {
+    "src": "/images/destinations/glencoe/attraction.jpg",
+    "alt": "Three Sisters above Glencoe valley in Scotland",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_Sisters_in_Glencoe_(43280546664).jpg",
+    "artist": "Markus Trienke",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Finnish Lakeland cabins": {
+    "src": "/images/destinations/finnish-lakeland/attraction.jpg",
+    "alt": "Rocky shore of Lake Saimaa in Finnish Lakeland",
+    "source": "https://commons.wikimedia.org/wiki/File:Typical_rocky_shores_of_Lake_Saimaa.jpg",
+    "artist": "Petritap",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Festive Tours": {
+    "src": "/images/destinations/jaipur-diwali/attraction.jpg",
+    "alt": "Diwali street lights in Jaipur",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwali_street_decorations_in_Jaipur.jpg",
+    "artist": "Marc Shandro from Calgary, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Istanbul ferry crossings": {
+    "src": "/images/destinations/istanbul-ferries/attraction.jpg",
+    "alt": "A passenger ferry on the Bosphorus in Istanbul",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul-9_ferry_on_the_Bosphorus_in_Istanbul,_Turkey_001.jpg",
+    "artist": "Moonik",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Amsterdam canal district": {
+    "src": "/images/destinations/amsterdam-canals/attraction.jpg",
+    "alt": "Houses along the Herengracht canal in Amsterdam",
+    "source": "https://commons.wikimedia.org/wiki/File:Canal_houses_on_the_Herengracht_at_dusk.jpg",
+    "artist": "Z3lvs",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Lake Louise shoreline": {
+    "src": "/images/destinations/lake-louise/attraction.jpg",
+    "alt": "Lake Louise shoreline in Banff National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Louise,_Canada,_Banff.jpg",
+    "artist": "Vlunyak",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Badrinath pilgrimage": {
+    "src": "/images/destinations/badrinath/attraction.jpg",
+    "alt": "Front of Badrinath Temple in Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Badrinath_Temple_(front_view).JPG",
+    "artist": "Neilsatyam",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Badrinath temple visit": {
+    "src": "/images/destinations/badrinath/attraction.jpg",
+    "alt": "Front of Badrinath Temple in Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Badrinath_Temple_(front_view).JPG",
+    "artist": "Neilsatyam",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Cologne": {
+    "src": "/images/destinations/cologne-market/attraction.jpg",
+    "alt": "Christmas market below Cologne Cathedral",
+    "source": "https://commons.wikimedia.org/wiki/File:Cologne_Cathedral_during_Weihnachtsmarkt.jpg",
+    "artist": "Feedmepaperr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Europe Christmas Market Tours": {
+    "src": "/images/destinations/cologne-market/attraction.jpg",
+    "alt": "Christmas market below Cologne Cathedral",
+    "source": "https://commons.wikimedia.org/wiki/File:Cologne_Cathedral_during_Weihnachtsmarkt.jpg",
+    "artist": "Feedmepaperr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Budapest Danube waterfront": {
+    "src": "/images/destinations/budapest-danube/attraction.jpg",
+    "alt": "Hungarian Parliament Building across the Danube in Budapest",
+    "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_Budapest_(54179693007).jpg",
+    "artist": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Prague Castle and the Vltava": {
+    "src": "/images/destinations/prague-vltava/attraction.jpg",
+    "alt": "Charles Bridge and Prague Castle above the Vltava",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_Vltava_River_Charles_Bridge_and_Castle_View.jpg",
+    "artist": "MichaelOpdenacker",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Prague": {
+    "src": "/images/destinations/prague-vltava/attraction.jpg",
+    "alt": "Charles Bridge and Prague Castle above the Vltava",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_Vltava_River_Charles_Bridge_and_Castle_View.jpg",
+    "artist": "MichaelOpdenacker",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Busan coastal markets": {
+    "src": "/images/destinations/busan-market/attraction.jpg",
+    "alt": "Jagalchi seafood market in Busan",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-03-15_Jagalchi_Market,_Busan,_South_Korea.jpg",
+    "artist": "Gary Bembridge",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Solang Valley excursions": {
+    "src": "/images/destinations/solang-valley/attraction.jpg",
+    "alt": "Snow in the Solang Valley near Manali",
+    "source": "https://commons.wikimedia.org/wiki/File:Solang_Valley,_Manali_04-01-2025.jpg",
+    "artist": "Roninshaikh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Guided seasonal snow activities": {
+    "src": "/images/destinations/solang-valley/attraction.jpg",
+    "alt": "Snow in the Solang Valley near Manali",
+    "source": "https://commons.wikimedia.org/wiki/File:Solang_Valley,_Manali_04-01-2025.jpg",
+    "artist": "Roninshaikh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Praslin palm forest": {
+    "src": "/images/destinations/praslin/attraction.jpg",
+    "alt": "Coco de mer palm in Vallee de Mai on Praslin",
+    "source": "https://commons.wikimedia.org/wiki/File:Vallee_de_Mai_waterfall_and_coco_de_mer_palm_Praslin_Seychelles.jpg",
+    "artist": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Vallee_de_Mai_waterfall_and_coco_de_mer_palm_Praslin_Seychelles.jpg"
+  },
+  "Atlas foothills": {
+    "src": "/images/destinations/atlas-foothills/photo.jpg",
+    "alt": "Arhbalou High Atlas Al Haouz Morocco Oct25 A7CR 08381",
+    "source": "https://commons.wikimedia.org/wiki/File:Arhbalou_High_Atlas_Al_Haouz_Morocco_Oct25_A7CR_08381.jpg",
+    "artist": "Timothy A. Gonsalves",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Aru valley": {
+    "src": "/images/destinations/aru-valley/photo.jpg",
+    "alt": "Aru Valley21",
+    "source": "https://commons.wikimedia.org/wiki/File:Aru_Valley21.jpg",
+    "artist": "Harshruti",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Aswan Nile islands": {
+    "src": "/images/destinations/aswan-nile-islands/photo.jpg",
+    "alt": "Aswan Elephantine Island R02",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_Elephantine_Island_R02.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "Finland Northern Lights Tours": {
+    "src": "/images/destinations/finland-northern-lights-tours/photo.jpg",
+    "alt": "Gentle but wide green aurora display over Tuikku, Kittilä, Lapland, Finland, 2023 September",
+    "source": "https://commons.wikimedia.org/wiki/File:Gentle_but_wide_green_aurora_display_over_Tuikku,_Kittil%C3%A4,_Lapland,_Finland,_2023_September.jpg",
+    "artist": "Ximonic (Simo Räsänen)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Etosha waterholes": {
+    "src": "/images/destinations/etosha-waterholes/photo.jpg",
+    "alt": "African Leopard Near Okevi Waterhole Etosha Namibia",
+    "source": "https://commons.wikimedia.org/wiki/File:African_Leopard_Near_Okevi_Waterhole_Etosha_Namibia.jpg",
+    "artist": "Axel Tschentscher",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Downtown neon signs": {
+    "src": "/images/destinations/downtown-neon-signs/photo.jpg",
+    "alt": "Neon Museum Las Vegas walkway",
+    "source": "https://commons.wikimedia.org/wiki/File:Neon_Museum_Las_Vegas_walkway.jpg",
+    "artist": "APK",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Downtown architecture": {
+    "src": "/images/destinations/downtown-architecture/photo.jpg",
+    "alt": "Walt Disney Concert Hall, Los Angeles",
+    "source": "https://commons.wikimedia.org/wiki/File:Walt_Disney_Concert_Hall,_Los_Angeles_(20518658664).jpg",
+    "artist": "Fabio Achilli from Milano, Italy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Kennedy Space Center excursion": {
+    "src": "/images/destinations/kennedy-space-center-excursion/photo.jpg",
+    "alt": "Kennedy Space Center, Rocket Garden, Power of Apollo",
+    "source": "https://commons.wikimedia.org/wiki/File:Kennedy_Space_Center,_Rocket_Garden,_Power_of_Apollo.jpg",
+    "artist": "Michael Rivera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Niagara Parkway": {
+    "src": "/images/destinations/niagara-parkway/photo.jpg",
+    "alt": "Niagara Parkway Between Fort Erie and Niagara Falls, Ontario",
+    "source": "https://commons.wikimedia.org/wiki/File:Niagara_Parkway_Between_Fort_Erie_and_Niagara_Falls,_Ontario_(29358751853).jpg",
+    "artist": "Ken Lund from Reno, Nevada, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Montreal": {
+    "src": "/images/destinations/montreal/photo.jpg",
+    "alt": "Vista de Montreal desde el Monte Royal, Canadá, 2017-08-12, DD 126-137 HDR PAN",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Montreal_desde_el_Monte_Royal,_Canad%C3%A1,_2017-08-12,_DD_126-137_HDR_PAN.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Rio de Janeiro viewpoints": {
+    "src": "/images/destinations/rio-de-janeiro-viewpoints/photo.jpg",
+    "alt": "Panoramic view of Rio de Janeiro at dusk from Sugarloaf Mountain, Brazil",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro_at_dusk_from_Sugarloaf_Mountain,_Brazil.jpg",
+    "artist": "Wilfredor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "Kandy cultural visits": {
+    "src": "/images/destinations/kandy-cultural-visits/photo.jpg",
+    "alt": "Kandy Sri Lanka Temple of the tooth",
+    "source": "https://commons.wikimedia.org/wiki/File:Kandy_Sri_Lanka_Temple_of_the_tooth.jpg",
+    "artist": "Thimuth",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Port Louis markets": {
+    "src": "/images/destinations/port-louis-markets/photo.jpg",
+    "alt": "Mauritius - Port Louis (Central Market)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mauritius_-_Port_Louis_(Central_Market)_(17118303459).jpg",
+    "artist": "Didier Baertschiger from Genève, Suisse",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Porto riverside": {
+    "src": "/images/destinations/porto-riverside/photo.jpg",
+    "alt": "Porto by Night Ribeira Waterfront and Douro River Reflections",
+    "source": "https://commons.wikimedia.org/wiki/File:Porto_by_Night_Ribeira_Waterfront_and_Douro_River_Reflections_(55245781032).jpg",
+    "artist": "Michael Gaylard from Horsham, UK",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Banke Bihari temple area": {
+    "src": "/images/destinations/banke-bihari-temple-area/photo.jpg",
+    "alt": "Banke Bihari Vrindavan",
+    "source": "https://commons.wikimedia.org/wiki/File:Banke_Bihari_Vrindavan.jpg",
+    "artist": "Kridha20",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Nubra Valley villages": {
+    "src": "/images/destinations/nubra-valley-villages/photo.jpg",
+    "alt": "Diskit gompa nubra2",
+    "source": "https://commons.wikimedia.org/wiki/File:Diskit_gompa_nubra2.jpg",
+    "artist": "Hynek Moravec",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "Indus Valley monasteries": {
+    "src": "/images/destinations/indus-valley-monasteries/photo.jpg",
+    "alt": "Thiksey Monastery, Ladakh 15",
+    "source": "https://commons.wikimedia.org/wiki/File:Thiksey_Monastery,_Ladakh_15.jpg",
+    "artist": "Bernard Gagnon Canon EOS REBEL T4i",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Hidimba temple forest": {
+    "src": "/images/destinations/hidimba-temple-forest/photo.jpg",
+    "alt": "Hidimba Devi Temple",
+    "source": "https://commons.wikimedia.org/wiki/File:Hidimba_Devi_Temple.jpg",
+    "artist": "Paul Evans from London, United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Dhankar valley views": {
+    "src": "/images/destinations/dhankar-valley-views/photo.jpg",
+    "alt": "Dhankar Gompa, Spiti",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhankar_Gompa,_Spiti.jpg",
+    "artist": "Deepank Ranka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Satpura guided nature walks": {
+    "src": "/images/destinations/satpura-guided-nature-walks/photo.jpg",
+    "alt": "Amazing Landscape @Satpura Tiger Reserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazing_Landscape_@Satpura_Tiger_Reserve.jpg",
+    "artist": "BSSKrishnaS",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Bet Dwarka excursion": {
+    "src": "/images/destinations/bet-dwarka-excursion/photo.jpg",
+    "alt": "Bet dwarka",
+    "source": "https://commons.wikimedia.org/wiki/File:Bet_dwarka.jpg",
+    "artist": "Mayuri Dawande",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Senado Square": {
+    "src": "/images/destinations/senado-square/photo.jpg",
+    "alt": "Senado Square, Macau",
+    "source": "https://commons.wikimedia.org/wiki/File:Senado_Square,_Macau_(7822063092).jpg",
+    "artist": "shankar s. from Poona (pune), India, India",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "St Petersburg canals": {
+    "src": "/images/destinations/st-petersburg-canals/photo.jpg",
+    "alt": "Saint Petersburg. Griboyedov Canal DSC03320 2200",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg._Griboyedov_Canal_DSC03320_2200.jpg",
+    "artist": "Alexxx1979",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sapporo": {
+    "src": "/images/destinations/sapporo/photo.jpg",
+    "alt": "Hokkaido Sapporo Odori Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Hokkaido_Sapporo_Odori_Park.jpg",
+    "artist": "Nkns",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "Gyeongju heritage sites": {
+    "src": "/images/destinations/gyeongju-heritage-sites/photo.jpg",
+    "alt": "Anapji Pond-Gyeongju-Korea-2006-02",
+    "source": "https://commons.wikimedia.org/wiki/File:Anapji_Pond-Gyeongju-Korea-2006-02.jpg",
+    "artist": "riNux from Taipei, Taiwan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Gyeongju": {
+    "src": "/images/destinations/gyeongju/photo.jpg",
+    "alt": "Courtyard of colorful paper lanterns and shadow patterns at Bulguksa temple Gyeongju South Korea",
+    "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_colorful_paper_lanterns_and_shadow_patterns_at_Bulguksa_temple_Gyeongju_South_Korea.jpg",
+    "artist": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Lake Kivu shores": {
+    "src": "/images/destinations/lake-kivu-shores/photo.jpg",
+    "alt": "Lake Kivu shoreline at Gisenyi",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Kivu_shoreline_at_Gisenyi.jpg",
+    "artist": "Philip Kromer",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "Zermatt": {
+    "src": "/images/destinations/zermatt/photo.jpg",
+    "alt": "View of Matterhorn from Zermatt village, Valais, Switzerland",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Matterhorn_from_Zermatt_village,_Valais,_Switzerland.jpg",
+    "artist": "Alltheswissthings",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}

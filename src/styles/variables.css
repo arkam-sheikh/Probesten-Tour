@@ -1,0 +1,30 @@
+@font-face {
+  font-family: Manrope;
+  src: url('/uk-ppc/assets/manrope.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+:root {
+  --orange: #f5931b;
+  --orange-dark: #934900;
+  --orange-soft: #fff3e1;
+  --orange-light: #ffc47a;
+  --orange-hover: #ffad49;
+  --ink: #142735;
+  --muted: #596873;
+  --navy: #162b39;
+  --navy-raised: #203340;
+  --blue: #285c86;
+  --blue-soft: #edf4fa;
+  --line: #e5e9eb;
+  --line-strong: #a5b5c0;
+  --paper: #fff;
+  --cream: #fffaf2;
+  --surface: #f7f9fa;
+  --mist: #e7eef3;
+  --white-glow: #fafcff;
+  --font-family: Manrope, system-ui, 'Segoe UI', sans-serif;
+}
+

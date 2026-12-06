@@ -1,0 +1,7 @@
+.overview {margin-block:clamp(32px,5vw,72px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,56px)}
+.overview p {margin:10px 0 14px}
+.overview a {color:var(--blue);text-decoration:underline}
+.gallery {display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img {width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.gallery img:last-child {margin-top:22px}
+@media(max-width:760px){.overview{grid-template-columns:1fr}.gallery img{aspect-ratio:4/3}}
