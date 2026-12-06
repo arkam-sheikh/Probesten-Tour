@@ -10,6 +10,8 @@ const nearbySubjects = {
   Rajasthan: ['Jaipur', 'Udaipur lakefront', 'Thar desert excursion'],
   Jaipur: ['/images/destinations/jaipur-diwali/attraction.jpg'],
   Japan: ['Tokyo', 'Osaka'],
+  Norway: ['Lofoten', 'Bergen harbour', 'Oslo waterfront', 'Alta'],
+  'Norway Midnight Sun Tours': ['Lofoten', 'Tromso', 'Alta'],
   Switzerland: ['Interlaken'],
   'Switzerland Summer Tours': ['Interlaken'],
   'Switzerland Winter Tours': ['Interlaken'],
