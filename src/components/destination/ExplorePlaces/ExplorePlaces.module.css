@@ -14,3 +14,5 @@
 :global(.travel) .action:hover { color: var(--blue); }
 @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+
+.photoCaption { display: block; font-size: .78rem; color: var(--muted, #51626d); margin-block: 3px 8px; }

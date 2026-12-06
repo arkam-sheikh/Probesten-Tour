@@ -4,6 +4,7 @@ import banners from '../../../data/bannerPhotographs.json'
 import upgrades from '../../../data/heroUpgrades.json'
 import verified from '../../../data/verifiedPhotographs.json'
 import { imageQualityCredits } from '../../../data/imageQuality'
+import cardPhotoLibrary from '../../../data/cardPhotoLibrary.json'
 import dubai from '../../../data/catalog/international-tour-packages/dubai-tour-packages/content'
 
 const campaign = Object.fromEntries([
@@ -26,7 +27,7 @@ const assigned = {
   'India Gate, Delhi': { source: 'https://commons.wikimedia.org/wiki/File:IndiaGate,_delhi.jpg', artist: 'HussainNellikkal', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', changes: 'Resized and cropped in the display.' },
 }
 
-const credits = [...new Map([photographs, banners, upgrades, campaign, verified, assigned, imageQualityCredits]
+const credits = [...new Map([photographs, banners, upgrades, campaign, verified, assigned, imageQualityCredits, Object.fromEntries(Object.values(cardPhotoLibrary).flat().map(photo => [photo.src, photo]))]
   .flatMap(Object.entries)
   .filter(([, photo]) => photo.source && photo.licenseUrl)
   .map(([label, photo]) => [photo.source, { ...photo, label: photo.alt || label }])).values()]

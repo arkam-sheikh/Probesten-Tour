@@ -12,6 +12,7 @@ export default function ExplorePlaces({ id, title, intro, places, onSelect }) {
         {image && <img src={image.src} alt={image.alt} width={image.width || 640} height={image.height || 360} loading="lazy" decoding="async" />}
         <div className={styles.body}>
           <h3>{place.name}</h3>
+          {image?.relatedCaption && <small className={styles.photoCaption}>Related photo: {image.relatedCaption}</small>}
           {place.description && <p>{place.description}</p>}
           {place.href ? <a className={styles.action} href={place.href}>Explore {place.name} <span aria-hidden="true">→</span></a>
             : <button className={styles.action} onClick={() => onSelect(place.name)}>Include in my trip <span aria-hidden="true">→</span></button>}

@@ -125,7 +125,7 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
     || (photo ? { src: '/travel/' + photo, alt: photoName } : undefined)
     || fullerPhoto || relatedPhotos[0]
     || (fallbackImage ? { src: fallbackImage[0], alt: fallbackImage[1] } : undefined), true)
-  const photos = planTourPhotos(heroPhoto, attractions, guide, routeCards, content?.photoKey)
+  const photos = planTourPhotos(heroPhoto, attractions, guide, routeCards, content?.photoKey, path)
   const siblings = trail.length > 1 ? childrenOf(trail.at(-2)).filter(item => item.href !== section.href).slice(0, 4) : []
   const context = trail.length > 1 ? trail.at(-2).label : ''
   const description = pageGuide?.description || preview?.description || section.description || content?.description || (children.length
