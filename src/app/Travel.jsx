@@ -12,6 +12,7 @@ import { editorialRoutes } from '../data/editorialRoutes'
 import TravelSection, { findSection } from '../pages/travel/TravelSection'
 import PrivacyPolicy from '../pages/legal/PrivacyPolicy'
 import TermsAndConditions from '../pages/legal/TermsAndConditions'
+import { mountSiteMotion } from '../animations/siteMotion'
 
 const asset = (file) => bestAsset('/travel/' + file)
 const whatsapp = 'https://wa.me/917011516551'
@@ -30,55 +31,11 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
   const [scrolled, setScrolled] = useState((globalThis.scrollY || 0) > 25)
 
   const page = useRef(null)
+  useEffect(() => mountSiteMotion(page.current), [pathname])
   useEffect(() => {
     if (!home || window.location.hash) return
     const timer = window.setTimeout(() => setIntroVisible(false), 2000)
     return () => window.clearTimeout(timer)
-  }, [])
-
-  useEffect(() => {
-    if (!home) return
-    const root = page.current
-    const pointer = root.querySelector('.travel-pointer')
-    const hero = root.querySelector('.hero')
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
-
-    function resetHero() {
-      hero.style.removeProperty('--hero-pointer-x')
-      hero.style.removeProperty('--hero-pointer-y')
-    }
-
-    function hidePointer() {
-      pointer.removeAttribute('data-active')
-      resetHero()
-    }
-
-    function movePointer(event) {
-      if (reducedMotion.matches || event.pointerType === 'touch') return
-      const { clientX, clientY, target } = event
-      pointer.style.transform = `translate3d(${clientX}px, ${clientY}px, 0)`
-      pointer.toggleAttribute('data-interactive', Boolean(target.closest('a, button, input, select, textarea, summary')))
-      pointer.setAttribute('data-active', '')
-      if (hero.contains(target)) {
-        const bounds = hero.getBoundingClientRect()
-        hero.style.setProperty('--hero-pointer-x', `${(0.5 - (clientX - bounds.left) / bounds.width) * 64}px`)
-        hero.style.setProperty('--hero-pointer-y', `${(0.5 - (clientY - bounds.top) / bounds.height) * 36}px`)
-      }
-    }
-
-    root.addEventListener('pointermove', movePointer, { passive: true })
-    root.addEventListener('pointerleave', hidePointer)
-    hero.addEventListener('pointerleave', resetHero)
-    window.addEventListener('blur', hidePointer)
-    reducedMotion.addEventListener('change', hidePointer)
-    return () => {
-      root.removeEventListener('pointermove', movePointer)
-      root.removeEventListener('pointerleave', hidePointer)
-      hero.removeEventListener('pointerleave', resetHero)
-      window.removeEventListener('blur', hidePointer)
-      reducedMotion.removeEventListener('change', hidePointer)
-      hidePointer()
-    }
   }, [])
 
   useEffect(() => {
@@ -131,7 +88,6 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
       <img src={asset('brand.webp')} alt="Loading Pro Besten Tours" fetchPriority="high" />
     </div>}
     <div className={home ? 'travel travel-home' : 'travel'} id="top" ref={page} inert={introVisible}>
-      {home && <div className="travel-pointer" aria-hidden="true"><Icon name="compass" size={26} /></div>}
       <a className="skip" href="#main">Skip to content</a>
       <Header {...{ home, scrolled, whatsapp, maps, asset, pathname, openQuote }} />
 

@@ -74,7 +74,7 @@ body:has(.travel) { margin: 0; }
   }
   .travel-pointer[data-interactive] svg { rotate: 20deg; scale: 1.45; opacity: 1; }
   .hero-photo {
-    transform: translate(var(--hero-pointer-x, 0px), calc(var(--drift, 0px) + var(--hero-pointer-y, 0px))) scale(1.1);
+    transform: translateY(var(--drift, 0px)) scale(1.06);
   }
 }
 .hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg,#091b2ae8,transparent 32%), linear-gradient(90deg,#091b2ae3 0%,#091b2a90 43%,#091b2a22 90%), linear-gradient(0deg,#0e2130c4,transparent 27%); }
@@ -806,3 +806,28 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
 .home-landing-form form[hidden] { display: none; }
 .home-landing-form .quote-review pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 @media (max-width: 760px) { .home-landing-intro { grid-template-columns: 1fr; } }
+
+/* Small, local hover responses: no cursor trail or layout changes. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .travel main [data-photo-card] {
+    transition: translate 190ms ease-out, box-shadow 220ms ease-out, border-color 190ms ease-out;
+  }
+  .travel main [data-photo-card]:is(:hover, :focus-within) {
+    translate: 0 -2px;
+    border-color: var(--line-strong);
+    box-shadow: 0 10px 24px #1427351b;
+  }
+  .travel main [data-photo-card] > img { transition: scale 260ms ease-out; }
+  .travel main [data-photo-card]:hover > img { scale: 1.025; }
+
+  .travel main :is(.section-links li > a, .destination-page-links a, .faq-list summary) {
+    transition: color 170ms ease, background-color 170ms ease, border-color 170ms ease;
+  }
+  .travel main :is(.section-links li > a, .destination-page-links a, .faq-list summary):hover {
+    background-color: var(--blue-soft);
+  }
+  .travel main .section-links li > a svg {
+    transition: translate 170ms ease-out;
+  }
+  .travel main .section-links li > a:hover svg { translate: 2px 0; }
+}

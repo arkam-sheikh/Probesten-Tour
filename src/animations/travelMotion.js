@@ -6,24 +6,10 @@ export function mountTravelMotion(root) {
   const media = gsap.matchMedia()
   media.add('(prefers-reduced-motion: no-preference)', () => {
     const hero = root.querySelector('.hero')
-    const cardRows = '.trip-grid,.money-topics,.offer-grid,.specials-grid,.trust-review-rail,.ideas-grid'
-    const elements = root.querySelectorAll('[data-reveal],' + cardRows)
     gsap.to(root, {
-      '--drift': '105px',
+      '--drift': '26px',
       ease: 'none',
       scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: 0.55 },
-    })
-
-    elements.forEach((element) => {
-      if (element.getBoundingClientRect().top < window.innerHeight) return
-      const cards = element.matches(cardRows)
-        ? [...element.children]
-        : [element]
-      gsap.fromTo(cards, { y: 18, opacity: 0.68 }, {
-        y: 0, opacity: 1, duration: 0.7, stagger: 0.065, ease: 'power2.out',
-        clearProps: 'transform,opacity', immediateRender: false,
-        scrollTrigger: { trigger: element, start: 'top 92%', once: true },
-      })
     })
 
     const host = root.querySelector('.travel-globe')
