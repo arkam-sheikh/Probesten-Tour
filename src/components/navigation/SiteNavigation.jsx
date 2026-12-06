@@ -10,6 +10,7 @@ const menuPhotos = {
   '/international-holidays-tour-packages/': 'maldives-feature.webp',
   '/indian-tour-packages/': 'rajasthan.jpg',
   '/indian-tour-packages/destinations/': 'kerala.jpg',
+  '/uk-ppc/': '/images/destinations/agra/taj-mahal-uk-mobile.webp',
 }
 
 export function childrenOf(node) {
@@ -20,10 +21,10 @@ function isInSection(node, pathname) {
   return node.href?.replace(/\/$/, '') === pathname || childrenOf(node).some((child) => isInSection(child, pathname))
 }
 
-function LinkList({ items, Icon }) {
+function LinkList({ items, Icon, onNavigate }) {
   return <ul className="menu-destinations">
     {items.map((item) => <li key={item.href}>
-      <a href={item.href}>{item.icon && <Icon name={item.icon} size={17} />}<span>{item.label}</span><Icon name="right" size={15} /></a>
+      <a href={item.href} onClick={onNavigate}>{item.icon && <Icon name={item.icon} size={17} />}<span>{item.label}</span><Icon name="right" size={15} /></a>
     </li>)}
   </ul>
 }
@@ -52,7 +53,8 @@ export default function SiteNavigation({ Icon, pathname }) {
   const active = navItems.findIndex((item) => isInSection(item, pathname))
   const item = navItems[open?.index]
   const groups = childrenOf(item)
-  const hasCategories = groups.some((group) => childrenOf(group).length)
+  const hasPanel = (group) => childrenOf(group).length || group.menuLinks?.length
+  const hasCategories = groups.some(hasPanel)
   const category = hasCategories ? groups[section] : null
   const overview = category || item
   const showGuide = hasCategories && !category
@@ -171,7 +173,7 @@ export default function SiteNavigation({ Icon, pathname }) {
       {item && <div className={hasCategories ? 'site-menu-layout has-categories' : 'site-menu-layout'}>
         {hasCategories && <ul className="menu-categories" aria-label={item.label}>
           {groups.map((group, index) => <li key={group.href}>
-            {childrenOf(group).length
+            {hasPanel(group)
               ? <button type="button" aria-pressed={section === index}
                   onPointerEnter={(event) => { if (event.pointerType === 'mouse') setSection(index) }}
                   onClick={() => setSection(index)}>
@@ -189,9 +191,11 @@ export default function SiteNavigation({ Icon, pathname }) {
             <div>
               {showGuide
                 ? <p className="site-menu-guide">{item === navItems[0] ? 'Choose a region to see its destinations.' : 'Choose a category to browse its tours.'}</p>
-                : <MenuContents items={childrenOf(overview)} Icon={Icon} />}
+                : overview.menuLinks
+                  ? <LinkList items={overview.menuLinks} Icon={Icon} onNavigate={() => { setOpen(null); setMobileOpen(false) }} />
+                  : <MenuContents items={childrenOf(overview)} Icon={Icon} />}
             </div>
-            {photo && <div className="site-menu-photo" aria-hidden="true" style={{ backgroundImage: `url("/travel/${photo}")` }} />}
+            {photo && <div className="site-menu-photo" aria-hidden="true" style={{ backgroundImage: `url("${photo.startsWith('/') ? photo : '/travel/' + photo}")` }} />}
           </div>
         </div>
       </div>}

@@ -115,7 +115,16 @@ export const navItems = [
           { label: 'Pune', href: '/international-tour-packages/tour-packages-from-pune/' },
         ],
       },
-      { label: 'India Tours from the UK', href: '/uk-ppc/', icon: 'plane' },
+      {
+        label: 'India Tours from the UK', href: '/uk-ppc/', icon: 'plane',
+        menuLinks: [
+          { label: 'Tour Packages', href: '/uk-ppc/#tours', icon: 'luggage' },
+          { label: 'Sample Itineraries', href: '/uk-ppc/#itineraries', icon: 'document' },
+          { label: 'Register Your Interest', href: '/uk-ppc/#registration', icon: 'chat' },
+          { label: 'UK Travel Guide', href: '/uk-ppc/#planning', icon: 'info' },
+          { label: 'Frequently Asked Questions', href: '/uk-ppc/#faq', icon: 'info' },
+        ],
+      },
     ],
   },
   {
