@@ -831,3 +831,20 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
   }
   .travel main .section-links li > a:hover svg { translate: 2px 0; }
 }
+
+/* A scroll-position cue, with no easing when reduced motion is enabled. */
+.page-scroll-meter {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1000;
+  height: 3px;
+  pointer-events: none;
+}
+.page-scroll-meter::before {
+  content: "";
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--orange-dark, #b64804), var(--orange, #f5931b));
+  transform-origin: left center;
+  transform: scaleX(var(--scroll, 0));
+}

@@ -88,6 +88,7 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
       <img src={asset('brand.webp')} alt="Loading Pro Besten Tours" fetchPriority="high" />
     </div>}
     <div className={home ? 'travel travel-home' : 'travel'} id="top" ref={page} inert={introVisible}>
+      <div className="page-scroll-meter" aria-hidden="true" />
       <a className="skip" href="#main">Skip to content</a>
       <Header {...{ home, scrolled, whatsapp, maps, asset, pathname, openQuote }} />
 

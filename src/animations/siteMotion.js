@@ -30,7 +30,7 @@ export function mountSiteMotion(root) {
 
   function enter(entries) {
     if (preference.matches) return
-    const distance = window.matchMedia('(max-width: 680px)').matches ? 6 : 9
+    const distance = window.matchMedia('(max-width: 680px)').matches ? 15 : 23
     const batches = new Map()
     for (const { target, isIntersecting } of entries) {
       if (!isIntersecting) continue
@@ -41,11 +41,12 @@ export function mountSiteMotion(root) {
       const order = batches.get(parent) || 0
       batches.set(parent, order + 1)
       const effect = target.animate([
-        { opacity: 0.88, translate: '0 ' + distance + 'px' },
+        { opacity: 0.55, translate: '0 ' + distance + 'px' },
         { opacity: 1, translate: '0 0' },
       ], {
-        duration: 320,
-        delay: Math.min(2, order) * 35,
+        duration: 490,
+        fill: 'backwards',
+        delay: Math.min(2, order) * 45,
         easing: 'cubic-bezier(.2,.75,.3,1)',
       })
       effects.set(target, effect)
@@ -62,7 +63,7 @@ export function mountSiteMotion(root) {
       if (element.closest('.hero,.destination-intro,.home-landing-intro,[hidden],[role="dialog"]')) continue
       const bounds = element.getBoundingClientRect()
       if (!bounds.width || !bounds.height) continue
-      if (bounds.top <= window.innerHeight * .92) {
+      if (bounds.top <= window.innerHeight * .86) {
         seen.add(element)
         intersection.unobserve(element)
       } else intersection.observe(element)
@@ -75,7 +76,7 @@ export function mountSiteMotion(root) {
     cancelAnimationFrame(frame)
     cancelEffects()
     if (preference.matches) return
-    intersection = new IntersectionObserver(enter, { rootMargin: '0px 0px -30px 0px' })
+    intersection = new IntersectionObserver(enter, { rootMargin: '0px 0px -56px 0px' })
     scan()
     if (window.MutationObserver) {
       changes = new MutationObserver(() => {
