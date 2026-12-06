@@ -13,6 +13,7 @@ import TravelSection, { findSection } from '../pages/travel/TravelSection'
 import PrivacyPolicy from '../pages/legal/PrivacyPolicy'
 import TermsAndConditions from '../pages/legal/TermsAndConditions'
 import { mountSiteMotion } from '../animations/siteMotion'
+import TravelChat from '../components/travel/TravelChat'
 
 const asset = (file) => bestAsset('/travel/' + file)
 const whatsapp = 'https://wa.me/917011516551'
@@ -26,17 +27,11 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
   const trail = home ? null : findSection(navItems, pathname) || findSection(editorialRoutes, pathname)
   const landing = trail?.at(-1)?.kind ? trail.at(-1) : null
   const RoutePage = routePages[trail?.at(-1).href] || TravelSection
-  const [introVisible, setIntroVisible] = useState(home && typeof window !== 'undefined' && !window.location.hash)
   const [finder, setFinder] = useState({})
   const [scrolled, setScrolled] = useState((globalThis.scrollY || 0) > 25)
 
   const page = useRef(null)
   useEffect(() => mountSiteMotion(page.current), [pathname])
-  useEffect(() => {
-    if (!home || window.location.hash) return
-    const timer = window.setTimeout(() => setIntroVisible(false), 2000)
-    return () => window.clearTimeout(timer)
-  }, [])
 
   useEffect(() => {
     if (!home || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
@@ -52,15 +47,22 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
 
   useEffect(() => {
     const root = document.documentElement
+    const meter = page.current.querySelector('.page-scroll-meter')
     let frame = 0
+    let wasScrolled
     function update() {
-      setScrolled(window.scrollY > 25)
+      frame = 0
+      const offset = Math.max(0, window.scrollY)
+      const pastHeader = offset > 25
+      if (pastHeader !== wasScrolled) {
+        wasScrolled = pastHeader
+        setScrolled(pastHeader)
+      }
       const distance = root.scrollHeight - window.innerHeight
-      root.style.setProperty('--scroll', distance > 0 ? Math.min(1, window.scrollY / distance) : 0)
+      meter?.style.setProperty('--scroll', distance > 0 ? Math.min(1, offset / distance) : 0)
     }
     function onScroll() {
-      cancelAnimationFrame(frame)
-      frame = requestAnimationFrame(update)
+      if (!frame) frame = requestAnimationFrame(update)
     }
     update()
     window.addEventListener('scroll', onScroll, { passive: true })
@@ -83,21 +85,17 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
   }
 
   return (
-    <>
-    {home && <div className="travel-intro" data-visible={introVisible} role="status" aria-hidden={!introVisible}>
-      <img src={asset('brand.webp')} alt="Loading Pro Besten Tours" fetchPriority="high" />
-    </div>}
-    <div className={home ? 'travel travel-home' : 'travel'} id="top" ref={page} inert={introVisible}>
+    <div className={home ? 'travel travel-home' : 'travel'} id="top" ref={page}>
       <div className="page-scroll-meter" aria-hidden="true" />
       <a className="skip" href="#main">Skip to content</a>
       <Header {...{ home, scrolled, whatsapp, maps, asset, pathname, openQuote }} />
 
-      {home ? <Home {...{ Icon, asset, introVisible, openQuote, setFinder, maps }} /> : privacy ? <PrivacyPolicy /> : terms ? <TermsAndConditions /> : landing ? <HomeLanding page={landing} {...{ whatsapp, maps, Icon }} /> : <RoutePage trail={trail} Icon={Icon} onQuote={openQuote} />}
+      {home ? <Home {...{ Icon, asset, openQuote, setFinder, maps }} /> : privacy ? <PrivacyPolicy /> : terms ? <TermsAndConditions /> : landing ? <HomeLanding page={landing} {...{ whatsapp, maps, Icon }} /> : <RoutePage trail={trail} Icon={Icon} onQuote={openQuote} />}
 
       <TravelFooter home={home} asset={asset} Icon={Icon} maps={maps} whatsapp={whatsapp} onQuote={openQuote}
         showImageSources={pathname !== '/image-sources'} />
 
+      <TravelChat whatsapp={whatsapp} />
     </div>
-    </>
   )
 }

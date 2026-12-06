@@ -30,7 +30,7 @@ export function mountSiteMotion(root) {
 
   function enter(entries) {
     if (preference.matches) return
-    const distance = window.matchMedia('(max-width: 680px)').matches ? 15 : 23
+    const distance = window.matchMedia('(max-width: 680px)').matches ? 13 : 19
     const batches = new Map()
     for (const { target, isIntersecting } of entries) {
       if (!isIntersecting) continue
@@ -41,10 +41,10 @@ export function mountSiteMotion(root) {
       const order = batches.get(parent) || 0
       batches.set(parent, order + 1)
       const effect = target.animate([
-        { opacity: 0.55, translate: '0 ' + distance + 'px' },
+        { opacity: 0.66, translate: '0 ' + distance + 'px' },
         { opacity: 1, translate: '0 0' },
       ], {
-        duration: 490,
+        duration: 420,
         fill: 'backwards',
         delay: Math.min(2, order) * 45,
         easing: 'cubic-bezier(.2,.75,.3,1)',

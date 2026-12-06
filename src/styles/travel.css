@@ -848,3 +848,42 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
   transform-origin: left center;
   transform: scaleX(var(--scroll, 0));
 }
+
+/* Social links and direct WhatsApp chat, with no third-party scripts. */
+.travel .footer-social-label { margin-top: 16px; font-size: .83rem; font-weight: 750; }
+.travel .footer-social { margin-top: 7px; gap: 8px; }
+.travel .footer-social a { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 7px 11px; }
+.travel .footer-social a:hover { border-color: currentColor; }
+.travel .whatsapp-launcher {
+  --chat-offset: clamp(14px, 2vw, 24px);
+  position: fixed;
+  right: calc(var(--chat-offset) + env(safe-area-inset-right, 0px));
+  bottom: calc(var(--chat-offset) + env(safe-area-inset-bottom, 0px));
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 52px;
+  min-height: 52px;
+  padding: 0 15px;
+  justify-content: center;
+  border: 1px solid #ffffff49;
+  border-radius: 999px;
+  background: #066142;
+  color: #fff;
+  box-shadow: 0 5px 18px #0c382e3d;
+  font-size: .86rem;
+  font-weight: 750;
+}
+.travel .whatsapp-launcher:hover { background: #054a33; }
+.travel .whatsapp-launcher svg { flex: 0 0 auto; }
+.travel:has(.site-menu-toggle[aria-expanded="true"]) .whatsapp-launcher { visibility: hidden; }
+@media (max-width: 640px) {
+  .travel .whatsapp-launcher { padding: 0; width: 52px; height: 52px; }
+  .travel .whatsapp-launcher span { display: none; }
+  .travel-footer { padding-bottom: max(72px, calc(60px + env(safe-area-inset-bottom, 0px))); }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .travel .whatsapp-launcher { transition: translate 170ms ease-out, background-color 170ms ease-out; }
+  .travel .whatsapp-launcher:hover { translate: 0 -2px; }
+}

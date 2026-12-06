@@ -10,7 +10,7 @@ import { TravelResources } from '../../components/travel/TravelResources'
 import { destinations, honeymoonPlaces, services } from '../../data/destinations'
 import { all, categories, europeFeatureImages, trips } from '../../data/homeTrips'
 
-export default function Home({ Icon, asset, introVisible, openQuote, setFinder, maps }) {
+export default function Home({ Icon, asset, openQuote, setFinder, maps }) {
   const [group, setGroup] = useState('International')
   const [search, setSearch] = useState('')
 
@@ -48,7 +48,7 @@ export default function Home({ Icon, asset, introVisible, openQuote, setFinder, 
   }
 
   return <main id="main">
-        <HeroSlider Icon={Icon} asset={asset} ready={!introVisible} />
+        <HeroSlider Icon={Icon} asset={asset} ready />
         <div className="wrap finder-wrap" id="finder">
           <form className="finder" onSubmit={readFinder} aria-label="Find your holiday">
             <label><Icon name="pin" /><span><strong>Destination</strong><input name="Destination" list="destination-options" placeholder="Where would you like to go?" maxLength={100} /></span></label>

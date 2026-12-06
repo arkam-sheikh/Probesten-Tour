@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import { destinations, services } from '../../data/destinations'
 import { destinationHref, serviceHref } from '../../data/homeLinks'
 import HomeAction from './HomeAction'
+import { InstagramMark, WhatsAppMark } from './TravelChat'
 import { planMyTourHref } from '../../data/homeLandingData.js'
 
 export const faq = [
@@ -71,7 +72,11 @@ export function TravelFooter({ asset, Icon, maps, whatsapp, showImageSources }) 
           <a className="brand" href="/"><img src={asset('brand.webp')} alt="Pro Besten Tours" width="85" height="64" /></a>
           <p><strong>Pro Besten Tours Pvt. Ltd.</strong></p>
           <address><a href={maps}>Sector 23/24, Rohini, New Delhi</a><a href="tel:+917011516551">+91 70115 16551</a></address>
-          <div className="footer-social"><a href={whatsapp}>WhatsApp</a><a href={instagram}>Instagram</a></div>
+          <p className="footer-social-label">Follow &amp; chat</p>
+          <nav className="footer-social" aria-label="Social and chat">
+            <a href={whatsapp}><WhatsAppMark size={17} />WhatsApp</a>
+            <a href={instagram}><InstagramMark />Instagram</a>
+          </nav>
         </div>
         {links.map(([title, items]) => <nav key={title} aria-label={title}><h3>{title}</h3><ul>{items.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}</ul></nav>)}
       </div>

@@ -1,5 +1,5 @@
 import { bestAsset } from '../../../data/imageQuality'
-﻿import React from 'react'
+import React from 'react'
 import layout from '../about-us/PageAboutUs.module.css'
 import styles from './ContactUs.module.css'
 
@@ -27,7 +27,7 @@ export default function ContactUs({ onQuote }) {
               <a href={maps}>Get directions</a>
             </div>
           </div>
-          <img className={layout.heroPhoto} src={bestAsset('/images/contact/india-gate.jpg')} width="1280" height="720" fetchPriority="high" alt="India Gate in New Delhi" />
+          <img className={layout.heroPhoto} style={{ maxWidth: '100%' }} src={bestAsset('/images/contact/india-gate.jpg')} width="1280" height="720" fetchPriority="high" alt="India Gate in New Delhi" />
         </div>
       </div>
     </section>
