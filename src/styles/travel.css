@@ -845,9 +845,10 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
   z-index: 3;
   display: inline-flex;
   align-items: center;
-  width: 52px;
-  height: 52px;
-  padding: 0;
+  gap: 9px;
+  min-width: 52px;
+  min-height: 52px;
+  padding: 0 15px;
   justify-content: center;
   border: 1px solid #ffffff49;
   border-radius: 999px;
@@ -861,6 +862,8 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
 .travel .whatsapp-launcher svg { flex: 0 0 auto; }
 .travel:has(.site-menu-toggle[aria-expanded="true"]) .whatsapp-launcher { visibility: hidden; }
 @media (max-width: 640px) {
+  .travel .whatsapp-launcher { padding: 0; width: 52px; height: 52px; }
+  .travel .whatsapp-launcher span { display: none; }
   .travel-footer { padding-bottom: max(72px, calc(60px + env(safe-area-inset-bottom, 0px))); }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
