@@ -1,7 +1,10 @@
 ﻿import React, { useEffect, useRef, useState } from 'react'
 import { destinations, heroSlides } from '../../data/destinations'
+import { destinationHref, holidayHref } from '../../data/homeLinks'
+import HomeAction from './HomeAction'
+import { planMyTourHref } from '../../data/homeLandingData.js'
 
-export function HeroSlider({ Icon, asset, ready, onQuote }) {
+export function HeroSlider({ Icon, asset, ready }) {
   const [index, setIndex] = useState(0)
   const [playing, setPlaying] = useState(() => typeof matchMedia !== 'undefined' && !matchMedia('(prefers-reduced-motion: reduce)').matches)
   const [focused, setFocused] = useState(false)
@@ -43,7 +46,7 @@ export function HeroSlider({ Icon, asset, ready, onQuote }) {
         <p className="hero-description">{slide.description}</p>
         <div className="hero-actions">
           <a className="btn hero-button" href={slide.href}>Explore Holidays <Icon name="arrow" size={19} /></a>
-          <button className="btn hero-secondary" onClick={() => onQuote({ Destination: slide.destination })}>Plan My Tour</button>
+          <a className="btn hero-secondary" href={planMyTourHref({ Destination: slide.destination })}>Plan My Tour</a>
         </div>
       </div>
       <div className="wrap hero-location">
@@ -61,7 +64,7 @@ export function HeroSlider({ Icon, asset, ready, onQuote }) {
   )
 }
 
-export function TrendingDestinations({ Icon, asset, onQuote, onBrowse, group, setGroup, search }) {
+export function TrendingDestinations({ Icon, asset, onQuote, group, setGroup, search }) {
   const [edges, setEdges] = useState({ left: true, right: false })
   const rail = useRef(null)
   const matches = destinations[group].filter(({ name }) => !search || name.toLowerCase().includes(search.toLowerCase()))
@@ -119,21 +122,23 @@ export function TrendingDestinations({ Icon, asset, onQuote, onBrowse, group, se
         {!matches.length && <button className="btn" onClick={() => onQuote({ Destination: search })}>Request a quote <Icon name="diagonal" size={17} /></button>}
         <div className="destination-carousel">
           <div className="destination-rail" id="destination-rail" ref={rail}>
-            {matches.map(({ name, image }) => (
+            {matches.map(({ name, image }) => {
+              const href = destinationHref(name, group)
+              return (
               <article className="destination-card" key={name} data-reveal>
-                <button className="destination-tile" type="button" onClick={() => onQuote({ Destination: name, ...(group === 'Honeymoon' && { 'Trip type': group }) })}>
+                <HomeAction className="destination-tile" href={href} onAction={() => onQuote({ Destination: name, ...(group === 'Honeymoon' && { 'Trip type': group }) })}>
                   {image && <img src={asset(image)} alt="" loading="lazy" decoding="async" />}
                   <span className="destination-label">{name}</span>
-                  <span className="destination-quote">Request a quote <Icon name="diagonal" size={16} /></span>
-                </button>
+                  <span className="destination-quote">{href ? 'View tour packages' : 'Request a quote'} <Icon name="diagonal" size={16} /></span>
+                </HomeAction>
               </article>
-            ))}
+            ) })}
           </div>
           <button className="rail-arrow rail-prev" type="button" disabled={edges.left} aria-label="Previous destinations" aria-controls="destination-rail" onClick={() => move(-1)}><Icon name="left" size={20} /></button>
           <button className="rail-arrow rail-next" type="button" disabled={edges.right} aria-label="More destinations" aria-controls="destination-rail" onClick={() => move(1)}><Icon name="right" size={20} /></button>
         </div>
         <div className="trending-footer">
-          <a className="btn" href="#holidays" onClick={() => onBrowse(group === 'India & Around' ? 'India' : group)}>Explore packages <Icon name="diagonal" size={17} /></a>
+          <a className="btn" href={holidayHref[group]}>Explore packages <Icon name="diagonal" size={17} /></a>
         </div>
       </div>
     </section>

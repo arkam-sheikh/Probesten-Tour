@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 
-const publishedReviews = [
+export const publishedReviews = [
   { name: 'Vishal Mahajan', trip: 'Europe holiday', text: 'Vishal travelled to Paris, Switzerland, Brussels and Amsterdam. He appreciated the team’s visa assistance and how easy it was to reach them throughout the trip. The holiday went smoothly, and he said he would book with the team again.' },
   { name: 'Manish Juneja', trip: 'First international trip', text: 'Manish described his first international trip as smooth and fun. He especially appreciated the planning and how well the arrangements came together once he was travelling.' },
   { name: 'Raunak Satpathy', trip: 'Trip planning', text: 'Raunak appreciated the team’s responsiveness, attention to detail and willingness to accommodate his requests. He also mentioned that Manoj checked in during the trip and shared suggestions along the way.' },
@@ -166,7 +166,7 @@ export default function TravelTrust({ asset, Icon, maps, onQuote, serviceCount }
         </div>
         <div className="trust-review-actions">
           <button ref={reviewToggle} type="button" className="btn" aria-expanded={showForm} aria-controls="new-review" onClick={() => { setShowForm(!showForm); setStatus('') }}>Add a review</button>
-          <a href={maps} target="_blank" rel="noreferrer">Read or post a public review on Google <Icon name="diagonal" size={16} /></a>
+          <a href={maps} rel="noreferrer">Read or post a public review on Google <Icon name="diagonal" size={16} /></a>
         </div>
         {status && <p className="trust-review-status" role="status">{status}</p>}
         <form ref={form} id="new-review" className="trust-review-form" hidden={!showForm} onSubmit={addReview}>
@@ -185,20 +185,20 @@ export default function TravelTrust({ asset, Icon, maps, onQuote, serviceCount }
             </article>
           ))}
         </div>
-        <div className="trust-review-foot"><a href={maps} target="_blank" rel="noreferrer">Read the original traveller reviews</a><RailButtons rail={reviewRail} Icon={Icon} label="reviews" count={publishedReviews.length + localReviews.length} /></div>
+        <div className="trust-review-foot"><a href={maps} rel="noreferrer">Read the original traveller reviews</a><RailButtons rail={reviewRail} Icon={Icon} label="reviews" count={publishedReviews.length + localReviews.length} /></div>
       </div>
     </section>
 
     <section className="wrap trust-moments" id="travel-moments" aria-labelledby="moments-title">
       <div data-reveal><h2 id="moments-title">Travel <em>moments</em></h2><p>{reels.length ? 'Watch the latest Reels from @probestentours.' : 'Explore our travel gallery and follow @probestentours for videos.'}</p>
-        <a href="https://www.instagram.com/probestentours/" target="_blank" rel="noreferrer" className="btn">Follow on Instagram <Icon name="diagonal" size={16} /></a>
+        <a href="https://www.instagram.com/probestentours/" rel="noreferrer" className="btn">Follow on Instagram <Icon name="diagonal" size={16} /></a>
         <RailButtons rail={momentsRail} Icon={Icon} label="travel moments" count={reels.length} />
       </div>
       <div className="trust-moments-rail" ref={momentsRail}>
         {reels.length ? reels.map(({ id, video, poster, caption, permalink }) => (
           <article className="trust-reel" key={id}>
             <video controls playsInline preload="none" src={video} poster={poster || undefined} aria-label={caption || 'Pro Besten Tours Instagram Reel'} />
-            {permalink && <a href={permalink} target="_blank" rel="noreferrer">View on Instagram <Icon name="diagonal" size={13} /></a>}
+            {permalink && <a href={permalink} rel="noreferrer">View on Instagram <Icon name="diagonal" size={13} /></a>}
           </article>
         )) : moments.map(([image, href, caption]) => <a key={caption} href={href}><img src={asset(image)} alt="" loading="lazy" decoding="async" /><span>{caption} <Icon name="diagonal" size={16} /></span></a>)}
       </div>

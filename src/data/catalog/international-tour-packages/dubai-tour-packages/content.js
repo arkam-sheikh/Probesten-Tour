@@ -7,5 +7,15 @@ export default {
     "Burj Khalifa and Downtown Dubai",
     "Dubai Marina and a desert excursion"
   ],
-  "photoKey": "Dubai"
+  "photoKey": "Dubai",
+  "heroPhoto": {
+    "src": "/travel/dubai-skyline-sunset-hd.jpg",
+    "width": 3831,
+    "height": 1707,
+    "alt": "Panoramic view of the Dubai skyline at sunset",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_at_sunset.jpg",
+    "artist": "Lxs",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  }
 }

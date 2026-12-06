@@ -1,3 +1,4 @@
+import { bestAsset } from '../../../data/imageQuality'
 ﻿import React from 'react'
 import layout from '../about-us/PageAboutUs.module.css'
 import styles from './ContactUs.module.css'
@@ -8,7 +9,6 @@ const contact = [
   { name: 'Email our team', value: 'info@probestentours.com', href: 'mailto:info@probestentours.com' },
 ]
 const maps = 'https://www.google.com/maps/search/?api=1&query=ProBesten+Tours+Plot+72+Sector+23+Rohini+New+Delhi'
-const imageSource = 'https://commons.wikimedia.org/wiki/File:IndiaGate,_delhi.jpg'
 
 export default function ContactUs({ onQuote }) {
   return <main id="main" className={layout.page}>
@@ -27,7 +27,7 @@ export default function ContactUs({ onQuote }) {
               <a href={maps}>Get directions</a>
             </div>
           </div>
-          <img className={layout.heroPhoto} src="/images/contact/india-gate.jpg" width="1280" height="720" fetchPriority="high" alt="India Gate in New Delhi" />
+          <img className={layout.heroPhoto} src={bestAsset('/images/contact/india-gate.jpg')} width="1280" height="720" fetchPriority="high" alt="India Gate in New Delhi" />
         </div>
       </div>
     </section>
@@ -56,7 +56,7 @@ export default function ContactUs({ onQuote }) {
           <a className={styles.profile} href="https://share.google/tZm3FCVHcJsOxjZOs">View our Google Business Profile</a>
         </div>
       </section>
-      <details className={layout.credits}><summary>Photo credits</summary><p><a href={imageSource}>IndiaGate, delhi</a> by HussainNellikkal, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and cropped in the display.</p></details>
+
     </div>
   </main>
 }

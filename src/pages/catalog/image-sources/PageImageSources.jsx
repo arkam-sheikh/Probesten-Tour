@@ -3,6 +3,8 @@ import photographs from '../../../data/photographs.json'
 import banners from '../../../data/bannerPhotographs.json'
 import upgrades from '../../../data/heroUpgrades.json'
 import verified from '../../../data/verifiedPhotographs.json'
+import { imageQualityCredits } from '../../../data/imageQuality'
+import dubai from '../../../data/catalog/international-tour-packages/dubai-tour-packages/content'
 
 const campaign = Object.fromEntries([
   ['Golden Temple in Amritsar', 'Golden_Temple_Amritsar_Gurudwara_(cropped).jpg', 'Shubhashish', '4.0'],
@@ -18,7 +20,13 @@ const campaign = Object.fromEntries([
   changes: 'Resized or cropped for display on the UK campaign page.',
 }]))
 
-const credits = [...new Map([photographs, banners, upgrades, campaign, verified]
+const assigned = {
+  'Dubai skyline at sunset': { ...dubai.heroPhoto, changes: 'Cropped to fit the tour banner.' },
+  'Bada Gumbad at Lodi Gardens': { source: 'https://commons.wikimedia.org/wiki/File:Bada_Gumbad_Lodi_Garden_Delhi.jpg', artist: 'Indranigart', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/', changes: 'Cropped in the display.' },
+  'India Gate, Delhi': { source: 'https://commons.wikimedia.org/wiki/File:IndiaGate,_delhi.jpg', artist: 'HussainNellikkal', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', changes: 'Resized and cropped in the display.' },
+}
+
+const credits = [...new Map([photographs, banners, upgrades, campaign, verified, assigned, imageQualityCredits]
   .flatMap(Object.entries)
   .filter(([, photo]) => photo.source && photo.licenseUrl)
   .map(([label, photo]) => [photo.source, { ...photo, label: photo.alt || label }])).values()]
@@ -30,7 +38,7 @@ export default function PageImageSources() {
     <p>Photography credits and licenses for destination and travel guide images.</p>
     <div className="destination-editorial">
       <ul>{credits.map(photo => <li key={photo.source}>
-        <a href={photo.source}>{photo.label}</a> by {photo.artist}
+        <a href={photo.source}>{photo.label}</a> {photo.artist ? <> by {photo.artist}</> : null}
         {' · '}<a href={photo.licenseUrl}>{photo.license}</a>
         {' · '}{photo.changes || 'The local copy may have been cropped, resized or converted.'}
       </li>)}</ul>

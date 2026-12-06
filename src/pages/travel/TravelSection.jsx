@@ -8,6 +8,8 @@ import { destinationGuides } from '../../data/destinationGuides'
 import { destinations } from '../../data/destinations'
 import { childrenOf } from '../../components/navigation/SiteNavigation'
 import { pageGuides } from '../../data/pageGuides'
+import { bestPhoto } from '../../data/imageQuality'
+import { planTourPhotos } from '../../data/tourPhotoPlan'
 
 const previews = {
   '/about-us': {
@@ -57,6 +59,21 @@ const previews = {
   },
 }
 
+const sectionImages = {
+  '/careers-in-pro-besten-tours': ['/images/about/lodi-gardens.jpg', 'Lodi Gardens in New Delhi'],
+  '/customize-tours': ['/travel/hero-switzerland-4k.webp', 'Alpine valley in Switzerland'],
+  '/domestic-cruise-packages': ['/travel/hero-andaman-4k.webp', 'The shore of the Andaman Islands'],
+  '/request-a-free-callback': ['/images/contact/india-gate.jpg', 'India Gate in New Delhi'],
+  '/support': ['/images/about/lodi-gardens.jpg', 'Lodi Gardens in New Delhi'],
+  '/tourist-visa-consultants-agents': ['/travel/airport-luggage.webp', 'Luggage at an airport'],
+  '/travel-insurance': ['/travel/airport-luggage.webp', 'Luggage at an airport'],
+  '/travel-news': ['/travel/hero-switzerland-4k.webp', 'Alpine valley in Switzerland'],
+  '/travel-safety-insurance': ['/travel/airport-luggage.webp', 'Luggage at an airport'],
+  '/visa-services': ['/travel/airport-luggage.webp', 'Luggage at an airport'],
+  '/why-choose-us': ['/images/about/lodi-gardens.jpg', 'Lodi Gardens in New Delhi'],
+  '/international-tours/customized-tour-packages': ['/travel/hero-bali-4k.webp', 'Rice terraces in Bali'],
+}
+
 const places = Object.values(destinations).flat()
 const photoAliases = { Himachal: 'Himachal Pradesh', 'Jammu & Kashmir': 'Kashmir', 'Bali (Indonesia)': 'Bali' }
 
@@ -102,10 +119,13 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
   const directPhoto = (heroName === 'Thailand' ? findBannerPhoto('Bangkok') : undefined) || findBannerPhoto(heroName)
   const relatedPhotos = [...attractions, ...routeCards].map(place => findBannerPhoto(place.photoKey || place.name)).filter(Boolean)
   const fullerPhoto = relatedPhotos.find(image => image.width >= 1920 || /-4k\./.test(image.src))
-  const heroPhoto = (pageGuide?.photoKey && findBannerPhoto(pageGuide.photoKey))
+  const fallbackImage = sectionImages[path]
+  const heroPhoto = bestPhoto(content?.heroPhoto || (pageGuide?.photoKey && findBannerPhoto(pageGuide.photoKey))
     || (directPhoto?.src.endsWith('/banner.jpg') ? fullerPhoto || directPhoto : directPhoto)
     || (photo ? { src: '/travel/' + photo, alt: photoName } : undefined)
     || fullerPhoto || relatedPhotos[0]
+    || (fallbackImage ? { src: fallbackImage[0], alt: fallbackImage[1] } : undefined), true)
+  const photos = planTourPhotos(heroPhoto, attractions, guide, routeCards, content?.photoKey)
   const siblings = trail.length > 1 ? childrenOf(trail.at(-2)).filter(item => item.href !== section.href).slice(0, 4) : []
   const context = trail.length > 1 ? trail.at(-2).label : ''
   const description = pageGuide?.description || preview?.description || section.description || content?.description || (children.length
@@ -124,6 +144,7 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
         {heroPhoto.preview && <source media="(max-width: 760px) and (max-resolution: 2dppx)" srcSet={heroPhoto.preview} />}
         <img className="destination-hero-image" src={heroPhoto.src} width={heroPhoto.width || 1600} height={heroPhoto.height || 900} fetchPriority="high" alt={heroPhoto.alt} />
       </picture>}
+
     <nav aria-label="Breadcrumb" className="wrap travel-breadcrumb">
       <a href="/">Home</a>
       {trail.map((entry, index) => <React.Fragment key={entry.href}>
@@ -156,8 +177,8 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
     </nav>}
     <ExplorePlaces id="places-to-visit" title={japan ? 'Famous places to visit in Japan' : 'Places and experiences to explore'}
       intro={japan ? 'Start with Tokyo, Kyoto and Osaka, then choose a lakeside, temple or history excursion to suit your pace.' : undefined}
-      places={attractions} onSelect={name => onQuote({ Destination: section.label, 'Trip preferences': name })} />
-    {guide && <DestinationOverview title={content.photoKey} guide={guide} />}
+      places={photos.attractions} onSelect={name => onQuote({ Destination: section.label, 'Trip preferences': name })} />
+    {guide && <DestinationOverview title={content.photoKey} guide={guide} photos={photos.gallery} />}
     {pageGuide && <div className="destination-editorial">
       {pageGuide.sections.map(([heading, ...paragraphs]) => <section key={heading}>
         <h2>{heading}</h2>
@@ -183,7 +204,7 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
         <article><h3>Flights and extras</h3><p>Review the written quote for flights, meals, activity fees and optional services before booking.</p></article>
       </div>
     </section>}
-    {bookable && !preview?.links && <ExplorePlaces title={`Explore ${section.label}`} places={routeCards} />}
+    {bookable && !preview?.links && <ExplorePlaces title={`Explore ${section.label}`} places={photos.routes} />}
     {!preview?.heroLinks && (!bookable || preview?.links) && (children.length > 0 || preview?.links) && <section className="section-links" aria-labelledby="explore-heading">
       <h2 id="explore-heading">Explore {section.label}</h2>
       <ul>{(preview?.links || children.map((child) => [child.label, child.href, child.icon])).map(([label, href, icon]) => <li key={href}>

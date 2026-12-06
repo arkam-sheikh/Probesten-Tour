@@ -15,7 +15,7 @@ export const heroSlides = [
     image: 'hero-andaman-4k.webp', compactImage: 'hero-andaman-compact.webp', location: 'Andaman & Nicobar, India', collection: 'Holidays in India',
     title: 'Find your', accent: 'island escape.',
     description: 'Discover the Andaman Islands with a holiday planned around your dates and interests.',
-    action: 'Plan an Andaman trip', destination: 'Andaman & Nicobar', href: '/uk-ppc/#pkg-andaman-havelock',
+    action: 'Plan an Andaman trip', destination: 'Andaman & Nicobar', href: '/indian-tour-packages/andaman-tour-packages/',
   },
   {
     image: 'hero-dubai-4k.webp', compactImage: 'hero-dubai-compact.webp', location: 'Dubai, United Arab Emirates', collection: 'Dubai Holidays',

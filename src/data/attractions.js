@@ -1,4 +1,5 @@
 import photographs from './photographs.json'
+import { bestPhoto } from './imageQuality'
 import bannerPhotographs from './bannerPhotographs.json'
 import heroUpgrades from './heroUpgrades.json'
 import verifiedPhotographs from './verifiedPhotographs.json'
@@ -11,7 +12,9 @@ const localBanners = {
   'Andaman & Nicobar': 'hero-andaman',
 }
 
-export function findBannerPhoto(name) {
+export function findBannerPhoto(name) { return bestPhoto(resolveBannerPhoto(name), true) }
+
+function resolveBannerPhoto(name) {
   const photo = findPlacePhoto(name)
   const place = photo?.alt || name
   if (photo?.banner) return { ...photo, ...photo.banner }
@@ -205,7 +208,9 @@ const fullHeightCardPhotos = {
   Mumbai: 'Mumbai waterfront',
 }
 
-export function findPlacePhoto(name) {
+export function findPlacePhoto(name) { return bestPhoto(resolvePlacePhoto(name)) }
+
+function resolvePlacePhoto(name) {
   const verified = verifiedPhotographs[name] || verifiedPhotographs[aliases[name]]
   if (verified) return verified
   const existing = existingPhotos.find(([match]) => match.test(name))

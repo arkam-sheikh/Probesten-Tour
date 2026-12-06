@@ -1,6 +1,8 @@
 import React, { useState } from 'react'
+import { destinationHref, serviceHref } from '../../data/homeLinks'
+import HomeAction from './HomeAction'
 
-const moneyTopics = [
+export const moneyTopics = [
   ['Travel cash', 'Check which currency your destination uses and confirm the final cash rate and fees with your provider.', 'money-notes.webp'],
   ['Travel cards', 'Compare supported currencies, ATM fees and replacement options before choosing a card.', 'money-card.webp'],
   ['Card reloads', 'Check your card issuer’s reload process and processing times before you leave.', 'money-reload.webp'],
@@ -53,7 +55,7 @@ export default function TravelShowcase({ asset, Icon, onQuote }) {
         </div>
         <div className="money-advice" id="money-advice">
           <div aria-live="polite"><strong>{moneyTopics[topic][0]}</strong><p>{moneyTopics[topic][1]}</p></div>
-          <a className="btn" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noreferrer">ECB reference rates <Icon name="diagonal" size={17} /></a>
+          <a className="btn" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noreferrer">ECB reference rates <Icon name="diagonal" size={17} /></a>
         </div>
       </div>
     </section>
@@ -68,11 +70,11 @@ export default function TravelShowcase({ asset, Icon, onQuote }) {
       <div className="offer-grid">
         {offers[offerGroup].map(([label, title, summary, image, fields]) => (
           <article className="offer-card" key={title}>
-            <button type="button" onClick={() => onQuote(fields)}>
+            <HomeAction href={destinationHref(fields.Destination, fields['Trip type']) || serviceHref[fields.Service]} onAction={() => onQuote(fields)}>
               <div className="offer-photo"><img src={asset(image)} alt="" loading="lazy" /></div>
               <div className="offer-copy"><p className="eyebrow">{label}</p><h3>{title}</h3><p>{summary}</p>
-                <span>Request a quote <Icon name="diagonal" size={16} /></span></div>
-            </button>
+                <span>{destinationHref(fields.Destination, fields['Trip type']) || serviceHref[fields.Service] ? 'View details' : 'Request a quote'} <Icon name="diagonal" size={16} /></span></div>
+            </HomeAction>
           </article>
         ))}
       </div>
@@ -89,7 +91,7 @@ export default function TravelShowcase({ asset, Icon, onQuote }) {
           <img key={photo} className="spotlight-photo" src={asset(photo)} alt="" loading="lazy" />
           <div className="spotlight-copy" aria-live="polite">
             <p className="eyebrow">{place}</p><h3>{headline}</h3><p>{description}</p>
-            <button type="button" className="btn" onClick={() => onQuote({ Destination: place })}>Plan this trip <Icon name="diagonal" size={17} /></button>
+            <HomeAction className="btn" href={destinationHref(place)} onAction={() => onQuote({ Destination: place })}>Plan this trip <Icon name="diagonal" size={17} /></HomeAction>
           </div>
           <div className="spotlight-controls">
             <button type="button" onClick={() => move(-1)} aria-label="Previous spotlight"><Icon name="left" size={19} /></button>

@@ -1,7 +1,10 @@
 import React, { useState } from 'react'
 import { destinations, services } from '../../data/destinations'
+import { destinationHref, serviceHref } from '../../data/homeLinks'
+import HomeAction from './HomeAction'
+import { planMyTourHref } from '../../data/homeLandingData.js'
 
-const faq = [
+export const faq = [
   ['What trips does Pro Besten Tours arrange?', 'We plan international and India holidays, honeymoons, private trips and group tours. You can also enquire about flights, hotels, cruises, sightseeing, car rental, rail and bus travel, travel insurance or visa assistance.'],
   ['Can I customise a holiday package?', 'Yes. Tell us where you want to go, how long you have and what pace works for you. You can also share your preferred hotels, sightseeing and meal requirements.'],
   ['How do I request a quote?', 'Choose Plan My Tour and enter your destination, departure city, travel dates and group size. Review the enquiry and continue to WhatsApp to send it to our team.'],
@@ -13,17 +16,17 @@ const instagram = 'https://www.instagram.com/probestentours/'
 const links = [
   ['Company', [['About us', '/about-us/'], ['Contact us', '/contact-us/'], ['Travel blog', '/travel-blogs/']]],
   ['Destinations', [['Dubai', '/international-tour-packages/dubai-tour-packages/'], ['Switzerland', '/international-tour-packages/switzerland-tour-packages/'], ['Rajasthan', '/indian-tour-packages/rajasthan-tour-packages/'], ['Kerala', '/indian-tour-packages/kerala-tour-packages/']]],
-  ['Plan a trip', [['Explore holidays', '/#destinations'], ['Europe itineraries', '/#europe'], ['Honeymoons', '/#honeymoon'], ['Travel services', '/#services'], ['Featured offers', '/#offers'], ['India tours from the UK', '/uk-ppc/']]],
-  ['Help and policies', [['FAQs', '/#faq'], ['Traveller reviews', '/#testimonials'], ['Privacy policy', '/privacy-policy/'], ['Terms and conditions', '/terms-and-conditions/'], ['Booking & refunds', '/terms-and-conditions/#cancellations-and-refunds']]],
+  ['Plan a trip', [['Explore holidays', '/international-tour-packages/'], ['Europe itineraries', '/international-tour-packages/europe-tour-packages/'], ['Honeymoons', '/international-holidays/international-honeymoon-tour-packages/'], ['Travel services', '/travel-services/'], ['Featured offers', '/international-holidays/last-minute-deals-and-offers/'], ['India tours from the UK', '/uk-ppc/']]],
+  ['Help and policies', [['FAQs', '/faqs/'], ['Traveller reviews', '/traveller-reviews/'], ['Privacy policy', '/privacy-policy/'], ['Terms and conditions', '/terms-and-conditions/'], ['Booking & refunds', '/terms-and-conditions/#cancellations-and-refunds']]],
 ]
 
 export function TravelResources({ Icon, onQuote }) {
   const categories = Object.keys(destinations).concat('Travel services')
   const [category, setCategory] = useState(categories[0])
   const entries = category === 'Travel services'
-    ? services.map((label) => ({ label, fields: { Service: label } }))
+    ? services.map((label) => ({ label, href: serviceHref[label], fields: { Service: label } }))
     : destinations[category].map(({ name }) => ({
-      label: name, fields: { Destination: name, ...(category === 'Honeymoon' && { 'Trip type': category }) },
+      label: name, href: destinationHref(name, category), fields: { Destination: name, ...(category === 'Honeymoon' && { 'Trip type': category }) },
     }))
 
   return <>
@@ -45,23 +48,15 @@ export function TravelResources({ Icon, onQuote }) {
         <div className="travel-directory-nav" role="group" aria-label="Explore trip categories">{categories.map((item) =>
           <button key={item} type="button" aria-pressed={category === item} aria-controls="directory-results" onClick={() => setCategory(item)}>{item}</button>
         )}</div>
-        <div className="travel-directory-results" id="directory-results" aria-label={category}>{entries.map(({ label, fields }) =>
-          <button key={label} type="button" onClick={() => onQuote(fields)}>{label}<Icon name="diagonal" size={14} /></button>
+        <div className="travel-directory-results" id="directory-results" aria-label={category}>{entries.map(({ label, fields, href }) =>
+          <HomeAction key={label} href={href} onAction={() => onQuote(fields)}>{label}<Icon name="diagonal" size={14} /></HomeAction>
         )}</div>
       </div>
     </div></section>
   </>
 }
 
-export function TravelFooter({ asset, Icon, maps, whatsapp, onQuote, showImageSources }) {
-  function requestUpdates(event) {
-    event.preventDefault()
-    const email = new FormData(event.currentTarget).get('Email').trim()
-    if (!email) return
-    const message = 'Hi Pro Besten Tours! I would like to receive travel updates by email. My email address is ' + email + '.'
-    window.open(whatsapp + '?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer')
-  }
-
+export function TravelFooter({ asset, Icon, maps, whatsapp, showImageSources }) {
   return <footer className="travel-footer">
     <div className="wrap">
       <section className="footer-updates" aria-labelledby="updates-heading">
@@ -69,10 +64,7 @@ export function TravelFooter({ asset, Icon, maps, whatsapp, onQuote, showImageSo
           <h2 id="updates-heading">Travel <em>updates</em></h2>
           <p>Request destination ideas and updates from our team on WhatsApp.</p>
         </div>
-        <form onSubmit={requestUpdates}>
-          <label htmlFor="updates-email">Email address</label>
-          <div><input id="updates-email" name="Email" type="email" placeholder="you@example.com" maxLength={254} required /><button className="btn" type="submit">Request updates <Icon name="arrow" size={17} /></button></div>
-        </form>
+        <a className="btn" href="/travel-updates/">Request updates <Icon name="arrow" size={17} /></a>
       </section>
       <div className="travel-footer-grid">
         <div className="travel-footer-brand">
@@ -87,7 +79,7 @@ export function TravelFooter({ asset, Icon, maps, whatsapp, onQuote, showImageSo
         <span>© {new Date().getFullYear()} Pro Besten Tours Pvt. Ltd.</span>
         <span>Designed by <strong>Maventratech</strong></span>
         {showImageSources && <a href="/image-sources/">Image Sources</a>}
-        <button className="btn" type="button" onClick={() => onQuote()}>Plan My Tour <Icon name="diagonal" size={16} /></button>
+        <a className="btn" href={planMyTourHref()}>Plan My Tour <Icon name="diagonal" size={16} /></a>
         <a href="#top">Back to top</a>
       </div>
     </div>

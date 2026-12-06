@@ -12,7 +12,6 @@ const services = [
 ]
 const highlights = [['2014', 'Established'], ['12+ years', 'Travel experience'], ['60+', 'Team members'], ['Across India', 'Service coverage']]
 const businessProfile = 'https://share.google/tZm3FCVHcJsOxjZOs'
-const photoSource = 'https://commons.wikimedia.org/wiki/File:Bada_Gumbad_Lodi_Garden_Delhi.jpg'
 
 function Copy({ blocks }) {
   return blocks.map(({ level, text }, index) => {
@@ -75,7 +74,7 @@ export default function PageAboutUs({ onQuote }) {
           <h2>{content.cta.title}</h2><p>{content.cta.description}</p>
           <button className="btn" type="button" onClick={() => onQuote()}>{content.cta.action} <span aria-hidden="true">→</span></button>
         </section>
-        <details className={styles.credits}><summary>Photo credits</summary><p><a href={photoSource}>Bada Gumbad Lodi Garden Delhi</a> by Indranigart, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Display cropped.</p></details>
+
       </div>
     </div>
   </main>

@@ -1,5 +1,5 @@
 ﻿import React from 'react'
-import { findPlacePhoto } from '../../../data/attractions'
+
 import styles from './ExplorePlaces.module.css'
 
 export default function ExplorePlaces({ id, title, intro, places, onSelect }) {
@@ -7,7 +7,7 @@ export default function ExplorePlaces({ id, title, intro, places, onSelect }) {
   return <section id={id} className={styles.section} aria-label={title}>
     <header className={styles.heading}><h2>{title}</h2>{intro && <p>{intro}</p>}</header>
     <div className={styles.grid}>{places.map(place => {
-      const image = findPlacePhoto(place.photoKey || place.name)
+      const image = place.image
       return <article key={place.href || place.name} className={styles.card} data-photo-card="">
         {image && <img src={image.src} alt={image.alt} width={image.width || 640} height={image.height || 360} loading="lazy" decoding="async" />}
         <div className={styles.body}>
