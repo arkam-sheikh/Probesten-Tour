@@ -1,12 +1,13 @@
 import React from 'react'
 import ExplorePlaces from '../../components/destination/ExplorePlaces/ExplorePlaces'
-import { findBannerPhoto, findPlacePhoto, japanAttractions, japanWeek } from '../../data/attractions'
+import { findBannerPhoto, japanAttractions, japanWeek } from '../../data/attractions'
 import QuickEnquiry from '../../components/forms/QuickEnquiry/QuickEnquiry'
 import RoutePlanner from '../../components/destination/RoutePlanner/RoutePlanner'
 import DestinationOverview from '../../components/destination/DestinationOverview/DestinationOverview'
 import { destinationGuides } from '../../data/destinationGuides'
 import { destinations } from '../../data/destinations'
 import { childrenOf } from '../../components/navigation/SiteNavigation'
+import { pageGuides } from '../../data/pageGuides'
 
 const previews = {
   '/about-us': {
@@ -26,8 +27,12 @@ const previews = {
     links: [['Travel insurance', '/travel-insurance'], ['Travel FAQs', '/#faq']],
   },
   '/careers-in-pro-besten-tours': {
-    description: 'Contact Pro Besten Tours about career opportunities.',
-    links: [['Email Pro Besten Tours', 'mailto:info@probestentours.com']],
+    description: 'Introduce yourself to ProBesten Tours as a job seeker, independent contractor or local travel partner.',
+    heroLinks: true,
+    links: [
+      ['Introduce your services on WhatsApp', 'https://wa.me/917011516551?text=' + encodeURIComponent('Hi ProBesten Tours, I would like to introduce myself as a potential travel partner. My city is ..., my service is ..., and my experience and availability are ...')],
+      ['Email ProBesten Tours', 'mailto:info@probestentours.com'],
+    ],
   },
   '/travel-blogs': {
     description: 'Explore destination ideas and practical tips for planning your next trip.',
@@ -39,7 +44,8 @@ const previews = {
   },
   '/request-a-free-callback': {
     description: 'Message us with your phone number and the best time to call, or speak to our team directly.',
-    links: [['Request a callback on WhatsApp', 'https://wa.me/917011516551?text=Hi%20Pro%20Besten%20Tours%2C%20I%20would%20like%20to%20request%20a%20callback.'], ['Call +91 70115 16551', 'tel:+917011516551']],
+    heroLinks: true,
+    links: [['Request a callback on WhatsApp', 'https://wa.me/917011516551?text=' + encodeURIComponent('Hi ProBesten Tours, I would like to request a callback. My name is ..., my phone number is ..., and my preferred calling time and time zone are ...')], ['Call +91 70115 16551', 'tel:+917011516551']],
   },
   '/international-tours/customized-tour-packages': {
     description: 'Share your destination, travel dates, group size and preferences so our team can put together an itinerary.',
@@ -76,6 +82,7 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
   const children = childrenOf(section)
   const path = section.href.replace(/\/$/, '')
   const preview = previews[path]
+  const pageGuide = pageGuides[path]
   const support = ['Support', 'Blogs'].includes(root.label)
   const service = ['Cruise', 'Visa Services'].includes(root.label)
   const customize = root.label === 'Customize Tours'
@@ -95,15 +102,13 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
   const directPhoto = (heroName === 'Thailand' ? findBannerPhoto('Bangkok') : undefined) || findBannerPhoto(heroName)
   const relatedPhotos = [...attractions, ...routeCards].map(place => findBannerPhoto(place.photoKey || place.name)).filter(Boolean)
   const fullerPhoto = relatedPhotos.find(image => image.width >= 1920 || /-4k\./.test(image.src))
-  const heroPhoto = (directPhoto?.src.endsWith('/banner.jpg') ? fullerPhoto || directPhoto : directPhoto)
+  const heroPhoto = (pageGuide?.photoKey && findBannerPhoto(pageGuide.photoKey))
+    || (directPhoto?.src.endsWith('/banner.jpg') ? fullerPhoto || directPhoto : directPhoto)
     || (photo ? { src: '/travel/' + photo, alt: photoName } : undefined)
     || fullerPhoto || relatedPhotos[0]
-  const photoCredits = [...new Map([heroPhoto, ...[...attractions, ...routeCards]
-    .map(place => findPlacePhoto(place.photoKey || place.name))]
-    .filter(image => image?.source).map(image => [image.source, image])).values()]
   const siblings = trail.length > 1 ? childrenOf(trail.at(-2)).filter(item => item.href !== section.href).slice(0, 4) : []
   const context = trail.length > 1 ? trail.at(-2).label : ''
-  const description = preview?.description || section.description || content?.description || (children.length
+  const description = pageGuide?.description || preview?.description || section.description || content?.description || (children.length
     ? 'Browse the options below.'
     : 'Share your dates and preferences to get a personalised quote.')
 
@@ -135,6 +140,9 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
           <button type="button" className="btn" onClick={requestQuote}>{preview?.action || 'Request a quote'} <Icon name="arrow" size={17} /></button>
           {attractions.length > 0 && <a href="#places-to-visit">Explore places to visit</a>}
         </div>}
+        {preview?.heroLinks && <div className="destination-hero-actions">
+          {preview.links.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
+        </div>}
       </div>
       {bookable && <QuickEnquiry destination={section.label} places={attractions.map(place => place.name)}
         onQuote={fields => onQuote({ ...fields, ...(service ? { Service: section.label } : {}) })} />}
@@ -150,7 +158,17 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
       intro={japan ? 'Start with Tokyo, Kyoto and Osaka, then choose a lakeside, temple or history excursion to suit your pace.' : undefined}
       places={attractions} onSelect={name => onQuote({ Destination: section.label, 'Trip preferences': name })} />
     {guide && <DestinationOverview title={content.photoKey} guide={guide} />}
-    {content?.article && <section className="section-links"><h2>{content.article[0]}</h2><p>{content.article[1]}</p><h3>{content.article[2]}</h3><p>{content.article[3]}</p></section>}
+    {pageGuide && <div className="destination-editorial">
+      {pageGuide.sections.map(([heading, ...paragraphs]) => <section key={heading}>
+        <h2>{heading}</h2>
+        {paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+      </section>)}
+      {pageGuide.links && <nav aria-label="Related travel guides"><ul>
+        {pageGuide.links.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}
+      </ul></nav>}
+      {pageGuide.action && <button type="button" className="btn" onClick={requestQuote}>{pageGuide.action} <Icon name="arrow" size={17} /></button>}
+    </div>}
+    {!pageGuide && content?.article && <section className="section-links"><h2>{content.article[0]}</h2><p>{content.article[1]}</p><h3>{content.article[2]}</h3><p>{content.article[3]}</p></section>}
     {content?.stops && <RoutePlanner content={content} onQuote={onQuote} />}
     {japan && <section className="destination-quote-details japan-week" aria-labelledby="japan-week-title">
       <h2 id="japan-week-title">One week in Japan</h2>
@@ -166,7 +184,7 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
       </div>
     </section>}
     {bookable && !preview?.links && <ExplorePlaces title={`Explore ${section.label}`} places={routeCards} />}
-    {(!bookable || preview?.links) && (children.length > 0 || preview?.links) && <section className="section-links" aria-labelledby="explore-heading">
+    {!preview?.heroLinks && (!bookable || preview?.links) && (children.length > 0 || preview?.links) && <section className="section-links" aria-labelledby="explore-heading">
       <h2 id="explore-heading">Explore {section.label}</h2>
       <ul>{(preview?.links || children.map((child) => [child.label, child.href, child.icon])).map(([label, href, icon]) => <li key={href}>
         <a href={href}>{icon && <Icon name={icon} size={18} />}{label}<Icon name="right" size={16} /></a>
@@ -177,10 +195,6 @@ export default function TravelSection({ trail, Icon, onQuote, content }) {
       <div><h2>Plan your {section.label} trip</h2><p>Share your dates and the places you want to visit for a tailored itinerary.</p></div>
       <button className="btn" onClick={requestQuote}>Request a quote <Icon name="arrow" size={17} /></button>
     </section>}
-    {photoCredits.length > 0 && <details className="destination-photo-credits">
-      <summary>Photo credits</summary>
-      <ul>{photoCredits.map(image => <li key={image.source}>{image.alt} · <a href={image.source}>{image.artist}</a> · <a href={image.licenseUrl}>{image.license}</a></li>)}</ul>
-    </details>}
     </div>
   </main>
 }

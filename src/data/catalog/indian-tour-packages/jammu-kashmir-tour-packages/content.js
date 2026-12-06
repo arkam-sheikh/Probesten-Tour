@@ -5,7 +5,8 @@ export default {
   "stops": [
     "Srinagar lake stays",
     "Pahalgam valley walks",
-    "Gulmarg meadows"
+    "Gulmarg meadows",
+    "Sonamarg"
   ],
   "photoKey": "Jammu & Kashmir"
 }

@@ -1,7 +1,7 @@
 import React from 'react'
 import './policy-page.css'
 
-export default function PolicyPage({ title, intro, sections }) {
+export default function PolicyPage({ title, intro, sections, quickLinks }) {
   return (
     <main id="main" className="policy-page">
       <header className="policy-intro">
@@ -9,6 +9,9 @@ export default function PolicyPage({ title, intro, sections }) {
           <h1>{title}</h1>
           <p className="policy-company">ProBesten Tours Private Limited</p>
           {intro && <p className="policy-summary">{intro}</p>}
+          {quickLinks && <nav className="destination-page-links" aria-label="Booking topics">
+            {quickLinks.map(([label, id]) => <a key={id} href={`#${id}`}>{label}</a>)}
+          </nav>}
         </div>
       </header>
       <div className="policy-layout wrap">

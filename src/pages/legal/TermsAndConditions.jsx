@@ -145,5 +145,11 @@ const sections = [
 ]
 
 export default function TermsAndConditions() {
-  return <PolicyPage title="Terms and Conditions – ProBesten Tours" intro={intro} sections={sections} />
+  return <PolicyPage title="Terms and Conditions – ProBesten Tours" intro={intro} sections={sections}
+    quickLinks={[
+      ['Booking', 'booking-confirmation'],
+      ['Payment', 'prices-and-payments'],
+      ['Cancellations and refunds', 'cancellations-and-refunds'],
+      ['Passports and visas', 'passports-and-visas'],
+    ]} />
 }

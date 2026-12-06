@@ -6,6 +6,7 @@ import Home from '../pages/Home/Home'
 import EnquiryDialog from '../components/forms/EnquiryDialog/EnquiryDialog'
 import { routePages } from '../routes/publicRoutes'
 import { navAliases, navItems } from '../data/siteNavigationData'
+import { editorialRoutes } from '../data/editorialRoutes'
 import TravelSection, { findSection } from '../pages/travel/TravelSection'
 import PrivacyPolicy from '../pages/legal/PrivacyPolicy'
 import TermsAndConditions from '../pages/legal/TermsAndConditions'
@@ -19,7 +20,7 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
   const home = ['', '/travel', '/index.html'].includes(pathname)
   const privacy = pathname === '/privacy-policy'
   const terms = pathname === '/terms-and-conditions'
-  const trail = home ? null : findSection(navItems, pathname)
+  const trail = home ? null : findSection(navItems, pathname) || findSection(editorialRoutes, pathname)
   const RoutePage = routePages[trail?.at(-1).href] || TravelSection
   const [introVisible, setIntroVisible] = useState(home && typeof window !== 'undefined' && !window.location.hash)
   const [finder, setFinder] = useState({})
@@ -155,7 +156,8 @@ export default function Travel({ url = globalThis.location?.pathname || '/' }) {
 
       {home ? <Home {...{ Icon, asset, introVisible, openQuote, setFinder, setPanel, maps }} /> : privacy ? <PrivacyPolicy /> : terms ? <TermsAndConditions /> : <RoutePage trail={trail} Icon={Icon} onQuote={openQuote} />}
 
-      <TravelFooter asset={asset} Icon={Icon} maps={maps} whatsapp={whatsapp} onQuote={openQuote} />
+      <TravelFooter asset={asset} Icon={Icon} maps={maps} whatsapp={whatsapp} onQuote={openQuote}
+        showImageSources={Boolean(trail && !['/about-us', '/contact-us', '/image-sources'].includes(pathname))} />
 
       <EnquiryDialog {...{ dialog, setPanel, panel, request, review, reviewHeading, setReview, whatsapp, sendQuote, openQuote }} />
     </div>

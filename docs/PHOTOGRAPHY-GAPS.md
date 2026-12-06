@@ -15,8 +15,6 @@ These pages use text-led banners. No matching banner photograph is configured.
 - [/visa-services/](https://www.probestentours.com/visa-services/)
 - [/tourist-visa-consultants-agents/](https://www.probestentours.com/tourist-visa-consultants-agents/)
 - [/travel-insurance/](https://www.probestentours.com/travel-insurance/)
-- [/blogs/](https://www.probestentours.com/blogs/)
-- [/travel-blogs/](https://www.probestentours.com/travel-blogs/)
 - [/travel-news/](https://www.probestentours.com/travel-news/)
 - [/support/](https://www.probestentours.com/support/)
 - [/why-choose-us/](https://www.probestentours.com/why-choose-us/)

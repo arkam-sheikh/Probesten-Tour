@@ -1,0 +1,712 @@
+{
+  "Central Park paths": {
+    "src": "/images/destinations/new-york-city/bow-bridge-central-park.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Bow Bridge over the Lake in Central Park, Manhattan",
+    "source": "https://commons.wikimedia.org/wiki/File:Bow_Bridge_over_the_Lake,_Central_Park,_Manhattan,_New_York.jpg",
+    "artist": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP."
+  },
+  "Norway": {
+    "src": "/images/destinations/norway/geirangerfjord.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Geirangerfjord from Flydalsjuvet, Norway",
+    "source": "https://commons.wikimedia.org/wiki/File:Flydalsjuvet_Geirangerfjord_10_2018_3171.jpg",
+    "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/norway/geirangerfjord-hero.webp",
+      "width": 1920,
+      "height": 1280,
+      "preview": "/images/destinations/norway/geirangerfjord-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 600
+    }
+  },
+  "Uganda": {
+    "src": "/images/destinations/uganda/bunyaruguru-crater-lake.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "A crater lake in the Bunyaruguru crater field near Queen Elizabeth National Park, Uganda",
+    "source": "https://commons.wikimedia.org/wiki/File:Crater_Lake_in_the_Bunyaruguru_Crater_Field_near_Queen_Elizabeth_National_Park,_Uganda_01.jpg",
+    "artist": "NANTUMBWEJ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/uganda/bunyaruguru-crater-lake-hero.webp",
+      "width": 2560,
+      "height": 1920,
+      "preview": "/images/destinations/uganda/bunyaruguru-crater-lake-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 675
+    }
+  },
+  "Tokyo": {
+    "src": "/images/destinations/tokyo/shinjuku-skyline.webp",
+    "width": 1600,
+    "height": 853,
+    "alt": "Skyscrapers in Shinjuku, Tokyo",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+    "artist": "Morio",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/tokyo/shinjuku-skyline-hero.webp",
+      "width": 1920,
+      "height": 1023,
+      "preview": "/images/destinations/tokyo/shinjuku-skyline-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 480
+    }
+  },
+  "Osaka": {
+    "src": "/images/destinations/osaka/osaka-castle.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Osaka Castle, Japan",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+    "artist": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/osaka/osaka-castle-hero.webp",
+      "width": 1920,
+      "height": 1280,
+      "preview": "/images/destinations/osaka/osaka-castle-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 600
+    }
+  },
+  "Nara": {
+    "src": "/images/destinations/nara/todai-ji.webp",
+    "width": 1600,
+    "height": 1280,
+    "alt": "Tōdai-ji temple in Nara, Japan",
+    "source": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
+    "artist": "Wiiii",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/nara/todai-ji-hero.webp",
+      "width": 1920,
+      "height": 1536,
+      "preview": "/images/destinations/nara/todai-ji-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 720
+    }
+  },
+  "Baku": {
+    "src": "/images/destinations/baku/baku-skyline-at-night.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Baku skyline at night, Azerbaijan",
+    "source": "https://commons.wikimedia.org/wiki/File:Baku_city_at_night.jpg",
+    "artist": "Presidential Press and Information Office",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/baku/baku-skyline-at-night-hero.webp",
+      "width": 1920,
+      "height": 1080,
+      "preview": "/images/destinations/baku/baku-skyline-at-night-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 506
+    }
+  },
+  "Spain": {
+    "src": "/images/destinations/spain/plaza-de-espana-seville.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Plaza de España in Seville, Spain",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg",
+    "artist": "Carlos Delgado",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/spain/plaza-de-espana-seville-hero.webp",
+      "width": 2560,
+      "height": 1707,
+      "preview": "/images/destinations/spain/plaza-de-espana-seville-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 600
+    }
+  },
+  "Kathmandu": {
+    "src": "/images/destinations/kathmandu/boudhanath-stupa.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Boudhanath stupa in Kathmandu, Nepal",
+    "source": "https://commons.wikimedia.org/wiki/File:Boudhanath_stupa_,_Kathmandu,_Nepal.jpg",
+    "artist": "Sumitbhatt222",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/kathmandu/boudhanath-stupa-hero.webp",
+      "width": 2560,
+      "height": 1920,
+      "preview": "/images/destinations/kathmandu/boudhanath-stupa-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 675
+    }
+  },
+  "Florence": {
+    "src": "/images/destinations/florence/piazzale-michelangelo-view.webp",
+    "width": 1600,
+    "height": 1068,
+    "alt": "Florence viewed from Piazzale Michelangelo, Italy",
+    "source": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg",
+    "artist": "Giorgio Galeotti",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/florence/piazzale-michelangelo-view-4k.webp",
+      "width": 3840,
+      "height": 2563,
+      "preview": "/images/destinations/florence/piazzale-michelangelo-view-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 601
+    }
+  },
+  "Seoul": {
+    "src": "/images/destinations/seoul/junghwajeon-hall.webp",
+    "width": 1600,
+    "height": 1206,
+    "alt": "Junghwajeon Hall at Deoksugung Palace in Seoul",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg",
+    "artist": "Eunmi Park",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/seoul/junghwajeon-hall-4k.webp",
+      "width": 3840,
+      "height": 2893,
+      "preview": "/images/destinations/seoul/junghwajeon-hall-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 678
+    }
+  },
+  "UK Campaign Taj Mahal": {
+    "src": "/images/destinations/agra/taj-mahal-uk-hero.webp",
+    "width": 1920,
+    "height": 1262,
+    "alt": "The Taj Mahal in Agra, India",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+    "artist": "Yann; edited by Jim Carter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/agra/taj-mahal-uk-hero.webp",
+      "width": 1920,
+      "height": 1262,
+      "preview": "/images/destinations/agra/taj-mahal-uk-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 592
+    }
+  },
+  "Argentina wine country": {
+    "src": "/images/destinations/mendoza/mendoza-vineyard.webp",
+    "width": 1600,
+    "height": 503,
+    "alt": "Vineyard in Mendoza, Argentina",
+    "source": "https://commons.wikimedia.org/wiki/File:Vignoble_Mendoza_Argentine.jpg",
+    "artist": "European citizen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Banská Štiavnica mining heritage": {
+    "src": "/images/destinations/banska-stiavnica/mining-and-forestry-academy.webp",
+    "width": 1600,
+    "height": 556,
+    "alt": "Former Academy of Mining and Forestry in Banská Štiavnica, Slovakia",
+    "source": "https://commons.wikimedia.org/wiki/File:Academy_of_Mining_and_Forestry.JPG",
+    "artist": "DASonnenfeld",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Chopta meadows": {
+    "src": "/images/destinations/chopta/chopta-bugyal-meadow.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Chopta meadows in Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Chopta-bugyal2.jpg",
+    "artist": "Alok Prasad (flickr.com/photos/alokprasad)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/chopta/chopta-bugyal-meadow-hero.webp",
+      "width": 1795,
+      "height": 1346,
+      "preview": "/images/destinations/chopta/chopta-bugyal-meadow-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 675
+    }
+  },
+  "Drake Passage sailing": {
+    "src": "/images/destinations/drake-passage/drake-passage-at-sea.webp",
+    "width": 1000,
+    "height": 750,
+    "alt": "View at sea in the Drake Passage",
+    "source": "https://commons.wikimedia.org/wiki/File:DrakeP1.JPG",
+    "artist": "Lewnwdc77",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Golden Ring towns": {
+    "src": "/images/destinations/yaroslavl/yaroslavl-volga-cathedral.webp",
+    "width": 1600,
+    "height": 932,
+    "alt": "Cathedral of the Dormition near the Volga River in Yaroslavl",
+    "source": "https://commons.wikimedia.org/wiki/File:Yaroslavl._Volga_River._Cathedral_of_the_Dormition_P5212715_2200.jpg",
+    "artist": "Alexxx1979",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Levi": {
+    "src": "/images/destinations/levi/levi-finnish-lapland.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "View of Levi in Finnish Lapland",
+    "source": "https://commons.wikimedia.org/wiki/File:Levi_-_panoramio.jpg",
+    "artist": "Oleg Krivolapov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Hokkaido": {
+    "src": "/images/destinations/hokkaido/shiretoko-lake.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "First lake of the Shiretoko Five Lakes, Hokkaido",
+    "source": "https://commons.wikimedia.org/wiki/File:140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg",
+    "artist": "663highland",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP."
+  },
+  "Inari": {
+    "src": "/images/destinations/inari/sajos-cultural-centre.webp",
+    "width": 1600,
+    "height": 894,
+    "alt": "Sajos Sámi Cultural Centre in Inari, Finland",
+    "source": "https://commons.wikimedia.org/wiki/File:Sami_Cultural_Center_SAJOS_Inari_village.JPG",
+    "artist": "Helge Høifødt",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Jakhu forest": {
+    "src": "/images/destinations/shimla/jakhu-temple-ropeway.webp",
+    "width": 960,
+    "height": 960,
+    "alt": "Ropeway through the Jakhu hillside in Shimla",
+    "source": "https://commons.wikimedia.org/wiki/File:Jakhoo_Temple_Ropeway.jpg",
+    "artist": "Amar Husain",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Jinhae": {
+    "src": "/images/destinations/jinhae/jinhae-city-view.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Jinhae seen from above, South Korea",
+    "source": "https://commons.wikimedia.org/wiki/File:Jinhae_City_20090405.JPG",
+    "artist": "Av3037(talk / Contributions) at the Korean Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Joshimath approach": {
+    "src": "/images/destinations/joshimath/joshimath-mountain-town.webp",
+    "width": 1600,
+    "height": 2133,
+    "alt": "Joshimath on a mountain slope in Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Joshimath_town_on_mountain_slope.jpg",
+    "artist": "Rohanshah657",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Junagadh heritage excursion": {
+    "src": "/images/destinations/junagadh/uperkot-fort-gateway.webp",
+    "width": 1600,
+    "height": 1143,
+    "alt": "Gateway to Uperkot Fort in Junagadh",
+    "source": "https://commons.wikimedia.org/wiki/File:Gate_of_Uperkot_Fort_02.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Kakheti vineyards": {
+    "src": "/images/destinations/kakheti/kakheti-vineyards.webp",
+    "width": 900,
+    "height": 584,
+    "alt": "Vines in Kakheti, Georgia",
+    "source": "https://commons.wikimedia.org/wiki/File:Kakheti,_Georgia_%E2%80%94_Georgian_vineyards.jpg",
+    "artist": "Levan Gokadze (uploaded by Giorgi Balakhadze)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Kangra valley": {
+    "src": "/images/destinations/kangra-valley/bir-kangra-valley-view.webp",
+    "width": 1600,
+    "height": 899,
+    "alt": "Bir in the Kangra Valley, Himachal Pradesh",
+    "source": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Bir,_Kangra_valley_sights_nature_culture_Himachal_Pradesh_India_2015.jpg",
+    "artist": "Fredi Bach from Switzerland",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/kangra-valley/bir-kangra-valley-view-hero.webp",
+      "width": 2560,
+      "height": 1439,
+      "preview": "/images/destinations/kangra-valley/bir-kangra-valley-view-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 506
+    }
+  },
+  "Québec City fortifications": {
+    "src": "/images/destinations/quebec-city/porte-kent.webp",
+    "width": 1280,
+    "height": 853,
+    "alt": "Kent Gate in the fortifications of Québec City",
+    "source": "https://commons.wikimedia.org/wiki/File:Porte_Kent_20.jpg",
+    "artist": "Cephas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Saadiyat Island museums": {
+    "src": "/images/destinations/abu-dhabi/louvre-abu-dhabi-platforms.webp",
+    "width": 1600,
+    "height": 1243,
+    "alt": "Outdoor platforms at the Louvre Abu Dhabi on Saadiyat Island",
+    "source": "https://commons.wikimedia.org/wiki/File:LouvreAD_platforms.jpg",
+    "artist": "Boubloub",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Stellenbosch vineyards": {
+    "src": "/images/destinations/stellenbosch/stellenbosch-vineyards.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Vineyards near Stellenbosch, South Africa",
+    "source": "https://commons.wikimedia.org/wiki/File:20190202_Vineyards_in_Stellenbosch.jpg",
+    "artist": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Matthias Bethke (1963–) Description German teacher educator",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Thar desert excursion": {
+    "src": "/images/destinations/thar-desert/thar-desert-rajasthan.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Thar Desert in Rajasthan, India",
+    "source": "https://commons.wikimedia.org/wiki/File:Thar_desert_Rajasthan_India.jpg",
+    "artist": "sushmita balasubramani",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/thar-desert/thar-desert-rajasthan-hero.webp",
+      "width": 2560,
+      "height": 1707,
+      "preview": "/images/destinations/thar-desert/thar-desert-rajasthan-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 600
+    }
+  },
+  "Tungnath trail": {
+    "src": "/images/destinations/tungnath/tungnath-himalaya-view.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Himalayan view from Tungnath, Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalaya,_view_from_Tungnath,_Uttarakhand.jpg",
+    "artist": "https://www.flickr.com/photos/dirkhartung/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Yamunotri and Gangotri": {
+    "src": "/images/destinations/yamunotri/yamunotri-temple.webp",
+    "width": 1600,
+    "height": 2133,
+    "alt": "Yamunotri Temple in Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Yamunotri_Temple_-_panoramio.jpg",
+    "artist": "JediPro",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Leh": {
+    "src": "/images/destinations/leh/leh-from-shanti-stupa.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Leh seen from Shanti Stupa, Ladakh",
+    "source": "https://commons.wikimedia.org/wiki/File:Leh_City_seen_from_Shanti_Stupa.JPG",
+    "artist": "Anirvan Shukla",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/leh/leh-from-shanti-stupa-hero.webp",
+      "width": 2560,
+      "height": 1920,
+      "preview": "/images/destinations/leh/leh-from-shanti-stupa-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 675
+    }
+  },
+  "Srinagar": {
+    "src": "/images/destinations/srinagar/dal-lake-hazratbal.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Dal Lake at Hazratbal in Srinagar, Jammu and Kashmir",
+    "source": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg",
+    "artist": "Suhail Skindar Sofi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/srinagar/dal-lake-hazratbal-hero.webp",
+      "width": 2560,
+      "height": 1707,
+      "preview": "/images/destinations/srinagar/dal-lake-hazratbal-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 600
+    }
+  },
+  "Ottawa": {
+    "src": "/images/destinations/ottawa/rideau-canal-ottawa.webp",
+    "width": 1280,
+    "height": 719,
+    "alt": "Rideau Canal in central Ottawa, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Rideau_Canal_at_downtown_Ottawa.JPG",
+    "artist": "Suwannee.payne",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Pahalgam": {
+    "src": "/images/destinations/pahalgam/aru-village-pahalgam.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Aru village near Pahalgam, Jammu and Kashmir",
+    "source": "https://commons.wikimedia.org/wiki/File:Aruvillage.jpg",
+    "artist": "KennyOMG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/pahalgam/aru-village-pahalgam-hero.webp",
+      "width": 1920,
+      "height": 1280,
+      "preview": "/images/destinations/pahalgam/aru-village-pahalgam-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 600
+    }
+  },
+  "Monterey Bay": {
+    "src": "/images/destinations/monterey/monterey-bay-beach.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Beach on Monterey Bay, California",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_Monterey.JPG",
+    "artist": "Amadscientist",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP."
+  },
+  "Choose a theme park day": {
+    "src": "/images/destinations/orlando/magic-kingdom-main-street-station.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Main Street station of the Walt Disney World Railroad near Orlando",
+    "source": "https://commons.wikimedia.org/wiki/File:Walt_Disney_World_Railroad_Main_Street_USA_Station_01.jpg",
+    "artist": "Tom Arthur",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Kanha grasslands": {
+    "src": "/images/destinations/kanha/kanha-tiger-reserve-stag.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Stag and herd in Kanha Tiger Reserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Majestic_stag_and_harem_(51079418982).jpg",
+    "artist": "Kandukuru Nagarjun from Bangalore, India",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Living fort lanes": {
+    "src": "/images/destinations/jaisalmer/jaisalmer-fort.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "Jaisalmer Fort in Rajasthan, India",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaisalmer_Fort.jpg",
+    "artist": "Adrian Sulc",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/jaisalmer/jaisalmer-fort-hero.webp",
+      "width": 1536,
+      "height": 1024,
+      "preview": "/images/destinations/jaisalmer/jaisalmer-fort-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 600
+    }
+  },
+  "Kosi riverbank": {
+    "src": "/images/destinations/jim-corbett-national-park/kosi-river-jim-corbett.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Kosi River in Jim Corbett National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Kosi_River,_Jim_Corbett_National_Park,_Ramnagar,_Uttarakhand.jpeg",
+    "artist": "Anamdas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/jim-corbett-national-park/kosi-river-jim-corbett-hero.webp",
+      "width": 2560,
+      "height": 1920,
+      "preview": "/images/destinations/jim-corbett-national-park/kosi-river-jim-corbett-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 675
+    }
+  },
+  "Moscow Kremlin district": {
+    "src": "/images/destinations/moscow/kremlin-palace.webp",
+    "width": 1600,
+    "height": 960,
+    "alt": "Grand Kremlin Palace in Moscow",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_Grand_Kremlin_Palace3.jpg",
+    "artist": "Ludvig14",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Alta": {
+    "src": "/images/destinations/alta/altafjord-norway.webp",
+    "width": 1280,
+    "height": 853,
+    "alt": "Altafjord near Alta in northern Norway",
+    "source": "https://commons.wikimedia.org/wiki/File:Altafjorden_Norway.JPG",
+    "artist": "Svein-Magne Tunli - tunliweb.no",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Gondola viewpoints": {
+    "src": "/images/destinations/gulmarg/gondola-up-the-mountain.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "A gondola travelling up the mountain at Gulmarg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gondola_up_the_mountain,_Gulmarg.jpg",
+    "artist": "Slyronit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Dresden riverfront": {
+    "src": "/images/destinations/dresden/bruehl-terrace-from-elbe.webp",
+    "width": 1600,
+    "height": 482,
+    "alt": "Brühl’s Terrace on the Elbe in Dresden",
+    "source": "https://commons.wikimedia.org/wiki/File:Dresden_Germany_Br%C3%BChls-Terrace-seen-from-other-side-of-river-Elbe-02.jpg",
+    "artist": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Barshaini trailhead": {
+    "src": "/images/destinations/barshaini/barshaini-parvati-valley.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Barshaini in the Parvati Valley, Himachal Pradesh",
+    "source": "https://commons.wikimedia.org/wiki/File:Barshaini.jpg",
+    "artist": "Vishrutpanday",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Sheikh Zayed Grand Mosque": {
+    "src": "/images/destinations/abu-dhabi/sheikh-zayed-grand-mosque.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Sheikh Zayed Grand Mosque in Abu Dhabi",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_(16044120925).jpg",
+    "artist": "Guilhem Vellut from Annecy, France",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP.",
+    "banner": {
+      "src": "/images/destinations/abu-dhabi/sheikh-zayed-grand-mosque-hero.webp",
+      "width": 2560,
+      "height": 1920,
+      "preview": "/images/destinations/abu-dhabi/sheikh-zayed-grand-mosque-mobile.webp",
+      "previewWidth": 900,
+      "previewHeight": 675
+    }
+  },
+  "Volcanoes National Park": {
+    "src": "/images/destinations/volcanoes-national-park/mountain-gorilla-volcanoes-national-park.webp",
+    "width": 1600,
+    "height": 928,
+    "alt": "Mountain gorilla in Volcanoes National Park, Rwanda",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_Gorilla_in_Volcanoes_Park,_Rwanda.jpg",
+    "artist": "Maxime Ishmax",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Kumaon lake country": {
+    "src": "/images/destinations/nainital/nainital-lake-view.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Nainital Lake in the Kumaon hills, Uttarakhand",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakeview_of_Nainital-_Uttarakhand.jpg",
+    "artist": "Suswa9498",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP."
+  },
+  "Neemrana hill fort": {
+    "src": "/images/destinations/neemrana/neemrana-fort-terrace.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Neemrana Fort Palace terrace above the town",
+    "source": "https://commons.wikimedia.org/wiki/File:Neemrana_Fort_Palace_terrace_and_the_town_below.jpg",
+    "artist": "RunningToddler",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP."
+  }
+}

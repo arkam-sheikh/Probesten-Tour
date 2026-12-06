@@ -9,7 +9,7 @@ export default function ExplorePlaces({ id, title, intro, places, onSelect }) {
     <div className={styles.grid}>{places.map(place => {
       const image = findPlacePhoto(place.photoKey || place.name)
       return <article key={place.href || place.name} className={styles.card} data-photo-card="">
-        {image && <img src={image.src} alt={image.alt} width="640" height="360" loading="lazy" decoding="async" />}
+        {image && <img src={image.src} alt={image.alt} width={image.width || 640} height={image.height || 360} loading="lazy" decoding="async" />}
         <div className={styles.body}>
           <h3>{place.name}</h3>
           {place.description && <p>{place.description}</p>}

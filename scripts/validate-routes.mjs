@@ -13,9 +13,15 @@ let photoCards = 0
 const missingCardPhotos = new Map()
 const missingLinks = new Set()
 const fragmentTargets = new Map()
+const verified = JSON.parse(fs.readFileSync('src/data/verifiedPhotographs.json', 'utf8'))
+const photoUsages = new Map(Object.values(verified).map(photo => [photo, []]))
 for (const url of urls) {
   const file = path.join('dist',url.pathname,'index.html')
   const html = fs.readFileSync(file,'utf8')
+  for (const [photo, usages] of photoUsages) {
+    const sources = [photo.src, photo.banner?.src, photo.banner?.preview].filter(Boolean)
+    if (sources.some(source => html.includes(source))) usages.push(url.pathname)
+  }
   assert.equal((html.match(/<h1\b/g)||[]).length,1,url.href)
   const title = html.match(/<title>([^<]+)<\/title>/)?.[1]
   assert.ok(title && !titles.has(title),url.href+' title')
@@ -82,6 +88,23 @@ const items = [...missingCardPhotos].sort(([a], [b]) => a.localeCompare(b))
 fs.writeFileSync('docs/CARD-PHOTOGRAPHY-GAPS.md', '# Catalogue cards awaiting a matching photograph\n\n'
   + 'The static build contains ' + photoCards + ' catalogue cards. ' + missingCount + ' instances have no matching photograph configured.\n\n'
   + items.map(([label, routes]) => '- **' + label + '** · ' + routes.map(route => '[' + route + '](' + new URL(route, origin).href + ')').join(', ')).join('\n') + '\n')
+const registry = [...photoUsages].map(([photo, usages]) => {
+  const variants = [[photo.src, photo.width, photo.height]]
+  if (photo.banner) {
+    if (photo.banner.src !== photo.src) variants.push([photo.banner.src, photo.banner.width, photo.banner.height])
+    variants.push([photo.banner.preview, photo.banner.previewWidth, photo.banner.previewHeight])
+  }
+  const files = variants.map(([file, width, height]) => '  - `public' + file + '`' + (width && height ? ' (' + width + ' × ' + height + ')' : ''))
+  return [
+    '## ' + photo.alt,
+    '',
+    '- ' + photo.artist + ' · [' + photo.license + '](' + photo.licenseUrl + ') · [Original photograph](' + photo.source + ')',
+    '- Local files',
+    ...files,
+    '- Pages ' + (usages.length ? usages.map(route => '`' + route + '`').join(', ') : 'No rendered route currently references this photo'),
+  ].join('\n')
+})
+fs.writeFileSync('docs/VERIFIED-PHOTOGRAPHY.md', '# Verified destination photographs\n\n' + registry.join('\n\n') + '\n')
 assert.deepEqual([...missingLinks],[])
 console.log(urls.length+' static public pages checked for H1, unique metadata, canonical and local link/image targets. '+gaps.length+' itinerary pages need hero photography.')
 console.log(largeBanners + ' public routes publish a 4K banner source.')

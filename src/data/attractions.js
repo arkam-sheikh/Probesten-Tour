@@ -1,6 +1,7 @@
 import photographs from './photographs.json'
 import bannerPhotographs from './bannerPhotographs.json'
 import heroUpgrades from './heroUpgrades.json'
+import verifiedPhotographs from './verifiedPhotographs.json'
 
 const localBanners = {
   Switzerland: 'hero-switzerland',
@@ -13,6 +14,7 @@ const localBanners = {
 export function findBannerPhoto(name) {
   const photo = findPlacePhoto(name)
   const place = photo?.alt || name
+  if (photo?.banner) return { ...photo, ...photo.banner }
   const local = localBanners[name] || localBanners[place]
   if (local) return { src: `/travel/${local}-4k.webp`, preview: `/travel/${local}-compact.webp`, alt: place }
   const bannerKey = {
@@ -54,15 +56,39 @@ const aliases = {
   'Jammu & Kashmir': 'Srinagar', 'USA': 'United States', 'Washington D.C.': 'Washington, D.C.',
   'Baku (Azerbaijan)': 'Baku', 'Almaty (Kazakhstan)': 'Almaty',
   'Dharamshala & McLeodganj': 'Dharamsala', 'Bir Billing': 'Bir',
-  'Kasol & Kheerganga': 'Kasol', 'Shimla & Kufri': 'Shimla',
+  'Kasol & Kheerganga': 'Kasol',
   'Valley of Flowers & Garhwal': 'Valley of Flowers National Park',
   'Hanoi old quarter': 'Hanoi', 'Hoi An lantern streets': 'Hoi An',
   'Krabi limestone bays': 'Krabi province', 'Munnar tea hills': 'Munnar',
   'Alappuzha backwaters': 'Alappuzha', 'Fort Kochi heritage lanes': 'Kochi',
   'Ubud rice terraces': 'Ubud', 'Dubai Creek and Al Fahidi': 'Al Fahidi Historical Neighbourhood',
   'Burj Khalifa and Downtown Dubai': 'Burj Khalifa', 'Dubai Marina and a desert excursion': 'Dubai Marina',
+  Busan: 'Busan coastal markets',
+  'Bandhavgarh, Kanha & Satpura': 'Bandhavgarh sal forest',
+  'Chopta, Valley of Flowers & Garhwal': 'Chopta meadows',
+  'Finland Christmas Tours': 'Santa Claus Village',
+  'Guided Parvati Valley walking': 'Kasol riverside',
+  'Jakhu forest': 'Jakhu Temple',
+  'Kashmir (Pahalgam & Sonamarg)': 'Sonamarg',
+  'Kedarnath approach': 'Kedarnath pilgrimage',
+  'Ladakh': 'Leh',
+  'Old Manali village': 'Hidimba temple forest',
+  'Mendoza foothills': 'Argentina wine country',
+  'Mountain viewpoints': 'Auli slopes',
+  'Pahalgam valley walks': 'Pahalgam',
+  'Permitted forest safari': 'Gir National Park',
+  'Québec City fortifications': 'Quebec',
+  'Reserve a forest safari': 'Ranthambore National Park',
+  'Reserve a permitted safari zone': 'Jim Corbett National Park',
+  'Ramnagar base': 'Jim Corbett National Park',
+  'Sasan Gir base': 'Gir National Park',
+  'Sawai Madhopur base': 'Ranthambore National Park',
+  'Shimla & Kufri': 'Kufri hillside',
+  'Stellenbosch vineyards': 'Stellenbosch',
+  'Washington museums': 'Washington National Mall',
 }
-const names = Object.keys(photographs).sort((left, right) => right.length - left.length)
+const names = [...new Set([...Object.keys(photographs), ...Object.keys(verifiedPhotographs)])]
+  .sort((left, right) => right.length - left.length)
 const existingPhotos = [
   [/Ubud rice terraces/, 'bali-rice.webp', 'Rice terraces in Bali'],
   [/Lucerne lakefront/, 'lucerne.webp', 'Lakefront in Lucerne'],
@@ -95,6 +121,10 @@ const cataloguePhotos = {
   'Milford Sound excursion': ['milford-sound.webp', 'Milford Sound in New Zealand'],
   'Srinagar lake stays': ['dal-lake.webp', 'Dal Lake in Srinagar'],
   'Jammu & Kashmir': ['dal-lake.webp', 'Dal Lake in Srinagar, Jammu and Kashmir'],
+  'Family Tours': ['dal-lake.webp', 'Dal Lake in Srinagar, Jammu and Kashmir'],
+  'Group Tours': ['jaipur-moment.webp', 'Historic architecture in Jaipur, Rajasthan'],
+  'International Family Tours': ['singapore-gardens.webp', 'Gardens by the Bay in Singapore'],
+  'Switzerland Winter Tours': ['hero-switzerland-compact.webp', 'Alpine scenery in Switzerland'],
   Lucerne: ['lucerne.webp', 'Lakefront in Lucerne, Switzerland'],
   'Kruger wildlife drives': ['kruger-holiday.webp', 'Wildlife in Kruger National Park'],
   'Paris museum and riverfront time': ['paris-river.webp', 'The Seine riverfront in Paris'],
@@ -136,7 +166,9 @@ const representativePlaces = {
   'International Group Tours': 'Barcelona modernist architecture',
   'Australia & New Zealand': 'Sydney harbour ferries',
   'Vietnam & Cambodia': 'Angkor temple circuit',
-  'Sri Lanka (Ramayana Tour)': 'Sri Lanka',
+  'Sri Lanka (Ramayana Tour)': 'Sigiriya rock landscapes',
+  'Do Dham Yatra': 'Badrinath temple visit',
+  'Select an expedition departure': 'Antarctic Peninsula landings subject to conditions',
   'UK & Scotland': 'Edinburgh closes',
   'UK, Scotland & Ireland': 'Dublin literary walks',
   'USA (East & West Coast)': 'Lower Manhattan waterfront',
@@ -146,19 +178,63 @@ const representativePlaces = {
   'Religious Yatra': 'Kedarnath pilgrimage',
 }
 
+// These places previously used shallow crops made for Wikivoyage banners.
+const fullHeightCardPhotos = {
+  Thailand: 'Bangkok',
+  Kenya: 'Maasai Mara game drives',
+  Portugal: 'Porto riverside',
+  Vancouver: 'Stanley Park seawall',
+  'Jim Corbett National Park': 'Kosi riverbank',
+  Pahalgam: 'Aru valley',
+  Rishikesh: 'Old suspension bridge neighbourhoods',
+  Jaisalmer: 'Living fort lanes',
+  Ayodhya: 'Ram temple visit',
+  Netherlands: 'Amsterdam canal district',
+  Brazil: 'Rio de Janeiro viewpoints',
+  'Abu Dhabi': 'Saadiyat Island museums',
+  Greece: 'Athens archaeological walks',
+  Italy: 'Florence',
+  Azerbaijan: 'Baku',
+  'South Korea': 'Seoul',
+  'Himachal Pradesh': 'Kangra valley',
+  Manali: 'Solang Valley excursions',
+  Vrindavan: 'Banke Bihari temple area',
+  Dwarka: 'Dwarkadhish temple',
+  Oman: 'Muscat old port',
+  Russia: 'Golden Ring towns',
+  Mumbai: 'Mumbai waterfront',
+}
+
 export function findPlacePhoto(name) {
+  const verified = verifiedPhotographs[name] || verifiedPhotographs[aliases[name]]
+  if (verified) return verified
   const existing = existingPhotos.find(([match]) => match.test(name))
   if (existing) return { src: '/travel/' + existing[1], alt: existing[2] }
   const exact = aliases[name] || name.replace(/ (?:Cruise )?Tour Packages$/, '')
   const match = photographs[name] ? name : exact
-  if (photographs[match]) return { ...photographs[match], alt: photographs[match].alt || match }
+  if (photographs[match]) {
+    const photo = photographs[match]
+    if (!photo.src.endsWith('/banner.jpg')) return { ...photo, alt: photo.alt || match }
+    const alternative = fullHeightCardPhotos[match]
+    const upgrade = heroUpgrades[photo.src] || heroUpgrades[match]
+    const local = localBanners[match]
+    const cardPhoto = (upgrade?.height >= 640 ? upgrade : undefined)
+      || (alternative ? findPlacePhoto(alternative) : undefined)
+      || (local ? { src: `/travel/${local}-compact.webp`, alt: match } : undefined)
+      || bannerPhotographs[match]
+      || photo
+    return { ...cardPhoto, alt: cardPhoto.alt || match }
+  }
   const representative = representativePlaces[name] || representativePlaces[exact]
-  if (representative && photographs[representative]) return { ...photographs[representative], alt: photographs[representative].alt || representative }
+  if (representative) {
+    const photo = findPlacePhoto(representative)
+    if (photo) return photo
+  }
   const localPhoto = cataloguePhotos[name] || cataloguePhotos[exact]
   if (localPhoto) {
     const [file, alt] = localPhoto
     return { src: file.startsWith('/') ? file : '/travel/' + file, alt }
   }
   const prefix = names.find(place => name.startsWith(place + ' ') || name.startsWith(place + ','))
-  return prefix ? { ...photographs[prefix], alt: photographs[prefix].alt || prefix } : undefined
+  return prefix ? findPlacePhoto(prefix) : undefined
 }

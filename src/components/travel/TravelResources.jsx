@@ -53,7 +53,7 @@ export function TravelResources({ Icon, onQuote }) {
   </>
 }
 
-export function TravelFooter({ asset, Icon, maps, whatsapp, onQuote }) {
+export function TravelFooter({ asset, Icon, maps, whatsapp, onQuote, showImageSources }) {
   function requestUpdates(event) {
     event.preventDefault()
     const email = new FormData(event.currentTarget).get('Email').trim()
@@ -86,6 +86,7 @@ export function TravelFooter({ asset, Icon, maps, whatsapp, onQuote }) {
       <div className="footer-end">
         <span>© {new Date().getFullYear()} Pro Besten Tours Pvt. Ltd.</span>
         <span>Designed by <strong>Maventratech</strong></span>
+        {showImageSources && <a href="/image-sources/">Image Sources</a>}
         <button className="btn" type="button" onClick={() => onQuote()}>Plan My Tour <Icon name="diagonal" size={16} /></button>
         <a href="#top">Back to top</a>
       </div>

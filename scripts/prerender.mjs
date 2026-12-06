@@ -5,6 +5,7 @@ import { renderToString } from 'react-dom/server'
 import { createServer } from 'vite'
 import { navItems, navAliases } from '../src/data/siteNavigationData.js'
 import about from '../src/data/catalog/about-us/content.js'
+import { editorialRoutes } from '../src/data/editorialRoutes.js'
 
 const origin = 'https://www.probestentours.com'
 const routes = new Map([['/', []]])
@@ -16,6 +17,7 @@ function collect(items, parents = []) {
   }
 }
 collect(navItems)
+collect(editorialRoutes)
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
 const shell = await fs.readFile('dist/index.html', 'utf8')
 const server = await createServer({ optimizeDeps: { noDiscovery: true, include: [] }, server: { middlewareMode: true, hmr: false }, appType: 'custom' })
@@ -34,7 +36,8 @@ try {
     const title = metadata?.title || name + ' | ProBesten Tours'
     const markup = renderToString(React.createElement(Travel, { url: route }))
     const firstParagraph = markup.split('<h1')[1]?.match(/<p[^>]*>([^<]+)<\/p>/)?.[1]
-    const description = metadata?.description || ((trail.length ? trail.at(-1).label + ' · ' : '') + (firstParagraph || ('Explore ' + name + ' with ProBesten Tours in New Delhi.')))
+    const editorial = editorialRoutes.find(item => item.href === route)
+    const description = metadata?.description || editorial?.description || ((trail.length ? trail.at(-1).label + ' · ' : '') + (firstParagraph || ('Explore ' + name + ' with ProBesten Tours in New Delhi.')))
     const breadcrumbs = metadata ? [trail.at(-1)] : trail
     const schema = { '@context': 'https://schema.org', '@graph': [
       { '@type': 'TravelAgency', '@id': origin + '/#agency', name: 'ProBesten Tours Private Limited', url: origin, telephone: '+917011516551' },

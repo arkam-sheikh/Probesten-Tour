@@ -776,9 +776,13 @@ body:has(.travel-intro[data-visible=true]) { overflow: hidden; }
 .travel .destination-intro.has-banner h1 em { color: #ffbd83; }
 .destination-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-top: 10px; }
 .travel .destination-hero-actions a { color: var(--ink); border: 1px solid var(--line-strong); border-radius: 9px; padding: 11px 15px; font-weight: 750; background: var(--paper); }
-.destination-photo-credits { margin-top: 26px; color: var(--muted); font-size: 13px; }
-.destination-photo-credits summary { cursor: pointer; }
-.destination-photo-credits a { text-decoration: underline; }
+.destination-editorial { max-width: 76ch; margin-block: clamp(32px, 6vw, 76px); }
+.destination-editorial section + section { margin-top: 30px; }
+.destination-editorial p { margin-block: 12px; line-height: 1.7; }
+.destination-editorial a { text-decoration: underline; text-underline-offset: .18em; }
+.destination-editorial ul { padding-inline-start: 1.3em; }
+.destination-editorial li + li { margin-top: 8px; }
+.destination-editorial .btn { margin-top: 16px; }
 .travel-home .hero-actions .btn { border-radius: 12px; }
 .travel-home .finder { border-radius: 18px; box-shadow: 0 16px 42px #1427351c; }
 @media (max-width: 760px) {

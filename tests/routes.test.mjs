@@ -28,6 +28,13 @@ test('downloaded photographs exist and have attribution', () => {
     assert.ok(photo.license && photo.source && photo.artist)
     assert.equal(fs.readFileSync('public' + photo.src).readUInt16BE(0), 0xffd8)
   }
+  const verified = JSON.parse(fs.readFileSync('src/data/verifiedPhotographs.json', 'utf8'))
+  for (const photo of Object.values(verified)) {
+    assert.ok(photo.source && photo.artist && photo.license && photo.licenseUrl && photo.alt, photo.src)
+    for (const file of [photo.src, photo.banner?.src, photo.banner?.preview].filter(Boolean)) {
+      assert.equal(fs.readFileSync('public' + file).toString('ascii', 8, 12), 'WEBP', file)
+    }
+  }
 })
 
 test('an unconfigured Instagram feed returns its disconnected state', async () => {
